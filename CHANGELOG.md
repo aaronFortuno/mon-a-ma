@@ -1,5 +1,10 @@
 # Historial de versions
 
+## 0.1.117 · 29 de novembre de 2026
+
+- Publica M148 i M149 en esborrany, sobre la distribució de la població i el camí escolar.
+- Vincula les fitxes al mapa de cicle mitjà. El camí escolar treballa la seguretat viària i la mobilitat sostenible.
+
 ## 0.1.116 · 29 de novembre de 2026
 
 - Publica M145–M147 en esborrany, sobre calor i materials, privacitat digital i fases de la Lluna.

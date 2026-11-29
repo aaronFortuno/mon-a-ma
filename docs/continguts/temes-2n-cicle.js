@@ -755,4 +755,57 @@ window.variantsMaterials ??= {};
     ],
     ampliacio: repte('Dues llunes plenes diferents', 'En el model A, la Lluna plena entra a l’ombra de la Terra. En el model B, la Lluna plena passa per damunt de l’ombra. Dibuixa els dos casos. Indica on hi ha l’eclipsi i explica què canvia entre el model A i el B.'),
   });
+
+  fitxa({
+    code: 'M148', id: 'on-viu-mes-gent', title: 'Per què hi viu més gent en uns llocs que en d’altres?', theme: 'Població i territori',
+    description: 'Compara tres viles imaginades i relaciona la distribució de la població amb el relleu i els serveis.',
+    intro: 'La classe compara tres viles amb la mateixa superfície. Una té estació de tren, una altra està envoltada de camps i la tercera s’estén per un pendent.',
+    curriculum: [['reptes', 'comptar-poblacio', 'Compara la població de territoris amb la mateixa superfície, interpreta la densitat i explora relacions amb el relleu, els transports i els serveis.']],
+    sources: [['Idescat · Indicadors demogràfics i de territori. Metodologia', 'https://idescat.cat/pub/?id=inddt&lang=es&m=m']],
+    apartats: [
+      apartat('comptar-poblacio', 'Quanta gent hi viu?',
+        'Els **habitants** són les persones que viuen en un lloc. Si els territoris ocupen la mateixa superfície, podem comparar directament quants habitants hi ha en cadascun.',
+        [p('Cada vila del cas ocupa **10 km²**. Les viles i les dades són inventades.'),
+          taula(['Vila', 'Habitants', 'Què s’hi veu?'], [['Vila del Riu', '3.600', 'Estació i centre de salut.'], ['Vila del Pla', '1.600', 'Carretera i camps.'], ['Vila de la Serra', '400', 'Pendent i carretera amb revolts.']], 36)],
+        [passos('Cada vila ocupa 10 km².', 'Al Riu hi ha 3.600 habitants, al Pla n’hi ha 1.600 i a la Serra n’hi ha 400.', 'Digues on viu més gent.')]),
+      apartat('factors', 'Què pot influir en el lloc on viu la gent?',
+        'El **relleu**, els **transports**, la feina i els serveis poden influir en la tria del lloc on viure. Cada persona o família pot tenir motius diferents.',
+        [p('Una estació pot facilitar alguns desplaçaments i viure a prop d’un centre de salut pot ser important per a algunes famílies. Per saber per què la gent s’ha instal·lat en una vila, podem preguntar quins desplaçaments fa o on ha trobat habitatge i feina.'),
+          repte('Quines pistes trobem a cada vila?', 'Representa els habitants amb quadrats. Fes servir un quadrat per cada 400 persones. Tria dues viles i explica una diferència que podria influir en el lloc on viu la gent. Digues quina dada més et caldria per comprovar-ho.')],
+        [passos('Troba la vila que té estació i centre de salut.', 'Digues una cosa que l’estació pot facilitar.')]),
+      apartat('densitat', 'I si els territoris tenen mides diferents?',
+        'La **densitat de població** indica quants habitants corresponen, de mitjana, a cada quilòmetre quadrat. Es calcula dividint els habitants pels quilòmetres quadrats.',
+        [p('Al Pla hi ha 1.600 persones en 10 km². Si fem 1.600 dividit entre 10, obtenim 160 habitants per km². La mitjana ens ajuda a comparar territoris. Dins d’una mateixa vila hi pot haver carrers amb molta gent i espais amb pocs habitatges.')],
+        [p('Al Pla, 1.600 habitants repartits entre 10 km² són, de mitjana, 160 habitants per km².')]),
+    ],
+    ampliacio: repte('Un territori més extens', 'La Vila del Bosc té 800 habitants i ocupa 20 km². Compara-la amb la Vila de la Serra, de 400 habitants en 10 km². Quina té més habitants? Què passa quan compares els habitants per quilòmetre quadrat?'),
+  });
+
+  fitxa({
+    code: 'M149', id: 'camins-segurs-cap-a-lescola', title: 'Com podem arribar a l’escola amb seguretat?', theme: 'Mobilitat i convivència',
+    description: 'Compara dos camins escolars i valora com travessar, si tothom hi pot passar i quin tipus de transport és possible.',
+    intro: 'En un barri imaginat, la Júlia i en Nil poden anar de la plaça a l’escola per dos camins. Voldrien arribar-hi en grup i poder passar-hi amb un cotxet.',
+    curriculum: [
+      ['civica', 'travessar', 'Identifica passos de vianants i semàfors i compara un itinerari escolar segons les condicions per travessar i l’accessibilitat.'],
+      ['ecosocial', 'impacte', 'Compara maneres de fer un trajecte curt i explica un efecte de substituir un viatge en cotxe de combustió per un desplaçament a peu.'],
+    ],
+    sources: [['Servei Català de Trànsit · Situacions d’aprenentatge sobre mobilitat', 'https://transit.gencat.cat/web/.content/Edums/Documents/recursos_didactics/formadors/situacions-aprenentatge/06-SituacionsAprenentatge.pdf']],
+    apartats: [
+      apartat('camins', 'Què trobem a cada camí?',
+        'Per triar un camí, mirem la **vorera**, els **punts per travessar** i els obstacles que poden dificultar el pas. També podem comparar la distància.',
+        [taula(['Què hi trobem?', 'Camí A', 'Camí B'], [['Distància', '650 m', '480 m'], ['Vorera i graons', 'Vorera contínua i cap graó.', 'Un tram d’escales.'], ['Pas per travessar', 'Pas de vianants amb semàfor.', 'Pas de vianants sense semàfor.']], 33),
+          p('Un camí és **accessible** si les persones el poden fer servir amb autonomia segons les seves necessitats. Un tram d’escales pot dificultar el pas amb un cotxet o una cadira de rodes.')],
+        [passos('El camí A té vorera contínua i cap graó.', 'El camí B és més curt i té escales.', 'Digues per quin camí és més fàcil passar amb un cotxet.')]),
+      apartat('travessar', 'Què fem abans de travessar?',
+        'Al **pas de vianants**, ens aturem a la vorera i mirem en tots dos sentits. Si hi ha semàfor de vianants, esperem que es posi verd i comprovem que es pot travessar amb seguretat.',
+        [p('Quan hi ha un vehicle a prop, esperem que s’aturi abans de travessar. Passem caminant pel pas i seguim atents al trànsit.'),
+          repte('Tria un camí i justifica’l', 'Tria un camí per al grup amb el cotxet. Cita dues característiques del recorregut i explica què faries abans de travessar el carrer.')],
+        [passos('Busca el pas de vianants.', 'Atura’t i mira.', 'Si hi ha semàfor, espera el verd i comprova que hi pots passar.')]),
+      apartat('impacte', 'Què canvia si fem el trajecte a peu?',
+        'Si fem un trajecte curt **a peu** en lloc d’anar-hi en un cotxe de combustió, evitem els gasos que emetria el motor durant aquell trajecte.',
+        [p('En un recompte imaginat de vuit trajectes a l’escola, cinc s’han fet a peu i tres en cotxe de combustió. Si un dels trajectes en cotxe passa a fer-se a peu, quants n’hi haurà de cada tipus? Abans de fer el canvi, convé revisar amb les famílies quins trams es poden fer a peu.')],
+        [passos('Comença amb cinc trajectes a peu i tres en cotxe.', 'Passa un trajecte del grup del cotxe al grup de caminar.', 'Compta quants n’hi ha ara de cada tipus.')]),
+    ],
+    ampliacio: repte('Una millora al camí escolar', 'Tria un punt d’un dels dos camins que es pugui millorar. Dibuixa com és ara i proposa un canvi. Explica a qui ajudaria i quin detall observaries per saber si és més fàcil arribar a l’escola a peu.'),
+  });
 }
