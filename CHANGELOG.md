@@ -1,5 +1,10 @@
 # Historial de versions
 
+## 0.1.114 · 29 de novembre de 2026
+
+- Publica M140–M142 en esborrany, sobre els instruments de mesura, la nutrició del cos i la programació amb un sensor de llum.
+- Ofereix les tres fitxes en Suport, Base i Ampliació i les vincula al mapa de cicle mitjà.
+
 ## 0.1.113 · 29 de novembre de 2026
 
 - Publica M138 i M139 en esborrany, sobre la predicció meteorològica i una proposta a l’ajuntament.
