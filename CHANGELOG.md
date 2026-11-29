@@ -1,5 +1,10 @@
 # Historial de versions
 
+## 0.1.102 · 29 de novembre de 2026
+
+- Publica M130–M134, els cinc primers esborranys de cicle mitjà, en Suport, Base i Ampliació.
+- Vincula al mapa de cicle mitjà la indagació al pati, la vida a la bassa, el disseny d’un faristol, el plànol de l’escola i les fonts històriques.
+
 ## 0.1.101 · 29 de novembre de 2026
 
 - Incorpora 13 figures i 18 làmines de l’M108 a l’M112, amb lectures complementàries en les parelles Pla i Atles.

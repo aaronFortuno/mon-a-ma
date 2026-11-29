@@ -1,0 +1,154 @@
+window.quaderns ??= [];
+window.variantsMaterials ??= {};
+
+{
+  const p = text => ({ type: 'paragraph', text });
+  const passos = (...items) => ({ type: 'steps', items });
+  const repte = (title, text) => ({ type: 'note', kind: 'prova', title, text });
+  const taula = (headers, rows, rowHeadingWidth) => ({ type: 'table', headers, rows, rowHeadingWidth });
+  const sabers = ['XTEC · Sabers de Medi de 3r i 4t', 'https://xtec.gencat.cat/web/.content/curriculum/primaria/curriculum-175-2022/Coneixement-del-Medi-Natural-Social-i-Cultural.pdf#page=18'];
+
+  function apartat(id, title, essencial, lectura, suport = []) {
+    return {
+      id, title, suport,
+      blocks: [{ ...p(essencial), core: true }, ...lectura],
+    };
+  }
+
+  function fitxa({ code, id, title, theme, description, intro, curriculum, sources = [], apartats, ampliacio }) {
+    const sections = apartats.map(({ suport, ...section }) => section);
+    window.quaderns.push({
+      code, id, title, theme, description, lang: 'ca', subject: 'Medi', cycle: 'p2',
+      status: 'en-desenvolupament', difficulty: 'Intermèdia',
+      curriculum: curriculum.map(([row, section, note]) => ({ row: 'medi:' + row, section, note })),
+      sources: [sabers, ...sources],
+      chapters: [{ id, title, intro, sections }],
+    });
+    window.variantsMaterials[code] = {
+      [id]: {
+        suport: { sections: Object.fromEntries(apartats.map(section => [section.id, section.suport])) },
+        ampliacio: { sections: { [sections.at(-1).id]: [ampliacio] } },
+      },
+    };
+  }
+
+  fitxa({
+    code: 'M130', id: 'investigar-al-pati', title: 'Què podem investigar al pati?', theme: 'Indagació',
+    description: 'Fes una pregunta que es pugui comprovar i compara dos recomptes fets al pati.',
+    intro: 'L’Ona i en Nil veuen fulles seques a terra. Volen saber en quin de dos llocs n’hi ha més: a prop de l’arbre o al costat del porxo.',
+    curriculum: [['indagacio', 'registre', 'Formula una pregunta investigable, recull dades comparables i comunica què indiquen.']],
+    apartats: [
+      apartat('pregunta', 'Què volem saber?',
+        'Una **pregunta investigable** es pot respondre amb observacions o mesures. Podem preguntar: «En quin dels dos quadrats del pati trobarem més fulles seques senceres aquest matí?»',
+        [p('Abans de sortir, cadascú fa una **predicció**. L’Ona creu que en trobarà més a prop de l’arbre perquè les fulles hi cauen sovint. Després ho comprovarà.')],
+        [p('Acaba la frase: «Crec que hi haurà més fulles a…».')]),
+      apartat('comptar', 'Com ho comptarem?',
+        'Fem servir **dos quadrats iguals**, cadascun d’un metre de costat. Comptem només les fulles seques senceres que hi ha dins de cada quadrat.',
+        [p('Marquem A a prop de l’arbre i B al costat del porxo. Fem els dos recomptes el mateix matí i apuntem cada nombre abans de canviar de lloc. Si trobem un tros de fulla, apliquem a tots dos llocs la mateixa regla i el deixem fora del recompte.')],
+        [passos('Localitza A i B.', 'Assenyala els dos quadrats de la mateixa mida.', 'Decideix si un tros de fulla entra al recompte.')]),
+      apartat('registre', 'Què ens diu el recompte?',
+        'El **registre** guarda allò que hem observat. En aquest exemple imaginat han comptat **7 fulles** a prop de l’arbre i **3 fulles** al costat del porxo.',
+        [taula(['Espai', 'Fulles senceres'], [['A · Arbre', '7'], ['B · Porxo', '3']], 40),
+          repte('Explica què has trobat', 'Escriu en quin quadrat hi havia més fulles aquell matí i quantes més. Dibuixa on posaries els quadrats per comprovar si el resultat es repeteix un altre dia.')],
+        [passos('Encercla el nombre més gran: 7 o 3.', 'Completa: «Aquell matí vam trobar més fulles a…».', 'Digues què tornaries a comptar un altre dia.')]),
+    ],
+    ampliacio: repte('Un segon recompte', 'Un altre matí troben 4 fulles a A i 5 a B. Compara els dos dies i explica què pots dir de cada matí. Quina nova observació t’ajudaria a saber si passar un dia amb vent fa variar els recomptes?'),
+  });
+
+  fitxa({
+    code: 'M131', id: 'qui-viu-en-una-bassa', title: 'Qui viu en una bassa i què hi necessita?', theme: 'Éssers vius',
+    description: 'Relaciona tres éssers vius amb l’aigua, l’aire i el fang humit d’una mateixa bassa.',
+    intro: 'Ens aturem a la vora d’una bassa. A primer cop d’ull, veiem plantes al marge. Quan mirem més a poc a poc, descobrim moviment damunt de l’aigua i a sota.',
+    curriculum: [['vida', 'relacions', 'Relaciona organismes d’una bassa amb els elements del medi que necessiten.']],
+    sources: [['AMB · La bassa com a ecosistema i recurs educatiu', 'https://www.amb.cat/ca/web/territori/projectes-oberts/detall/-/projecteobert/la-bassa--un-ecosistema-al-jardi-de-papallones/7064283/11656']],
+    apartats: [
+      apartat('espais', 'On el veus?',
+        'A la **vora**, una boga creix amb les arrels al fang humit. Una libèl·lula vola **damunt de l’aigua**. Un capgròs es mou **sota l’aigua**.',
+        [p('La boga és una planta de fulles llargues. La libèl·lula adulta és un insecte amb quatre ales. El capgròs és una etapa jove de la granota o del gripau. Hem vist cada ésser viu en un lloc i en un moment concrets.')],
+        [passos('Digues quin ésser viu veus a la vora.', 'Troba el que vola i el que es mou sota l’aigua.')]),
+      apartat('elements', 'Què hi ha, a més dels éssers vius?',
+        'En un **ecosistema** hi ha éssers vius i elements del lloc, com l’aigua, l’aire, el fang i la llum. Els éssers vius es relacionen entre si i amb aquests elements.',
+        [p('La llum ajuda les plantes a créixer. A prop de la vora, el fang humit subjecta les arrels de la boga. A la mateixa bassa, alguns llocs reben més sol i uns altres tenen ombra durant part del dia.')],
+        [p('Tria què té arrels: la boga, l’aigua o el fang.')]),
+      apartat('relacions', 'Què necessita cada ésser viu?',
+        'Podem fer servir el lloc on veiem un ésser viu com a **pista**. El capgròs es mou dins de l’aigua. La libèl·lula adulta fa servir les ales per volar per l’aire.',
+        [repte('Relaciona organisme i lloc', 'Relaciona boga, libèl·lula adulta i capgròs amb fang humit, aire i aigua. Tria una parella i explica quina observació sosté la teva tria.')],
+        [passos('Completa: «Les arrels de la boga són al…».', 'Completa: «El capgròs es mou dins de…».', 'Digues per on vola la libèl·lula.')]),
+    ],
+    ampliacio: repte('Una vora amb ombra i una amb sol', 'Tria dues zones de la vora i proposa una observació que es pugui fer en totes dues sense tocar plantes ni animals. Digues quina diferència podries anotar i quan hi tornaries per comprovar-la.'),
+  });
+
+  fitxa({
+    code: 'M132', id: 'un-suport-per-al-llibre', title: 'Com podem fer un suport que tothom pugui fer servir?', theme: 'Tecnologia',
+    description: 'Dissenya un faristol en equip i millora’l amb una prova i amb l’opinió de qui el fa servir.',
+    intro: 'Una parella comparteix un llibre. Quan el deixa pla damunt la taula, costa mirar-lo mentre escriuen. L’equip vol construir un suport que els vagi bé a tots dos.',
+    curriculum: [['disseny', 'prova', 'Defineix una necessitat, fa un prototip amb materials adients i el millora a partir d’una prova i de l’opinió de qui el fa servir.']],
+    sources: [['XTEC · Competències i criteris de l’àrea de Medi', 'https://projectes.xtec.cat/nou-curriculum/wp-content/uploads/usu2072/2024/05/Coneixement-del-medi-natural-i-social_C.Esp_.-CA.pdf#page=4']],
+    apartats: [
+      apartat('necessitat', 'Què ha de permetre el suport?',
+        'Comencem per **escoltar** qui farà servir el suport. Li preguntem què li costa ara i li demanem que ens ho ensenyi amb el llibre.',
+        [p('Acordem que el suport ha de mantenir obert el llibre i permetre girar la pàgina. També volem que cadascú pugui llegir des del seu lloc. Abans de construir, dibuixem més d’una idea i en triem una per provar.')],
+        [p('Completa: «El suport ha d’aguantar el llibre i deixar que puguem…».')]),
+      apartat('prototip', 'Com en fem un primer model?',
+        'Un **prototip** és un primer model que podem provar i canviar. En aquest exemple, fem dos faristols de cartró per al mateix llibre.',
+        [p('Tots dos tenen un suport inclinat. L’A té una base estreta i no té topall. El B té una base més ampla i un **topall**, una peça baixa que pot frenar la vora del llibre. Repartim les tasques de dibuixar, mesurar i muntar amb cartró, regle i cinta, i seguim les indicacions d’ús de les eines.')],
+        [p('L’A té una base estreta. El B té una base més ampla i una peça baixa que frena el llibre. Aquesta peça és el topall.'),
+          p('Digues quin model té topall.')]),
+      apartat('prova', 'Què passa quan hi deixem el llibre?',
+        'Posem el **mateix llibre obert** sobre cada faristol a la mateixa taula i observem què passa durant **10 segons**.',
+        [taula(['Prototip', 'Què ha passat?'], [['A', 'El llibre llisca.'], ['B', 'El llibre es manté al lloc.']], 33),
+          repte('Què provaries ara?', 'Amb quin model començaries la pròxima prova? Demana a la parella que hi llegeixi i hi giri una pàgina. Indica què observaries i què canviaries si una de les dues persones no veu el text prou bé des del seu lloc.')],
+        [p('En el model A, el llibre llisca. En el model B, es manté al lloc.'),
+          passos('Tria un model per fer-hi la prova de lectura.', 'Demana a algú que hi giri una pàgina i apunta què li costa.')]),
+    ],
+    ampliacio: repte('Quin paper té el topall?', 'Els dos prototips es diferencien en l’amplada de la base i en el topall. Dibuixa dos models que et permetin comprovar què fa el topall. Indica què canviaries i què mantindries igual.'),
+  });
+
+  fitxa({
+    code: 'M133', id: 'planol-de-lescola', title: 'Com dibuixem un plànol de l’escola?', theme: 'Mapes i orientació',
+    description: 'Passa a una vista des de dalt, interpreta la llegenda i traça un camí pel plànol.',
+    intro: 'Una visitant entra a l’escola i vol anar a la biblioteca. Li volem deixar un dibuix perquè hi arribi des de l’entrada.',
+    curriculum: [['cartografia', 'recorregut', 'Construeix una representació en planta i usa la llegenda i les referències espacials per seguir un itinerari.']],
+    sources: [['ICGC · Didàctica de la cartografia', 'https://www.icgc.cat/ca/Ambits-tematics/Divulgacio/Publicacions/Diccionaris/Didactica-de-la-cartografia']],
+    apartats: [
+      apartat('vista', 'Imaginem que ho mirem des de dalt',
+        'Un **plànol** representa un lloc vist des de dalt. Hi dibuixem on és cada espai i com es pot passar d’un lloc a l’altre.',
+        [p('A l’escola del nostre exemple, al full dibuixem l’aula a dalt a l’esquerra i la biblioteca a dalt a la dreta. El passadís queda a sota de les dues sales. A baix a l’esquerra hi ha la porta d’entrada. El jardí queda fora de l’edifici, a la dreta.')],
+        [passos('Dibuixa dos rectangles de costat. Escriu «aula» a l’esquerra i «biblioteca» a la dreta.', 'Dibuixa el passadís a sota de les dues sales i el jardí a la dreta.')]),
+      apartat('llegenda', 'Què vol dir cada símbol?',
+        'La **llegenda** explica els símbols del plànol. Una obertura a la línia de la paret pot indicar una porta. Una línia amb fletxes pot marcar un recorregut.',
+        [p('L’aula i la biblioteca tenen una porta que dona al mateix passadís. En el plànol també podem indicar el jardí amb un patró de punts i incloure’l a la llegenda.')],
+        [passos('Fes una obertura entre cada sala i el passadís. Són les portes de les sales.', 'Marca l’entrada a baix a l’esquerra del plànol.')]),
+      apartat('recorregut', 'De l’entrada a la biblioteca',
+        'Per descriure un **recorregut**, indiquem on comencem, per on passem i on arribem. Les portes ens ajuden a veure per on es pot passar.',
+        [repte('Traça el camí', 'Fes servir el plànol de la fitxa o dibuixa’l seguint la descripció. Marca l’entrada i les dues portes que donen al passadís. Traça un camí fins a la porta de la biblioteca. Escriu les indicacions perquè una altra persona pugui seguir-les.')],
+        [passos('Assenyala l’entrada.', 'Amb el dit, segueix el passadís.', 'Atura’t a la porta de la biblioteca.')]),
+    ],
+    ampliacio: repte('Un plànol per a una altra persona', 'Dibuixa un plànol simplificat de la teva aula. Marca dues referències que ajudin a saber on som. Demana a una altra persona que hi segueixi un recorregut i millora el símbol que li hagi costat més d’entendre.'),
+  });
+
+  fitxa({
+    code: 'M134', id: 'una-peca-del-passat', title: 'Què ens pot explicar una peça del passat?', theme: 'Història',
+    description: 'Compara un objecte, un document i un record per explicar què podem saber de l’hort d’una escola.',
+    intro: 'En un cas inventat, la classe troba una regadora de metall en un armari de l’escola. Es pregunten si és la mateixa que es feia servir a l’hort fa molts anys.',
+    curriculum: [['passat', 'contrast', 'Classifica i contrasta fonts materials, escrites i orals per explicar un aspecte de la història propera.']],
+    sources: [['Arxiu Nacional de Catalunya · Les fonts de la història', 'https://anc.gencat.cat/ca/aprendre/dossiers-didactics/les-fonts-de-la-historia']],
+    apartats: [
+      apartat('pistes', 'Tres fonts, tres maneres de saber',
+        'Una **font històrica** ens pot donar informació sobre el passat. En aquest cas tenim un objecte (A), un document escrit (B) i un testimoni oral (C).',
+        [p('**A · Objecte.** Regadora de metall amb ansa i un capçal amb forats. Desconeixem la data de la peça.'),
+          p('**B · Document del 1978.** «Hem posat una regadora a l’hort de l’escola.»'),
+          p('**C · Testimoni recollit el 2025.** «Quan anava a l’escola, regàvem l’hort amb una regadora de metall. No recordo de quin color era.»')],
+        [passos('A és una regadora que pots observar.', 'B és un full del 1978 que parla de l’hort.', 'C és el record d’una persona que hi havia anat a escola.')]),
+      apartat('preguntes', 'Quina pista aporta cada font?',
+        'Primer **descrivim què ens diu cada font**. L’objecte ens permet veure el material i la forma. El document ens dona una data. El record ens parla d’una experiència.',
+        [p('El 2025 és l’any en què es va recollir el testimoni. La persona recordava quan anava a escola, però el testimoni no diu quin any hi anava. El document del 1978 diu que a l’hort hi havia una regadora, però no la descriu.')],
+        [p('Digues quina font esmenta l’hort i porta la data 1978: A, B o C.')]),
+      apartat('contrast', 'Què sabem i què falta comprovar?',
+        'Per saber si dues fonts parlen del **mateix objecte**, busquem un detall que permeti reconèixer-lo en totes dues.',
+        [repte('Dues afirmacions, dues proves', 'Comprova «L’hort de l’escola tenia una regadora el 1978» i «La regadora A és la mateixa que surt al document de 1978». Indica quina afirmació pots justificar, amb quina font i quina pista et faltaria per comprovar l’altra.')],
+        [passos('Tria A, B o C per comprovar que el 1978 hi havia una regadora a l’hort.', 'Digues si a la regadora A hi veus cap data.', 'Dibuixa o explica una pista nova que et podria ajudar.')]),
+    ],
+    ampliacio: repte('Apareix una fotografia', 'Trobeu una fotografia del 1978 amb dues regadores de metall difuminades al costat de l’hort. Què aporta a la recerca? Quin detall hauria de mostrar la fotografia perquè poguéssiu comparar una de les regadores amb la peça A?'),
+  });
+}
