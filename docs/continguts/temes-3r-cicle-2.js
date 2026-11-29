@@ -2457,6 +2457,39 @@ window.variantsMaterials ??= {};
         sabersCicleSuperior,
         ['OpenStax · Principi d’Arquimedes i flotabilitat', 'https://openstax.org/books/university-physics-volume-1/pages/14-4-archimedes-principle-and-buoyancy'],
       ],
+      coverFigure: 'dues-formes-del-mateix-material-a-laigua',
+      figures: [
+        {
+          id: 'massa-i-volum-en-dues-lectures', section: 'densitat', name: "Massa i volum en dues lectures", ratio: 2280 / 1310,
+          width: 100, position: 'center', wrap: false, anchor: 'lead',
+          src: 'illustracions/m103/massa-i-volum-en-dues-lectures.png', thumbnail: 'illustracions/m103/miniatures/massa-i-volum-en-dues-lectures.jpg',
+          alt: "Tres mostres de 100 mil·lilitres tenen masses de 100, 80 i 125 grams. Cada targeta mostra la densitat corresponent.",
+          caption: "El volum és el mateix a les tres targetes. Compara la massa i comprova què passa amb la densitat.",
+          credit: "Món a mà · Model del cas il·lustrat segons el principi d’Arquimedes i l’assaig de la fitxa.",
+        },
+        {
+          id: 'dues-formes-del-mateix-material-a-laigua', section: 'empenta', name: "Dues formes del mateix material a l’aigua", ratio: 2280 / 1320,
+          width: 100, position: 'center', wrap: false, anchor: 'lead',
+          variants: {
+            pla: {
+              src: 'illustracions/m103/dues-formes-del-mateix-material-a-laigua-pla.png', thumbnail: 'illustracions/m103/miniatures/dues-formes-del-mateix-material-a-laigua-pla.jpg',
+              alt: "Tall de dos recipients iguals amb el nivell inicial comú i el nivell final. A l’esquerra la bola queda al fons; a la dreta el bol sura.",
+              caption: "Cas en què la bola s’enfonsa i el bol sura. Fixa’t en la pujada des del nivell inicial. Si totes dues peces de la mateixa massa suressin, desplaçarien el mateix pes d’aigua.",
+              credit: "Món a mà · Model del cas il·lustrat segons el principi d’Arquimedes i l’assaig de la fitxa.",
+            },
+            atles: {
+              src: 'illustracions/m103/dues-formes-del-mateix-material-a-laigua-atles.png', thumbnail: 'illustracions/m103/miniatures/dues-formes-del-mateix-material-a-laigua-atles.jpg',
+              alt: "Vista lateral dels mateixos recipients. La bola es veu al fons i la vora del bol queda per sobre de l’aigua.",
+              caption: "Reconstrucció del mateix cas. Si la bola reté prou aire, també pot surar. Quan les dues peces de la mateixa massa suren, desplacen el mateix pes d’aigua.",
+              credit: "Món a mà · Model del cas il·lustrat segons el principi d’Arquimedes i l’assaig de la fitxa.",
+            },
+          },
+        },
+      ],
+      figureStyles: [
+        { id: 'pla', label: 'Pla', description: "Compara els nivells sobre el mateix tall dels recipients." },
+        { id: 'atles', label: 'Atles', description: "Observa el metall, l’aire i el reflex de la superfície en una vista lateral." },
+      ],
       apartats: [
         apartat('densitat', 'Quanta massa hi ha en un mateix volum?',
           'La **densitat** relaciona la massa i el volum. Per calcular-la, divideix la massa pel volum. A igual volum, l’objecte amb més massa té una densitat més gran.',
@@ -2480,6 +2513,47 @@ window.variantsMaterials ??= {};
       fonts: [
         sabersCicleSuperior,
         ['Science Buddies · Proves amb un circuit senzill de baixa tensió', 'https://www.sciencebuddies.org/stem-activities/which-materials-conduct-electricity'],
+      ],
+      coverFigure: 'el-recorregut-que-ha-de-quedar-tancat',
+      figures: [
+        {
+          id: 'el-recorregut-que-ha-de-quedar-tancat', section: 'circuit', name: "El recorregut que ha de quedar tancat", ratio: 2280 / 1270,
+          width: 100, position: 'center', wrap: false, anchor: 'lead',
+          variants: {
+            pla: {
+              src: 'illustracions/m104/el-recorregut-que-ha-de-quedar-tancat-pla.png', thumbnail: 'illustracions/m104/miniatures/el-recorregut-que-ha-de-quedar-tancat-pla.jpg',
+              alt: "Esquema de la pila de 3 V, la bombeta amb dos contactes numerats i l’interruptor tancat.",
+              caption: "Ressegueix el recorregut des d’un pol fins a l’altre. Els números identifiquen els mateixos contactes que a l’Atles.",
+              credit: "Món a mà · Model del circuit escolar de baixa tensió de la fitxa, amb suport de Science Buddies.",
+            },
+            atles: {
+              src: 'illustracions/m104/el-recorregut-que-ha-de-quedar-tancat-atles.png', thumbnail: 'illustracions/m104/miniatures/el-recorregut-que-ha-de-quedar-tancat-atles.jpg',
+              alt: "Maqueta zenital amb dos elements al portapiles, tres cables aïllats i una bombeta amb un contacte lateral i un a la punta de la base.",
+              caption: "Reconstrucció d’una maqueta de 3 V. Troba el contacte lateral de la bombeta i el botó metàl·lic a la punta de la base.",
+              credit: "Món a mà · Model del circuit escolar de baixa tensió de la fitxa, amb suport de Science Buddies.",
+            },
+          },
+        },
+        {
+          id: 'on-es-manifesten-les-transformacions', section: 'energia', name: "On es manifesten les transformacions?", ratio: 2280 / 1320,
+          width: 100, position: 'center', wrap: false, anchor: 'lead',
+          src: 'illustracions/m104/on-es-manifesten-les-transformacions.png', thumbnail: 'illustracions/m104/miniatures/on-es-manifesten-les-transformacions.jpg',
+          alt: "Una línia contínua dibuixa el circuit, i dues guies puntejades uneixen la bombeta amb els símbols de la llum i la calor.",
+          caption: "La pila transforma energia química en elèctrica. La llum i la calor s’observen a la bombeta. Les línies de punts assenyalen aquestes manifestacions.",
+          credit: "Món a mà · Model del circuit escolar de baixa tensió de la fitxa, amb suport de Science Buddies.",
+        },
+        {
+          id: 'dos-estats-del-mateix-interruptor', section: 'interruptor', name: "Dos estats del mateix interruptor", ratio: 2280 / 1320,
+          width: 100, position: 'center', wrap: false, anchor: 'lead',
+          src: 'illustracions/m104/dos-estats-del-mateix-interruptor.png', thumbnail: 'illustracions/m104/miniatures/dos-estats-del-mateix-interruptor.jpg',
+          alt: "Tres circuits comparen un interruptor obert, un de tancat i un de tancat amb un cable desconnectat.",
+          caption: "En dos casos la bombeta queda apagada. Localitza l’obertura a l’interruptor i la desconnexió al cable.",
+          credit: "Món a mà · Model del circuit escolar de baixa tensió de la fitxa, amb suport de Science Buddies.",
+        },
+      ],
+      figureStyles: [
+        { id: 'pla', label: 'Pla', description: "Ressegueix la línia tancada i relaciona-la amb els símbols." },
+        { id: 'atles', label: 'Atles', description: "Segueix els tres cables fins als components i als dos contactes reals de la bombeta." },
       ],
       apartats: [
         apartat('circuit', 'Dos contactes i un camí complet',
@@ -2508,6 +2582,25 @@ window.variantsMaterials ??= {};
         sabersCicleSuperior,
         ['Idescat · Xifres de població', 'https://www.idescat.cat/tema/xifpo'],
         ['Idescat · Creixement de la població per components a escala municipal', 'https://www.idescat.cat/pub/?geo=mun%3A081043&id=censph&n=16847'],
+      ],
+      coverFigure: 'la-poblacio-en-una-serie-llegible',
+      figures: [
+        {
+          id: 'la-poblacio-en-una-serie-llegible', section: 'evolucio', name: "La població en una sèrie llegible", ratio: 2280 / 1320,
+          width: 100, position: 'center', wrap: false, anchor: 'lead',
+          src: 'illustracions/m105/la-poblacio-en-una-serie-llegible.png', thumbnail: 'illustracions/m105/miniatures/la-poblacio-en-una-serie-llegible.jpg',
+          alt: "Sèrie de 2022 a 2025 amb 1.200, 1.230, 1.220 i 1.250 habitants. Es destaquen les dades de 2024 i 2025.",
+          caption: "Sèrie d’un municipi fictici. L’eix vertical mostra el tram de 1.190 a 1.260 habitants. Llegeix on baixa i calcula el canvi entre 2024 i 2025.",
+          credit: "Món a mà · Dades fictícies de la fitxa. Idescat és la font de referència per a municipis reals.",
+        },
+        {
+          id: 'entrades-i-sortides-del-recompte', section: 'components', name: "Entrades i sortides del recompte", ratio: 2280 / 1320,
+          width: 100, position: 'center', wrap: false, anchor: 'lead',
+          src: 'illustracions/m105/entrades-i-sortides-del-recompte.png', thumbnail: 'illustracions/m105/miniatures/entrades-i-sortides-del-recompte.jpg',
+          alt: "Quadre amb 1.220 habitants inicials, un saldo natural de menys 6 i un saldo migratori de més 36, que porten a 1.250 habitants.",
+          caption: "Dades fictícies del 2024. Comprova els dos saldos i relaciona’ls amb les xifres d’inici i de final.",
+          credit: "Món a mà · Dades fictícies de la fitxa. Idescat és la font de referència per a municipis reals.",
+        },
       ],
       apartats: [
         apartat('evolucio', 'Posa les dades per ordre i dibuixa’n l’evolució',
@@ -2539,6 +2632,57 @@ window.variantsMaterials ??= {};
         ['indagacio', 'carrega', 'Controla la distància i la càrrega en una prova de resistència i compara els resultats.'],
       ],
       fonts: [sabersCicleSuperior],
+      coverFigure: 'dos-ponts-de-paper-amb-la-mateixa-llum',
+      figures: [
+        {
+          id: 'dos-ponts-de-paper-amb-la-mateixa-llum', section: 'formes', name: "Dos ponts de paper amb la mateixa llum", ratio: 2280 / 1320,
+          width: 100, position: 'center', wrap: false, anchor: 'lead',
+          variants: {
+            pla: {
+              src: 'illustracions/m106/dos-ponts-de-paper-amb-la-mateixa-llum-pla.png', thumbnail: 'illustracions/m106/miniatures/dos-ponts-de-paper-amb-la-mateixa-llum-pla.jpg',
+              alt: "Tall transversal de dos fulls A4, un de pla i un amb dues vores alçades 2 cm. Una vista de costat indica un buit comú de 15 cm.",
+              caption: "Els dos talls es dibuixen a escala comparable. Comprova quina geometria canvia i quins elements es mantenen.",
+              credit: "Món a mà · Seccions controlades segons la fitxa.",
+            },
+            atles: {
+              src: 'illustracions/m106/dos-ponts-de-paper-amb-la-mateixa-llum-atles.png', thumbnail: 'illustracions/m106/miniatures/dos-ponts-de-paper-amb-la-mateixa-llum-atles.jpg',
+              alt: "Dues maquetes de paper sobre llibres iguals amb una fitxa al centre. En la segona, les vores queden aixecades.",
+              caption: "Reconstruccions a la mateixa escala. Observa el buit de 15 cm entre llibres i com canvia el relleu de les vores.",
+              credit: "Món a mà · Maqueta tridimensional amb la geometria i les condicions de la fitxa.",
+            },
+          },
+        },
+        {
+          id: 'on-i-com-comptem-el-pes', section: 'carrega', name: "On i com comptem el pes?", ratio: 2280 / 1320,
+          width: 100, position: 'center', wrap: false, anchor: 'lead',
+          src: 'illustracions/m106/on-i-com-comptem-el-pes.png', thumbnail: 'illustracions/m106/miniatures/on-i-com-comptem-el-pes.jpg',
+          alt: "Esquema del punt de càrrega i sis recomptes d’exemple. El full pla aguanta 4, 5 i 4 fitxes. El plegat n’aguanta 10, 9 i 10.",
+          caption: "Recomptes d’exemple. Afegiu una fitxa igual cada vegada al centre. S’hi proposen 5 segons iguals per pas. La prova s’atura si el full toca la taula o cau la càrrega.",
+          credit: "Món a mà · Recompte d’exemple de la fitxa i interval proposat per a la prova.",
+        },
+        {
+          id: 'quina-part-conve-canviar-al-segon-model', section: 'millora', name: "Quina part convé canviar al segon model?", ratio: 2280 / 1320,
+          width: 100, position: 'center', wrap: false, anchor: 'lead',
+          variants: {
+            pla: {
+              src: 'illustracions/m106/quina-part-conve-canviar-al-segon-model-pla.png', thumbnail: 'illustracions/m106/miniatures/quina-part-conve-canviar-al-segon-model-pla.jpg',
+              alt: "Dos talls del mateix model plegat comparen vores de 2 i 3 cm. A baix hi ha dos espais per anotar els resultats.",
+              caption: "En aquesta proposta només es modifica l’alçada del plec. El full, els llibres, el buit i el punt de càrrega es mantenen.",
+              credit: "Món a mà · Exemple de millora aïllada segons el procediment de la fitxa.",
+            },
+            atles: {
+              src: 'illustracions/m106/quina-part-conve-canviar-al-segon-model-atles.png', thumbnail: 'illustracions/m106/miniatures/quina-part-conve-canviar-al-segon-model-atles.jpg',
+              alt: "Dues maquetes amb el mateix enquadrament i ampliacions dels plecs de 2 i 3 cm.",
+              caption: "Reconstruccions dels dos prototips. Fixa’t en el detall de la vora alçada. Prova tots dos models amb el mateix procediment abans de comparar resultats.",
+              credit: "Món a mà · Maqueta tridimensional amb la geometria i les condicions de la fitxa.",
+            },
+          },
+        },
+      ],
+      figureStyles: [
+        { id: 'pla', label: 'Pla', description: "Compara el tall i identifica què es manté igual quan es canvia el plec." },
+        { id: 'atles', label: 'Atles', description: "Observa la profunditat del buit, el relleu de les vores i el punt de càrrega." },
+      ],
       apartats: [
         apartat('condicions', 'Un repte amb tres condicions',
           'El **prototip** ha de cobrir un buit de 15 cm, fer servir un full A4 i aguantar tantes fitxes iguals com pugui.',
@@ -2566,6 +2710,33 @@ window.variantsMaterials ??= {};
       descripcio: 'Escriu i comprova instruccions en blocs per a un robot i substitueix repeticions per un bucle.',
       curriculum: [['disseny', 'depurar', 'Descompon un recorregut, identifica patrons, empra bucles i comprova i depura una seqüència.']],
       fonts: [sabersCicleSuperior, ['Code.org · Depuració en un laberint', 'https://studio.code.org/courses/coursec-2025/units/1/lessons/4/levels/2']],
+      coverFigure: 'del-robot-al-punt-darribada',
+      figures: [
+        {
+          id: 'del-robot-al-punt-darribada', section: 'graella', name: "Del robot al punt d’arribada", ratio: 2280 / 1280,
+          width: 100, position: 'center', wrap: false, anchor: 'lead',
+          src: 'illustracions/m107/del-robot-al-punt-darribada.png', thumbnail: 'illustracions/m107/miniatures/del-robot-al-punt-darribada.jpg',
+          alt: "Graella de cinc per cinc amb inici a A1, obstacles a C2 i B3 i destí a D3. El robot gira a D1.",
+          caption: "Ressegueix el recorregut amb un llapis. Des d’A1 mira cap a la dreta i a D1 gira sense canviar de casella.",
+          credit: "Món a mà · Seqüència simulada amb la graella i les instruccions de la fitxa.",
+        },
+        {
+          id: 'quan-es-repeteix-un-bloc-dinstruccions', section: 'bucle', name: "Quan es repeteix un bloc d’instruccions", ratio: 2280 / 1560,
+          width: 100, position: 'center', wrap: false, anchor: 'lead',
+          src: 'illustracions/m107/quan-es-repeteix-un-bloc-dinstruccions.png', thumbnail: 'illustracions/m107/miniatures/quan-es-repeteix-un-bloc-dinstruccions.jpg',
+          alt: "Sis instruccions individuals i tres blocs amb repeticions representen el mateix recorregut fins a D3.",
+          caption: "Executa les dues columnes. Comprova que el robot passa per les mateixes caselles i acaba mirant cap avall.",
+          credit: "Món a mà · Seqüència simulada amb la graella i les instruccions de la fitxa.",
+        },
+        {
+          id: 'trobar-la-primera-instruccio-que-falla', section: 'depurar', name: "Trobar la primera instrucció que falla", ratio: 2280 / 1380,
+          width: 100, position: 'center', wrap: false, anchor: 'lead',
+          src: 'illustracions/m107/trobar-la-primera-instruccio-que-falla.png', thumbnail: 'illustracions/m107/miniatures/trobar-la-primera-instruccio-que-falla.jpg',
+          alt: "Dues graelles comparen el gir correcte a D1 i un gir prematur a C1 que porta cap al bloqueig de C2.",
+          caption: "El robot gira massa aviat a C1 i el primer pas següent es troba C2 bloquejada. Canvia un sol nombre i torna a executar el programa des d’A1.",
+          credit: "Món a mà · Seqüència simulada amb la graella i les instruccions de la fitxa.",
+        },
+      ],
       apartats: [
         apartat('graella', 'Situem el robot, el destí i els obstacles',
           'Dibuixa una graella de 5 × 5. Les columnes són **A–E**, d’esquerra a dreta, i les files **1–5**, de dalt a baix. El robot és a **A1** i mira cap a la dreta. El destí és **D3**. Bloqueja **C2** i **B3**.',

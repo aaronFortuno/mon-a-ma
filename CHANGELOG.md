@@ -1,5 +1,10 @@
 # Historial de versions
 
+## 0.1.98 · 29 de novembre de 2026
+
+- Incorpora 13 figures i 17 làmines de l’M103 a l’M107, amb proves de flotabilitat, circuits, població, estructures i programació.
+- Marca les cinc fitxes al mapa curricular amb les il·lustracions pendents de validar.
+
 ## 0.1.97 · 29 de novembre de 2026
 
 - Incorpora 108 figures noves i 155 làmines a 45 fitxes de l’M043 a l’M087.
