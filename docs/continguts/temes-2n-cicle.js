@@ -421,6 +421,62 @@ window.variantsMaterials ??= {};
     description: 'Compara com aixequen una càrrega i tria la màquina més adient per a cada cas.',
     intro: 'A la classe volen posar una capsa de fusta en una plataforma baixa. Fan servir una capsa lleugera per provar maneres diferents d’aixecar-la.',
     curriculum: [['materia', 'palanca', 'Compara l’esforç amb una palanca i explica com una rampa i una politja fixa modifiquen la manera d’aplicar una força.']],
+    coverFigure: "palanca-dos-punts-de-forca",
+    figureStyles: [
+      {
+        "id": "pla",
+        "label": "Pla",
+        "description": "Compara la baixada de la mà als dos punts de força."
+      },
+      {
+        "id": "atles",
+        "label": "Atles",
+        "description": "Identifica el suport i les marques a la mateixa barra de fusta."
+      }
+    ],
+    figures: [
+      {
+        "id": "palanca-dos-punts-de-forca",
+        "section": "palanca",
+        "name": "Palanca amb dos punts de força",
+        "width": 100,
+        "position": "center",
+        "wrap": false,
+        "anchor": "lead",
+        "ratio": 1.6285714285714286,
+        "variants": {
+          "pla": {
+            "src": "illustracions/m135/palanca-dos-punts-de-forca-pla.png",
+            "thumbnail": "illustracions/m135/miniatures/palanca-dos-punts-de-forca-pla.jpg",
+            "alt": "Dos perfils de la mateixa palanca amb càrrega a la dreta del suport. Premem cap avall a l’esquerra, a 10 o 20 cm. La capsa puja igual en les dues proves i el tram de baixada de la mà és més llarg als 20 cm.",
+            "caption": "Compara els dos recorreguts de la mà. En quin punt empenyeries si volguessis fer menys força?",
+            "credit": "Món a mà · Diagrama original. Referència de mecànica: OpenStax, Physics, 9.3 Simple Machines."
+          },
+          "atles": {
+            "src": "illustracions/m135/palanca-dos-punts-de-forca-atles.png",
+            "thumbnail": "illustracions/m135/miniatures/palanca-dos-punts-de-forca-atles.jpg",
+            "alt": "Model de fusta amb una barra, un suport fix i una capsa lleugera. Un retall de la mateixa barra mostra les dues marques, situades a 10 i 20 cm del suport.",
+            "caption": "Localitza el suport al model i les marques al detall. Explica què fa la capsa quan prems cada marca.",
+            "credit": "Món a mà · Maqueta tridimensional original d’una prova d’aula."
+          }
+        }
+      },
+      {
+        "id": "rampa-i-politja-forca-i-recorregut",
+        "section": "rampa",
+        "name": "Rampa i politja: força i recorregut",
+        "width": 100,
+        "position": "center",
+        "wrap": false,
+        "anchor": "lead",
+        "ratio": 1.6521739130434783,
+        "src": "illustracions/m135/rampa-i-politja-forca-i-recorregut.png",
+        "thumbnail": "illustracions/m135/miniatures/rampa-i-politja-forca-i-recorregut.jpg",
+        "alt": "El mateix carretó puja per una rampa curta o per una de llarga fins a la mateixa alçada. A la politja fixa, una corda passa per la roda. Estirar l’extrem lliure cap avall fa pujar la càrrega de l’altre extrem.",
+        "caption": "Segueix els dos recorreguts del carretó i assenyala quin cap de la corda tibaries per aixecar la càrrega.",
+        "credit": "Món a mà · Esquemes originals de models d’aula. Referència: OpenStax, Physics, 9.3 Simple Machines."
+      }
+    ],
     apartats: [
       apartat('palanca', 'On convé fer força amb la palanca?',
         'Una **palanca** és una barra que gira al voltant d’un punt de suport. Si deixem el suport i la càrrega on són, podem fer menys força empenyent més lluny del suport.',
@@ -444,6 +500,62 @@ window.variantsMaterials ??= {};
     description: 'Fes una cerca guiada i compara dues fonts per comprovar on es farà un mercat.',
     intro: 'La Júlia vol anar al mercat del poble el dissabte 14 de novembre. Una pàgina parla de la plaça Major i una altra, de la plaça de l’Estació. El poble, el mercat i les fonts d’aquest cas són inventats.',
     curriculum: [['digital', 'comparar', 'Formula una cerca amb paraules concretes, compara l’autoria, la data i la pertinència de dues fonts, i diferencia una afirmació comprovable d’una opinió.']],
+    coverFigure: "dos-resultats-del-mercat",
+    figureStyles: [
+      {
+        "id": "pla",
+        "label": "Pla",
+        "description": "Compara les dues fonts i les seves dates."
+      },
+      {
+        "id": "atles",
+        "label": "Atles",
+        "description": "Localitza l’autoria, la data i la frase ampliada dins cada pàgina."
+      }
+    ],
+    figures: [
+      {
+        "id": "dos-resultats-del-mercat",
+        "section": "comparar",
+        "name": "Dos resultats del mercat",
+        "width": 100,
+        "position": "center",
+        "wrap": false,
+        "anchor": "lead",
+        "ratio": 1.5944055944055944,
+        "variants": {
+          "pla": {
+            "src": "illustracions/m136/dos-resultats-del-mercat-pla.png",
+            "thumbnail": "illustracions/m136/miniatures/dos-resultats-del-mercat-pla.jpg",
+            "alt": "Dues targetes. L’avís A, de l’organització del mercat, es va publicar el 12 de novembre i indica un canvi de plaça per al dissabte 14. El blog B, del 9 de novembre, parla del lloc habitual i hi afegeix una valoració.",
+            "caption": "Compara qui publica cada text i quan. Tria quin et serveix per saber on serà el mercat el dia 14 i assenyala una opinió.",
+            "credit": "Món a mà · Disseny i fonts digitals originals per a un cas fictici."
+          },
+          "atles": {
+            "src": "illustracions/m136/dos-resultats-del-mercat-atles.png",
+            "thumbnail": "illustracions/m136/miniatures/dos-resultats-del-mercat-atles.jpg",
+            "alt": "Dues pàgines fictícies obertes. Els detalls ampliats mostren l’autoria, la data i els inicis «Dissabte 14 de novembre» a la pàgina A i «Normalment» a la B.",
+            "caption": "Busca el detall ampliat a la pàgina d’on surt. Compara les dates i digues quines paraules situen en el temps cada afirmació.",
+            "credit": "Món a mà · Recreació original de les dues fonts digitals fictícies."
+          }
+        }
+      },
+      {
+        "id": "una-cerca-amb-paraules-clau",
+        "section": "cerca",
+        "name": "Una cerca amb paraules clau",
+        "width": 100,
+        "position": "center",
+        "wrap": false,
+        "anchor": "lead",
+        "ratio": 1.6521739130434783,
+        "src": "illustracions/m136/una-cerca-amb-paraules-clau.png",
+        "thumbnail": "illustracions/m136/miniatures/una-cerca-amb-paraules-clau.jpg",
+        "alt": "Seqüència que parteix d’una pregunta, proposa les paraules mercat, 14 novembre i ajuntament i deixa un espai per al poble. Dos resultats ficticis indiquen que s’ha d’obrir la pàgina.",
+        "caption": "Afegeix un nom de poble i digues quines dades comprovaries després d’obrir cadascun dels resultats.",
+        "credit": "Món a mà · Cercador fictici i esquema de producció pròpia."
+      }
+    ],
     apartats: [
       apartat('cerca', 'Quines paraules posarem al cercador?',
         'Per cercar informació, tria **paraules clau** que diguin què necessites saber. Pots posar l’activitat, el lloc i la data.',
@@ -468,6 +580,62 @@ window.variantsMaterials ??= {};
     description: 'Compara tres ombres i fes servir un model per explicar el dia i la nit.',
     intro: 'Un dia de primavera, en Biel marca l’ombra d’una vareta al pati. A la tarda la vareta continua al mateix lloc, però l’ombra ja no tapa la marca del matí.',
     curriculum: [['terra', 'model', 'Relaciona el canvi de les ombres i l’alternança del dia i la nit amb la rotació terrestre, i compara la durada de la claror en dues estacions.']],
+    coverFigure: "una-vareta-tres-ombres",
+    figureStyles: [
+      {
+        "id": "pla",
+        "label": "Pla",
+        "description": "Compara les direccions i les llargades de les tres ombres."
+      },
+      {
+        "id": "atles",
+        "label": "Atles",
+        "description": "Observa com el regle i el guix marquen cada mesura al mateix pati."
+      }
+    ],
+    figures: [
+      {
+        "id": "una-vareta-tres-ombres",
+        "section": "ombres",
+        "name": "Una vareta, tres ombres",
+        "width": 100,
+        "position": "center",
+        "wrap": false,
+        "anchor": "lead",
+        "ratio": 1.6285714285714286,
+        "variants": {
+          "pla": {
+            "src": "illustracions/m137/una-vareta-tres-ombres-pla.png",
+            "thumbnail": "illustracions/m137/miniatures/una-vareta-tres-ombres-pla.jpg",
+            "alt": "Planta del pati amb una rajola de color i una vareta de 20 cm. Des de la mateixa base, l’ombra de les 9 h fa 48 cm cap a l’oest, la de les 13.30 h fa 11 cm cap al nord i la de les 17 h fa 20 cm cap a l’est.",
+            "caption": "Compara les tres direccions i troba quina punta queda més a prop de la base.",
+            "credit": "Món a mà · Diagrama a escala relativa de les dades fictícies de la fitxa."
+          },
+          "atles": {
+            "src": "illustracions/m137/una-vareta-tres-ombres-atles.png",
+            "thumbnail": "illustracions/m137/miniatures/una-vareta-tres-ombres-atles.jpg",
+            "alt": "Tres vistes de la mateixa vareta i el mateix paviment. Al costat de cada ombra hi ha un regle i una marca de guix a la punta. Es conserven les dades de 48, 11 i 20 cm.",
+            "caption": "Busca el regle i el punt de guix. Mostra amb el dit des d’on i fins on mesuraries l’ombra.",
+            "credit": "Món a mà · Recreació tridimensional original amb llum controlada. Referència d’observació d’ombres: NSF NCAR, Shadow Science."
+          }
+        }
+      },
+      {
+        "id": "la-terra-gira-la-llum-queda-fixa",
+        "section": "model",
+        "name": "La Terra gira i la llum queda fixa",
+        "width": 100,
+        "position": "center",
+        "wrap": false,
+        "anchor": "lead",
+        "ratio": 1.6764705882352942,
+        "src": "illustracions/m137/la-terra-gira-la-llum-queda-fixa.png",
+        "thumbnail": "illustracions/m137/miniatures/la-terra-gira-la-llum-queda-fixa.jpg",
+        "alt": "Dues vistes d’un model d’aula amb la llanterna a l’esquerra i una pilota. La pilota gira amb la marca de la classe, que passa de la meitat il·luminada a la meitat fosca.",
+        "caption": "Segueix la marca de la classe mentre gira la pilota. Digues en quin moment és de dia en aquest punt.",
+        "credit": "Món a mà · Esquema original d’un model d’aula amb llanterna i pilota."
+      }
+    ],
     apartats: [
       apartat('ombres', 'Què podem observar al pati?',
         'L’**ombra** es forma al costat contrari d’on arriba la llum. Al llarg del dia, una mateixa vareta pot fer ombres de llargada i direcció diferents.',
@@ -498,6 +666,62 @@ window.variantsMaterials ??= {};
       ['Meteocat · Llegenda de símbols meteorològics', 'https://www.meteo.cat/prediccio/llegenda'],
       ['Meteocat · Com entendre la predicció', 'https://www.meteo.cat/wpweb/divulgacio/la-prediccio-meteorologica/prediccio/'],
     ],
+    coverFigure: "dissabte-costa-vall-i-muntanya",
+    figureStyles: [
+      {
+        "id": "pla",
+        "label": "Pla",
+        "description": "Compara la predicció de tres llocs a dues hores."
+      },
+      {
+        "id": "atles",
+        "label": "Atles",
+        "description": "Relaciona els llocs del mapa amb la costa, la vall i la carena en relleu."
+      }
+    ],
+    figures: [
+      {
+        "id": "dissabte-costa-vall-i-muntanya",
+        "section": "llegir",
+        "name": "Dissabte a la costa, la vall i la muntanya",
+        "width": 100,
+        "position": "center",
+        "wrap": false,
+        "anchor": "lead",
+        "ratio": 1.5405405405405406,
+        "variants": {
+          "pla": {
+            "src": "illustracions/m138/dissabte-costa-vall-i-muntanya-pla.png",
+            "thumbnail": "illustracions/m138/miniatures/dissabte-costa-vall-i-muntanya-pla.jpg",
+            "alt": "Dos mapes del dissabte 24 d’octubre. A les 10 h, Costa sol i 19 °C, Vall núvols i 14 °C, Muntanya pluja i 8 °C. A les 16 h, Costa núvols i 22 °C, Vall pluja i 18 °C, Muntanya núvols i 11 °C.",
+            "caption": "Busca la Vall a les dues hores. Fes servir la llegenda per descriure què canvia.",
+            "credit": "Món a mà · Mapa i dades ficticis. Llegenda de referència del Servei Meteorològic de Catalunya."
+          },
+          "atles": {
+            "src": "illustracions/m138/dissabte-costa-vall-i-muntanya-atles.png",
+            "thumbnail": "illustracions/m138/miniatures/dissabte-costa-vall-i-muntanya-atles.jpg",
+            "alt": "Dues vistes en relleu del mateix territori fictici. Les lletres A, B i C situen la costa, la fondalada i la carena. Les targetes donen els mateixos símbols i temperatures del Pla.",
+            "caption": "Segueix el riu des de la vall fins al mar i situa-hi els llocs de la predicció. Compara el temps de la vall i de la costa a les 16 h.",
+            "credit": "Món a mà · Maqueta tridimensional del territori fictici, construïda amb la geometria del mapa. Llegenda de referència del Servei Meteorològic de Catalunya."
+          }
+        }
+      },
+      {
+        "id": "llegir-prediccio-a-la-vall",
+        "section": "comparar",
+        "name": "Llegir la predicció a la vall",
+        "width": 100,
+        "position": "center",
+        "wrap": false,
+        "anchor": "lead",
+        "ratio": 1.6764705882352942,
+        "src": "illustracions/m138/llegir-prediccio-a-la-vall.png",
+        "thumbnail": "illustracions/m138/miniatures/llegir-prediccio-a-la-vall.jpg",
+        "alt": "El mateix porxo i el mateix camí de la vall a dues hores. A les 10 h hi ha núvols i 14 °C. A les 16 h es preveuen pluja i 18 °C.",
+        "caption": "Tria una hora per fer l’activitat a fora i explica com canviaries el pla si plogués.",
+        "credit": "Món a mà · Il·lustració original d’un indret i una predicció ficticis."
+      }
+    ],
     apartats: [
       apartat('llegir', 'On i quan s’espera aquest temps?',
         'Un mapa de **predicció** indica quin temps s’espera en un lloc i un moment. Mira primer el dia i l’hora. Després localitza el lloc i consulta la llegenda dels símbols.',
@@ -526,6 +750,62 @@ window.variantsMaterials ??= {};
       ['civica', 'proposta', 'Recull necessitats diferents, argumenta una millora per a un espai públic amb dades i identifica un canal de participació municipal.'],
       ['ecosocial', 'ombra', 'Observa la disponibilitat d’ombra i proposa una millora que ajudi a adaptar un espai públic als dies de calor amb un indicador de seguiment.'],
     ],
+    coverFigure: "una-placa-quatre-bancs",
+    figureStyles: [
+      {
+        "id": "pla",
+        "label": "Pla",
+        "description": "Compta els bancs a l’ombra i situa l’entrada."
+      },
+      {
+        "id": "atles",
+        "label": "Atles",
+        "description": "Observa com canvia l’ombra de l’arbre i on queda lliure el pas."
+      }
+    ],
+    figures: [
+      {
+        "id": "una-placa-quatre-bancs",
+        "section": "ombra",
+        "name": "Una plaça amb quatre bancs",
+        "width": 100,
+        "position": "center",
+        "wrap": false,
+        "anchor": "lead",
+        "ratio": 1.5405405405405406,
+        "variants": {
+          "pla": {
+            "src": "illustracions/m139/una-placa-quatre-bancs-pla.png",
+            "thumbnail": "illustracions/m139/miniatures/una-placa-quatre-bancs-pla.jpg",
+            "alt": "Dues plantes d’una plaça de quatre bancs. La trama indica ombra a A a les 12 h i a B i C a les 16 h. El banc D queda al sol a les dues hores, al costat del camí que entra a la plaça.",
+            "caption": "Compta els bancs amb ombra a cada hora i localitza el banc que queda al sol en totes dues vistes.",
+            "credit": "Món a mà · Plànol original d’una plaça i una observació fictícies."
+          },
+          "atles": {
+            "src": "illustracions/m139/una-placa-quatre-bancs-atles.png",
+            "thumbnail": "illustracions/m139/miniatures/una-placa-quatre-bancs-atles.jpg",
+            "alt": "Dues vistes en volum des del mateix lloc. Es veuen l’arbre, el mur, els quatre bancs i el camí principal. L’ombra de la capçada passa del banc A als bancs B i C.",
+            "caption": "Mira cap on es desplaça l’ombra de l’arbre. Assenyala el banc D i segueix el pas que cal deixar lliure.",
+            "credit": "Món a mà · Maqueta original en 3D amb dues direccions de llum, feta per al cas fictici."
+          }
+        }
+      },
+      {
+        "id": "dues-necessitats-una-proposta",
+        "section": "proposta",
+        "name": "Dues necessitats, una proposta",
+        "width": 100,
+        "position": "center",
+        "wrap": false,
+        "anchor": "lead",
+        "ratio": 1.5405405405405406,
+        "src": "illustracions/m139/dues-necessitats-una-proposta.png",
+        "thumbnail": "illustracions/m139/miniatures/dues-necessitats-una-proposta.jpg",
+        "alt": "Vista de prop del banc D i el pas d’entrada. Una veïna demana seure a l’ombra i en Pau demana espai per al cotxet. Al costat hi ha espai per indicar el destinatari i respondre tres preguntes.",
+        "caption": "Escriu a qui adreçaries la proposta, quina millora demanes i quina observació et serviria per valorar-la.",
+        "credit": "Món a mà · Activitat i recreació originals d’una plaça fictícia."
+      }
+    ],
     apartats: [
       apartat('ombra', 'On es pot seure a l’ombra?',
         'Tenir un lloc per descansar a l’ombra ajuda a **adaptar la plaça als dies de calor**. Podem mirar en quins bancs hi ha ombra i a quines hores.',
@@ -551,6 +831,62 @@ window.variantsMaterials ??= {};
     description: 'Tria un instrument i una unitat, llegeix les marques i compara les mesures de dos equips.',
     intro: 'Al planter de la classe volem deixar espai entre els testos i saber quanta aigua surt de la regadora en mig minut. Per fer-ho, necessitem tres mesures diferents.',
     curriculum: [['indagacio', 'comparar', 'Tria instruments i unitats adequats, llegeix escales graduades i compara mesures preses en condicions semblants.']],
+    coverFigure: "llegir-una-gerra-graduada",
+    figureStyles: [
+      {
+        "id": "pla",
+        "label": "Pla",
+        "description": "Segueix la línia de mirada i llegeix les divisions de la gerra."
+      },
+      {
+        "id": "atles",
+        "label": "Atles",
+        "description": "Relaciona la gerra del planter amb el detall del nivell de l’aigua."
+      }
+    ],
+    figures: [
+      {
+        "id": "llegir-una-gerra-graduada",
+        "section": "lectura",
+        "name": "Llegir una gerra graduada",
+        "width": 100,
+        "position": "center",
+        "wrap": false,
+        "anchor": "lead",
+        "ratio": 1.6285714285714286,
+        "variants": {
+          "pla": {
+            "src": "illustracions/m140/llegir-una-gerra-graduada-pla.png",
+            "thumbnail": "illustracions/m140/miniatures/llegir-una-gerra-graduada-pla.jpg",
+            "alt": "Gerra transparent sobre una taula. La línia de mirada és horitzontal i coincideix amb el punt més baix de l’aigua. Entre 100 i 200 mL, l’escala està dividida en deu intervals iguals.",
+            "caption": "Comença a 100 mL. Compta els intervals fins al punt més baix de l’aigua i digues quants mil·lilitres hi ha.",
+            "credit": "Món a mà · Diagrama original d’un instrument de mesura. Referència de lectura del menisc: NIST, GMP 3."
+          },
+          "atles": {
+            "src": "illustracions/m140/llegir-una-gerra-graduada-atles.png",
+            "thumbnail": "illustracions/m140/miniatures/llegir-una-gerra-graduada-atles.jpg",
+            "alt": "La mateixa gerra graduada al planter. Una ampliació de l’escala mostra el punt més baix de la corba de l’aigua, al cinquè interval després de 100 mL.",
+            "caption": "Relaciona el retall amb la gerra sencera. Assenyala on faries coincidir la mirada i llegeix l’escala.",
+            "credit": "Món a mà · Recreació original del planter amb la mateixa geometria de la gerra."
+          }
+        }
+      },
+      {
+        "id": "tres-instruments-per-al-planter",
+        "section": "eines",
+        "name": "Tres instruments per al planter",
+        "width": 100,
+        "position": "center",
+        "wrap": false,
+        "anchor": "lead",
+        "ratio": 1.7014925373134329,
+        "src": "illustracions/m140/tres-instruments-per-al-planter.png",
+        "thumbnail": "illustracions/m140/miniatures/tres-instruments-per-al-planter.jpg",
+        "alt": "Tres instruments de reg. El zero del regle coincideix amb la vora d’un test. La gerra recull l’aigua de la regadora en mil·lilitres. El cronòmetre marca 30 segons.",
+        "caption": "Tria quin instrument faries servir per mesurar la distància, el volum i el temps. Mostra a partir d’on llegiries el regle.",
+        "credit": "Món a mà · Il·lustració original d’una prova de reg imaginada."
+      }
+    ],
     apartats: [
       apartat('eines', 'Què volem mesurar?',
         'Per fer una **mesura** triem la unitat i l’instrument segons què volem saber. Una llargada, una quantitat d’aigua i un temps es mesuren amb eines diferents.',
@@ -581,6 +917,62 @@ window.variantsMaterials ??= {};
       ['NHLBI · L’aparell respiratori', 'https://www.nhlbi.nih.gov/es/salud/pulmones/sistema-respiratorio'],
       ['NIDDK · Els ronyons i el seu funcionament', 'https://www.niddk.nih.gov/health-information/informacion-de-la-salud/enfermedades-rinones/rinones-funcionamiento'],
     ],
+    coverFigure: "dos-camins-fins-al-muscul",
+    figureStyles: [
+      {
+        "id": "pla",
+        "label": "Pla",
+        "description": "Segueix els dos camins fins al mateix múscul."
+      },
+      {
+        "id": "atles",
+        "label": "Atles",
+        "description": "Examina a la silueta els punts on l’oxigen i el sucre entren a la sang."
+      }
+    ],
+    figures: [
+      {
+        "id": "dos-camins-fins-al-muscul",
+        "section": "sang",
+        "name": "Dos camins fins al múscul",
+        "width": 100,
+        "position": "center",
+        "wrap": false,
+        "anchor": "lead",
+        "ratio": 1.6170212765957446,
+        "variants": {
+          "pla": {
+            "src": "illustracions/m141/dos-camins-fins-al-muscul-pla.png",
+            "thumbnail": "illustracions/m141/miniatures/dos-camins-fins-al-muscul-pla.jpg",
+            "alt": "L’oxigen de l’aire arriba a la sang pels alvèols. El sucre senzill del pa digerit passa de l’intestí prim a la sang. El cor impulsa per vasos la sang que arriba al mateix múscul.",
+            "caption": "Segueix el cercle de l’oxigen i el quadrat del sucre senzill. En quin punt del recorregut de cadascun entren a la sang?",
+            "credit": "Món a mà · Esquema original. Referències d’anatomia escolar: NIDDK i NHLBI."
+          },
+          "atles": {
+            "src": "illustracions/m141/dos-camins-fins-al-muscul-atles.png",
+            "thumbnail": "illustracions/m141/miniatures/dos-camins-fins-al-muscul-atles.jpg",
+            "alt": "Silueta amb pulmons, cor, intestí prim i un múscul. El detall A mostra l’oxigen que passa de l’aire de l’alvèol al capil·lar. El detall B mostra el sucre senzill que travessa la paret intestinal i arriba a un vas.",
+            "caption": "Localitza els detalls A i B a la silueta. En cada detall, digues quina substància es mou i cap a on.",
+            "credit": "Món a mà · Il·lustració anatòmica simplificada original. Referències: NIDDK i NHLBI."
+          }
+        }
+      },
+      {
+        "id": "tres-sortides-del-cos",
+        "section": "rebuig",
+        "name": "Tres sortides del cos",
+        "width": 100,
+        "position": "center",
+        "wrap": false,
+        "anchor": "lead",
+        "ratio": 1.6285714285714286,
+        "src": "illustracions/m141/tres-sortides-del-cos.png",
+        "thumbnail": "illustracions/m141/miniatures/tres-sortides-del-cos.jpg",
+        "alt": "Tres files mostren el diòxid de carboni de la sang a l’aire dels pulmons, substàncies de rebuig i part de l’aigua als ronyons, i les restes digestives que continuen pel tub digestiu. Els urèters porten l’orina a la bufeta.",
+        "caption": "Assenyala els dos recorreguts que comencen a la sang i segueix el que continua per l’intestí gros.",
+        "credit": "Món a mà · Esquema original. Referència sobre el sistema urinari: NIDDK."
+      }
+    ],
     apartats: [
       apartat('menjar', 'Què passa amb un tros de pa?',
         'La **digestió** transforma els aliments. A l’**intestí prim**, molts nutrients passen cap a la sang i es poden repartir pel cos.',
@@ -605,6 +997,62 @@ window.variantsMaterials ??= {};
     intro: 'La classe vol que el llum d’una maqueta del racó de lectura s’encengui quan hi ha poca claror. Per provar la idea, imaginem un sensor i un programa que encén i apaga un llum.',
     curriculum: [['disseny', 'prova-sensor', 'Construeix i prova una seqüència que llegeix un sensor i controla una sortida amb una condició.']],
     sources: [['Micro:bit Educational Foundation · Un mesurador de llum', 'https://www.microbit.org/projects/make-it-code-it/energy-light-meter/']],
+    coverFigure: "quan-sencen-el-llum",
+    figureStyles: [
+      {
+        "id": "pla",
+        "label": "Pla",
+        "description": "Segueix la condició del programa i el retorn a la lectura."
+      },
+      {
+        "id": "atles",
+        "label": "Atles",
+        "description": "Compara què fa el mateix llum en dues situacions de claror."
+      }
+    ],
+    figures: [
+      {
+        "id": "quan-sencen-el-llum",
+        "section": "condicio",
+        "name": "Quan s’encén el llum?",
+        "width": 100,
+        "position": "center",
+        "wrap": false,
+        "anchor": "lead",
+        "ratio": 1.6642335766423357,
+        "variants": {
+          "pla": {
+            "src": "illustracions/m142/quan-sencen-el-llum-pla.png",
+            "thumbnail": "illustracions/m142/miniatures/quan-sencen-el-llum-pla.jpg",
+            "alt": "Diagrama amb una pregunta. Si el valor del sensor és inferior a 40, encén el llum. Amb 40 o més, l’apaga. Després de totes dues decisions, el programa torna a llegir el sensor.",
+            "caption": "Segueix els dos camins del programa. Explica què fa després d’encendre o apagar el llum.",
+            "credit": "Món a mà · Diagrama original. Referència per al sensor de llum: Micro:bit Educational Foundation."
+          },
+          "atles": {
+            "src": "illustracions/m142/quan-sencen-el-llum-atles.png",
+            "thumbnail": "illustracions/m142/miniatures/quan-sencen-el-llum-atles.jpg",
+            "alt": "Dues vistes de la mateixa maqueta d’un racó de lectura. El sensor és vora el llibre. Amb la lectura 20 el llum és encès i amb la lectura 75 és apagat.",
+            "caption": "Assenyala què mesura el sensor i explica amb la regla del Pla per què el llum canvia d’estat.",
+            "credit": "Món a mà · Maqueta tridimensional original recreada per al cas d’aula."
+          }
+        }
+      },
+      {
+        "id": "tres-lectures-del-sensor",
+        "section": "prova-sensor",
+        "name": "Tres lectures del sensor",
+        "width": 100,
+        "position": "center",
+        "wrap": false,
+        "anchor": "lead",
+        "ratio": 1.6764705882352942,
+        "src": "illustracions/m142/tres-lectures-del-sensor.png",
+        "thumbnail": "illustracions/m142/miniatures/tres-lectures-del-sensor.jpg",
+        "alt": "La lectura 20 encén el llum. La lectura 40 és el llindar i l’apaga. Amb 75 continua apagat. A sota hi ha espai per anotar una predicció amb 39 i comparar-la amb 40.",
+        "caption": "Prediu què farà el llum amb 39 i amb 40. Després comprova com canvia quan passes de 20 a 75.",
+        "credit": "Món a mà · Activitat original amb les dades de la fitxa."
+      }
+    ],
     apartats: [
       apartat('sensor', 'Quina informació llegeix el programa?',
         'Un **sensor de llum** mesura la claror i dona un valor. En el nostre model, els valors van de 0 a 255 i augmenten quan hi arriba més llum.',
@@ -632,6 +1080,62 @@ window.variantsMaterials ??= {};
     intro: 'Un grup voldria anar de l’entrada d’una plaça fins al casal. Per saber cap on caminar, té un plànol, una brúixola i alguns llocs que pot reconèixer.',
     curriculum: [['cartografia', 'itinerari', 'Orienta un plànol amb la brúixola i descriu un itinerari amb punts cardinals i referències que permeten comprovar la posició.']],
     sources: [['Réseau Canopé · Els punts cardinals', 'https://lesfondamentaux.reseau-canope.fr/fileadmin/user_upload/fiches_pedagogiques/Fondamentaux_FE203_CatalanEls_punts_cardinals.pdf']],
+    coverFigure: "la-placa-i-el-nord",
+    figureStyles: [
+      {
+        "id": "pla",
+        "label": "Pla",
+        "description": "Localitza els llocs de la plaça amb la quadrícula."
+      },
+      {
+        "id": "atles",
+        "label": "Atles",
+        "description": "Relaciona la maqueta, el plànol i la punta nord de la brúixola."
+      }
+    ],
+    figures: [
+      {
+        "id": "la-placa-i-el-nord",
+        "section": "orientar",
+        "name": "La plaça i el nord",
+        "width": 100,
+        "position": "center",
+        "wrap": false,
+        "anchor": "lead",
+        "ratio": 1.6170212765957446,
+        "variants": {
+          "pla": {
+            "src": "illustracions/m143/la-placa-i-el-nord-pla.png",
+            "thumbnail": "illustracions/m143/miniatures/la-placa-i-el-nord-pla.jpg",
+            "alt": "Plànol d’una plaça fictícia de quatre per quatre caselles, amb el nord cap a dalt. L’entrada és a A4, la font a A2, l’arbre a C2 i el casal a D2.",
+            "caption": "Localitza la font, l’arbre i el casal a la fila 2. Indica si l’arbre queda a l’est o a l’oest de la font.",
+            "credit": "Món a mà · Plànol original d’una plaça fictícia."
+          },
+          "atles": {
+            "src": "illustracions/m143/la-placa-i-el-nord-atles.png",
+            "thumbnail": "illustracions/m143/miniatures/la-placa-i-el-nord-atles.jpg",
+            "alt": "Maqueta de la mateixa plaça amb els quatre llocs a les mateixes caselles. En un detall, la punta nord de l’agulla de la brúixola coincideix amb la direcció de la fletxa nord al plànol.",
+            "caption": "Comprova que els quatre llocs coincideixen amb el Pla. Assenyala què et permet orientar el plànol.",
+            "credit": "Món a mà · Axonometria original i detall d’una brúixola escolar."
+          }
+        }
+      },
+      {
+        "id": "de-lentrada-al-casal-amb-bruixola",
+        "section": "itinerari",
+        "name": "De l’entrada al casal amb brúixola",
+        "width": 100,
+        "position": "center",
+        "wrap": false,
+        "anchor": "lead",
+        "ratio": 1.6285714285714286,
+        "src": "illustracions/m143/de-lentrada-al-casal-amb-bruixola.png",
+        "thumbnail": "illustracions/m143/miniatures/de-lentrada-al-casal-amb-bruixola.jpg",
+        "alt": "Dos plànols de la plaça amb sortida i arribada. El primer proposa anar dues caselles al nord i tres a l’est. El segon tanca el tram d’A2 a B2 i manté disponible la fila 3.",
+        "caption": "Traça el primer recorregut i comprova que passa per C2. Troba una volta pel segon plànol i escriu-ne les instruccions.",
+        "credit": "Món a mà · Activitat original amb la mateixa quadrícula."
+      }
+    ],
     apartats: [
       apartat('referencies', 'Com sabem on som?',
         'Una **referència** és un lloc o un objecte que podem reconèixer tant al plànol com a la plaça. Ens ajuda a situar-nos, com quan trobem l’entrada o la font.',
@@ -658,6 +1162,62 @@ window.variantsMaterials ??= {};
     intro: 'Fa uns 60.000 anys, grups de neandertals van fer estades a l’Abric Romaní, a Capellades. Les persones que hi excaven han trobat fogars, eines de pedra i restes d’animals. Què ens poden explicar?',
     curriculum: [['passat', 'restes', 'Interpreta restes arqueològiques i relaciona activitats del paleolític amb les proves que permeten proposar-les.']],
     sources: [['IPHES-CERCA · Les excavacions a l’Abric Romaní', 'https://comunicacio.iphes.cat/cat/news/new/369/category/1/noticies.html']],
+    coverFigure: "tres-pistes-dun-campament",
+    figureStyles: [
+      {
+        "id": "pla",
+        "label": "Pla",
+        "description": "Localitza les tres restes a la planta d’excavació."
+      },
+      {
+        "id": "atles",
+        "label": "Atles",
+        "description": "Compara textures i marques als detalls amb escala."
+      }
+    ],
+    figures: [
+      {
+        "id": "tres-pistes-dun-campament",
+        "section": "restes",
+        "name": "Tres pistes d’un campament",
+        "width": 100,
+        "position": "center",
+        "wrap": false,
+        "anchor": "lead",
+        "ratio": 1.6285714285714286,
+        "variants": {
+          "pla": {
+            "src": "illustracions/m144/tres-pistes-dun-campament-pla.png",
+            "thumbnail": "illustracions/m144/miniatures/tres-pistes-dun-campament-pla.jpg",
+            "alt": "Planta d’una safata d’excavació recreada. A situa carbó i pedres amb senyals de calor, B una pedra tallada i C un fragment d’os d’animal amb marques fines.",
+            "caption": "Localitza A, B i C al registre i descriu què observes en cada lloc.",
+            "credit": "Món a mà · Registre d’aula recreat. Cas de referència: Abric Romaní, IPHES-CERCA."
+          },
+          "atles": {
+            "src": "illustracions/m144/tres-pistes-dun-campament-atles.png",
+            "thumbnail": "illustracions/m144/miniatures/tres-pistes-dun-campament-atles.jpg",
+            "alt": "Tres detalls de la mateixa safata amb escala de cinc centímetres. S’hi veuen carbons i pedres, les cares d’una pedra tallada i solcs fins en un fragment d’os d’animal.",
+            "caption": "Relaciona els tres retalls amb la planta. Explica quin tret de l’os només es distingeix de prop.",
+            "credit": "Món a mà · Maqueta tridimensional original. Disposició fictícia basada en tipus de troballes de l’Abric Romaní."
+          }
+        }
+      },
+      {
+        "id": "de-la-troballa-a-la-pregunta",
+        "section": "interpretar",
+        "name": "De la troballa a la pregunta",
+        "width": 100,
+        "position": "center",
+        "wrap": false,
+        "anchor": "lead",
+        "ratio": 1.6285714285714286,
+        "src": "illustracions/m144/de-la-troballa-a-la-pregunta.png",
+        "thumbnail": "illustracions/m144/miniatures/de-la-troballa-a-la-pregunta.jpg",
+        "alt": "Una franja mostra les tres troballes. Una segona suggereix que el carbó i les pedres podrien indicar un fogar. Deixa espai per escriure què voldríem examinar de les marques de l’os.",
+        "caption": "Descriu una cosa que es veu i una que en podríem deduir. Escriu què et caldria observar de més a prop.",
+        "credit": "Món a mà · Activitat original amb les restes del registre recreat."
+      }
+    ],
     apartats: [
       apartat('moure', 'Per què es movien alguns grups?',
         'Durant el **paleolític**, molts grups es desplaçaven per trobar aliments i altres recursos. Podien fer estada en un lloc protegit i aprofitar el que hi havia a prop.',

@@ -1,5 +1,10 @@
 # Historial de versions
 
+## 0.1.121 · 29 de novembre de 2026
+
+- Incorpora 20 figures i 30 làmines de l’M135 a l’M144, amb variants Pla i Atles.
+- Marca les il·lustracions d’aquestes deu fitxes com a pendents de validar al mapa de cicle mitjà.
+
 ## 0.1.120 · 29 de novembre de 2026
 
 - Publica M155–M157 en esborrany, sobre proves justes, documents compartits i escales de mapes.
