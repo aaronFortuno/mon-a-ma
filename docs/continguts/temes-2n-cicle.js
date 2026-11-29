@@ -1580,4 +1580,52 @@ window.variantsMaterials ??= {};
     ],
     ampliacio: repte('El carrer fa una volta', 'Al mapa del barri, la línia recta ocupa dos intervals de 100 m. Un recorregut pels carrers té tres trams que ocupen un interval cadascun. Calcula les dues distàncies. Quina faries servir per explicar quant camina el grup?'),
   });
+
+  fitxa({
+    code: 'M158', id: 'tres-camins-per-a-les-pomes', title: 'Com arriba un aliment de qui el produeix a qui el compra?', theme: 'Producció, comerç i consum',
+    description: 'Segueix una collita de pomes fins a casa, al mercat i a la botiga i compara les opcions de compra.',
+    intro: 'La Mar ha collit 24 kg de pomes. En guardarà una part per a casa i en vendrà la resta de dues maneres. Seguim les pomes per veure qui intervé en cada camí.',
+    curriculum: [['reptes', 'camins-pomes', 'Distingeix el consum propi de la venda, identifica les feines de producció, distribució i venda, i compara opcions d’accés a un aliment.']],
+    sources: [['Departament d’Agricultura · Venda directa i circuits de venda', 'https://agricultura.gencat.cat/web/.content/04-alimentacio/venda-proximitat/enllacos-documents/fitxers-binaris/preguntes_respostes_decret_acreditacio_venda_proximitat.pdf']],
+    apartats: [
+      apartat('collita', 'Què en fem, d’una collita?',
+        '**Produir un aliment** inclou feines com conrear i collir. Una part de la collita es pot destinar al **consum propi** i una altra es pot vendre.',
+        [p('En el cas de la Mar, hi ha pomes que la seva família es quedarà per menjar. Abans de portar a vendre les altres pomes, la Mar les selecciona i les posa en caixes.')],
+        [passos('Digues qui ha collit les pomes.', 'Explica què farà la família amb les que es queda a casa.')]),
+      apartat('camins-pomes', 'Quins camins poden seguir les pomes?',
+        'Hi ha **venda directa** quan la pagesa ven a la persona que compra. En altres casos, hi intervenen persones o empreses que reuneixen, transporten o venen el producte.',
+        [taula(['Destí i quantitat', 'Qui hi intervé?'], [['Casa · 6 kg', 'La família es queda les pomes per menjar.'], ['Mercat · 6 kg', 'La Mar ven les pomes a la seva parada.'], ['Botiga · 12 kg', 'Una cooperativa les reuneix i les porta a la botiga, que les ven.']], 38),
+          repte('Segueix els tres camins', 'Dibuixa el camí fins a casa, fins al mercat i fins a la botiga. Marca on hi ha venda directa. Suma els quilos que la Mar destina a vendre.')],
+        [passos('6 kg es queden a casa i 6 kg van al mercat.', '12 kg passen per la cooperativa i arriben a la botiga.', 'Digues on ven la Mar directament.')]),
+      apartat('decidir-compra', 'Què fa més fàcil trobar l’aliment?',
+        'Les persones que compren poden valorar **quan** troben un aliment, **on** el poden comprar i com hi arriben.',
+        [p('En aquest cas imaginat, el mercat obre dissabte de 9 a 13 h i la botiga, de dilluns a dissabte de 9 a 19 h. Si vols comprar pomes dimarts a les 17 h, comprova quin lloc és obert. Si hi pots anar dissabte, també pots comparar la distància i el temps de desplaçament.')],
+        [passos('La botiga obre de dilluns a dissabte.', 'El mercat del cas només obre dissabte al matí.', 'Tria on es poden comprar les pomes dimarts a la tarda.')]),
+    ],
+    ampliacio: repte('Quan no hi ha mercat', 'Aquest dissabte s’anul·la el mercat. Proposa què podria fer la Mar amb els 6 kg que hi volia portar. Explica quin recorregut farien ara les pomes i com se n’assabentaria una família que sol comprar-les a la parada.'),
+  });
+
+  fitxa({
+    code: 'M159', id: 'un-acord-per-compartir-el-pati', title: 'Com podem resoldre un desacord al pati?', theme: 'Convivència i acords',
+    description: 'Escolta dues colles, compara dos repartiments i redacta un acord de pati que es pugui revisar.',
+    intro: 'El pati dura 20 minuts i dues colles volen fer servir la mateixa pista. La colla A vol jugar a pilota. La colla B vol assajar un ball. Decideixen parlar-ne abans de començar.',
+    curriculum: [['civica', 'acord-pati', 'Escolta necessitats diferents, acorda una manera de compartir un espai i revisa l’acord segons com ha funcionat.']],
+    sources: [['XTEC · Educació en el respecte i convivència', 'https://xtec.gencat.cat/ca/centres/projeducatiu/convivencia/recursos/valorsiactituds/educar-en-el-respecte/']],
+    apartats: [
+      apartat('escoltar', 'Què necessita cada colla?',
+        'Per entendre un **desacord**, escoltem què vol cadascú i per què ho vol. Podem repetir amb les nostres paraules el que hem entès i preguntar si és correcte.',
+        [p('La colla A necessita una zona delimitada per jugar a pilota. La colla B vol prou espai per moure’s amb tranquil·litat. Totes dues poden explicar què els va bé sense interrompre la persona que parla.')],
+        [passos('Escolta la primera colla.', 'Escolta la segona colla.', 'Digues una cosa que necessita cadascuna.')]),
+      apartat('acord-pati', 'Com podem compartir la pista?',
+        'Un **acord** diu què farà cada grup i quan ho farà. Les dues colles han de poder entendre i explicar la proposta.',
+        [taula(['Proposta', 'Com es reparteixen els 20 minuts?'], [['Acord 1', 'Cada colla té 10 minuts cada dia. Cada dia canvia la colla que comença.'], ['Acord 2', 'Una colla té 20 minuts cada dia. Les colles s’alternen els dies.']], 38),
+          repte('Escriviu un acord de prova', 'Trieu una de les dues propostes o combineu-les. Anoteu qui farà servir la pista, quan ho farà, quin senyal marcarà el canvi i quin dia en parlareu per revisar-ho.')],
+        [passos('Tria si repartiríeu els minuts o els dies.', 'Digues a qui toca començar.', 'Tria un dia per parlar de com ha anat.')]),
+      apartat('revisar-acord', 'Com sabrem si l’acord funciona?',
+        'Després de provar un acord, escoltem les dues colles. Podem comprovar si s’han seguit els torns i si cadascuna ha pogut fer l’activitat.',
+        [p('Podeu portar un registre senzill durant uns dies. Anoteu qui ha fet servir la pista i si s’ha pogut fer el canvi a l’hora acordada. Si hi ha una dificultat, expliqueu-la i proposeu un ajust.')],
+        [p('Al dia de revisió, digues si s’han respectat els torns i què canviaries.')]),
+    ],
+    ampliacio: repte('Què fem si plou un dia?', 'Amb l’acord 2, la colla A té torn dilluns i dimecres. La colla B té torn dimarts i dijous. Dilluns plou i la pista queda tancada. Proposa un canvi perquè totes dues puguin practicar i explica com el comunicaríeu.'),
+  });
 }

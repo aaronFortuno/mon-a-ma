@@ -1,5 +1,10 @@
 # Historial de versions
 
+## 0.1.122 · 29 de novembre de 2026
+
+- Publica M158 i M159 en esborrany, sobre el recorregut dels aliments i els acords de pati.
+- Vincula les fitxes al mapa de cicle mitjà i incorpora al repositori els cinc encàrrecs visuals del lot M155–M159.
+
 ## 0.1.121 · 29 de novembre de 2026
 
 - Incorpora 20 figures i 30 làmines de l’M135 a l’M144, amb variants Pla i Atles.
