@@ -194,6 +194,21 @@ window.variantsMaterials ??= {};
     ],
     figures: [
       {
+        "id": "dos-llocs-un-mateix-llibre",
+        "section": "necessitat",
+        "name": "Dos llocs, un mateix llibre",
+        "width": 100,
+        "position": "center",
+        "wrap": false,
+        "anchor": "lead",
+        "src": "illustracions/m132/dos-llocs-un-mateix-llibre.png",
+        "thumbnail": "illustracions/m132/miniatures/dos-llocs-un-mateix-llibre.jpg",
+        "alt": "Dues criatures assegudes de costat comparteixen un llibre obert en un faristol de cartró. Una segueix la lectura i l’altra gira una pàgina. La làmina proposa comprovar si totes dues poden llegir des del seu lloc i si el llibre es manté estable quan giren pàgina.",
+        "caption": "Decidiu què ha de permetre el faristol. Quan el proveu, escolteu què li costa a cadascú des del seu seient.",
+        "credit": "Món a mà · Escena recreada amb IA i retolació pròpia.",
+        "ratio": 2280 / 1280
+      },
+      {
         "id": "dos-faristols-per-al-mateix-llibre",
         "section": "prototip",
         "name": "Dos faristols per al mateix llibre",

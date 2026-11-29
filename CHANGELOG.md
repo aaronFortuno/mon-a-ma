@@ -1,5 +1,10 @@
 # Historial de versions
 
+## 0.1.111 · 29 de novembre de 2026
+
+- Afegeix a M132 una làmina per comprovar si dues persones poden llegir i girar les pàgines amb el mateix faristol.
+- La nova làmina es pot revisar en Suport, Base i Ampliació. M132 continua amb les il·lustracions pendents de validar.
+
 ## 0.1.110 · 29 de novembre de 2026
 
 - Revisa la cobertura visual de les cinc fitxes publicades de cicle mitjà.
