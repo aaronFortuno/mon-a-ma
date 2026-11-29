@@ -488,4 +488,61 @@ window.variantsMaterials ??= {};
     ],
     ampliacio: repte('Tornem al pati en una altra estació', 'Compara la llargada de l’ombra a les 13.30 h un dia de primavera i un dia d’hivern. Explica com marcaries el punt on poses la vareta, què mesuraries i què anotaries. Si el cel està molt tapat, decideix què faràs per poder comparar ombres visibles.'),
   });
+
+  fitxa({
+    code: 'M138', id: 'que-ens-diu-un-mapa-del-temps', title: 'Què ens diu un mapa del temps?', theme: 'Meteorologia',
+    description: 'Llegeix una predicció amb símbols i temperatures i decideix quan faries una activitat a fora.',
+    intro: 'Un grup vol sortir a la vall el dissabte 24 d’octubre. Pot fer l’activitat a les 10 h o a les 16 h. Abans de triar, consulta una predicció del temps per a un territori imaginat.',
+    curriculum: [['reptes', 'llegir', 'Llegeix el lloc, l’hora i la llegenda d’una predicció meteorològica, compara dues previsions i diferencia temps atmosfèric i clima.']],
+    sources: [
+      ['Meteocat · Llegenda de símbols meteorològics', 'https://www.meteo.cat/prediccio/llegenda'],
+      ['Meteocat · Com entendre la predicció', 'https://www.meteo.cat/wpweb/divulgacio/la-prediccio-meteorologica/prediccio/'],
+    ],
+    apartats: [
+      apartat('llegir', 'On i quan s’espera aquest temps?',
+        'Un mapa de **predicció** indica quin temps s’espera en un lloc i un moment. Mira primer el dia i l’hora. Després localitza el lloc i consulta la llegenda dels símbols.',
+        [p('En aquest exemple, un sol indica cel serè, un núvol indica cel ennuvolat i un núvol amb gotes indica pluja. Els nombres donen la temperatura prevista en graus Celsius (°C). Les dades del cas són imaginades.'),
+          taula(['Lloc', '10 h', '16 h'], [['Costa', 'Sol · 19 °C', 'Núvols · 22 °C'], ['Vall', 'Núvols · 14 °C', 'Pluja · 18 °C'], ['Muntanya', 'Pluja · 8 °C', 'Núvols · 11 °C']], 34)],
+        [p('A la vall, a les 10 h es preveuen núvols i 14 °C. A les 16 h es preveuen pluja i 18 °C.'),
+          passos('Troba el símbol de pluja.', 'Digues a quina hora es preveu pluja a la vall.')]),
+      apartat('comparar', 'Quina hora convé més per sortir?',
+        'Per comparar dues hores, mira **el mateix lloc** en totes dues. Una temperatura més alta pot anar acompanyada de pluja.',
+        [p('A les 16 h es preveu una temperatura més alta a la vall que a les 10 h. El símbol de la tarda indica pluja. La predicció ens ajuda a triar i es pot actualitzar quan arriben dades noves.'),
+          repte('Tria el millor moment', 'A quina hora faries l’activitat a fora? Cita una dada de la vall per justificar-ho i proposa una alternativa sota cobert si plou.')],
+        [passos('Tria les 10 h o les 16 h per sortir a la vall.', 'Completa «Triaria aquesta hora perquè es preveu…».', 'Digues què podríeu fer si plogués.')]),
+      apartat('clima', 'És el temps d’avui o el clima del lloc?',
+        'El **temps atmosfèric** descriu les condicions de l’atmosfera en un lloc i un moment. El **clima** descriu els patrons del temps en un lloc a partir d’observacions de molts anys.',
+        [p('La pluja prevista dissabte correspon al temps d’aquell dia. Per estudiar el clima de la vall, podem comparar quanta pluja hi ha hagut en molts octubres i veure què és habitual i què varia.')],
+        [p('Una predicció parla d’un dia. Per estudiar el clima calen dades de molts anys. Digues quin dels dos casos apareix a la taula.')]),
+    ],
+    ampliacio: repte('La predicció canvia', 'A les 9 h s’actualitza la predicció. Ara també s’espera pluja a la vall a les 10 h. Explica quina dada ha canviat, com ho comunicaries al grup i quin pla triaries amb la informació nova.'),
+  });
+
+  fitxa({
+    code: 'M139', id: 'una-proposta-a-lajuntament', title: 'Com podem fer arribar una proposta a l’ajuntament?', theme: 'Participació i cura de l’entorn',
+    description: 'Fes servir dades i escolta dues necessitats per proposar una millora a una plaça.',
+    intro: 'En una plaça imaginada, la classe vol que es pugui descansar a l’ombra en dies de calor. Abans d’escriure una proposta, observa els bancs i parla amb persones que fan servir la plaça.',
+    curriculum: [
+      ['civica', 'proposta', 'Recull necessitats diferents, argumenta una millora per a un espai públic amb dades i identifica un canal de participació municipal.'],
+      ['ecosocial', 'ombra', 'Observa la disponibilitat d’ombra i proposa una millora que ajudi a adaptar un espai públic als dies de calor amb un indicador de seguiment.'],
+    ],
+    apartats: [
+      apartat('ombra', 'On es pot seure a l’ombra?',
+        'Tenir un lloc per descansar a l’ombra ajuda a **adaptar la plaça als dies de calor**. Podem mirar en quins bancs hi ha ombra i a quines hores.',
+        [p('La classe mira els mateixos quatre bancs a les 12 h i a les 16 h del mateix dia. El banc D és al costat de l’entrada, a tocar del camí principal. Les observacions del cas són imaginades.'),
+          taula(['Banc', '12 h', '16 h'], [['A', 'Ombra', 'Sol'], ['B', 'Sol', 'Ombra'], ['C', 'Sol', 'Ombra'], ['D', 'Sol', 'Sol']], 30),
+          p('Amb dues observacions sabem què passa a aquestes hores. En un altre dia o estació, l’ombra pot caure en altres llocs.')],
+        [passos('A les 12 h només A queda a l’ombra.', 'A les 16 h, B i C queden a l’ombra.', 'El banc D queda al sol a totes dues hores.')]),
+      apartat('veus', 'Què necessita cadascú?',
+        'Escoltar les persones que fan servir la plaça ens ajuda a preparar una proposta que tingui en compte **necessitats diferents**.',
+        [p('Una veïna diu: «Quan arribo, m’agradaria poder seure a l’ombra a prop de l’entrada.» En Pau hi passa amb un cotxet i explica: «Necessito que el camí quedi lliure.» La classe busca maneres de fer ombra al banc D i conservar l’espai de pas.')],
+        [passos('Digues què necessita la veïna per descansar.', 'Digues què necessita en Pau per passar-hi.', 'Pensa una millora que tingui en compte les dues necessitats.')]),
+      apartat('proposta', 'A qui la fem arribar i què hi escrivim?',
+        'Una **proposta** explica què hem observat, què voldríem millorar i com sabríem si ha funcionat. També ha d’indicar a qui s’adreça.',
+        [p('Amb ajuda de l’escola, podem buscar al web de l’ajuntament el servei que s’ocupa de la plaça o el canal municipal de participació. Podem adjuntar el nostre recompte i un dibuix d’on es podria fer la millora.'),
+          repte('Escriviu una proposta', 'Adreceu-vos a l’ajuntament. Citeu una dada del banc D, proposeu una manera de donar-li ombra i expliqueu com deixareu lliure el camí. Digueu què observaríeu per saber si la millora funciona.')],
+        [passos('Completa «Hem vist que el banc D…».', 'Demana una millora que doni ombra i deixi el pas lliure.', 'Digues a qui enviaries la proposta.')]),
+    ],
+    ampliacio: repte('Comprovem si la millora funciona', 'Compareu plantar un arbre i posar un petit porxo. Penseu quan donaria ombra cada opció i quines cures necessitaria. Trieu dues hores i expliqueu com observaríeu el banc i el pas abans i després de la millora.'),
+  });
 }

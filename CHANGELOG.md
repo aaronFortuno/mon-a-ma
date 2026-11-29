@@ -1,5 +1,10 @@
 # Historial de versions
 
+## 0.1.113 · 29 de novembre de 2026
+
+- Publica M138 i M139 en esborrany, sobre la predicció meteorològica i una proposta a l’ajuntament.
+- Vincula els esborranys al mapa de cicle mitjà. La proposta a l’ajuntament treballa participació i adaptació a la calor.
+
 ## 0.1.112 · 29 de novembre de 2026
 
 - Publica M135–M137 en esborrany, sobre les màquines simples, la cerca digital i les ombres al llarg del dia.
