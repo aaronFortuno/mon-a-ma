@@ -1,5 +1,10 @@
 # Historial de versions
 
+## 0.1.115 · 29 de novembre de 2026
+
+- Publica M143 i M144 en esborrany, sobre l’orientació amb brúixola i la interpretació de restes del paleolític.
+- Les fitxes tenen Suport, Base i Ampliació i estan vinculades al mapa de cicle mitjà.
+
 ## 0.1.114 · 29 de novembre de 2026
 
 - Publica M140–M142 en esborrany, sobre els instruments de mesura, la nutrició del cos i la programació amb un sensor de llum.

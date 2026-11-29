@@ -625,4 +625,55 @@ window.variantsMaterials ??= {};
     ],
     ampliacio: repte('Ajustem quan s’encén', 'La classe puja el llindar de 40 a 60. Què farà ara el llum amb lectures de 39, 40, 59, 60 i 75? Tria una lectura que canviï de resposta i explica a què es deu.'),
   });
+
+  fitxa({
+    code: 'M143', id: 'orientar-nos-amb-la-bruixola', title: 'Com ens orientem quan no coneixem el camí?', theme: 'Orientació i brúixola',
+    description: 'Orienta un plànol amb una brúixola i guia algú per una plaça amb punts cardinals i referències.',
+    intro: 'Un grup voldria anar de l’entrada d’una plaça fins al casal. Per saber cap on caminar, té un plànol, una brúixola i alguns llocs que pot reconèixer.',
+    curriculum: [['cartografia', 'itinerari', 'Orienta un plànol amb la brúixola i descriu un itinerari amb punts cardinals i referències que permeten comprovar la posició.']],
+    sources: [['Réseau Canopé · Els punts cardinals', 'https://lesfondamentaux.reseau-canope.fr/fileadmin/user_upload/fiches_pedagogiques/Fondamentaux_FE203_CatalanEls_punts_cardinals.pdf']],
+    apartats: [
+      apartat('referencies', 'Com sabem on som?',
+        'Una **referència** és un lloc o un objecte que podem reconèixer tant al plànol com a la plaça. Ens ajuda a situar-nos, com quan trobem l’entrada o la font.',
+        [p('Dibuixa el plànol de la plaça imaginada amb quatre files i quatre columnes. Posa les lletres A, B, C i D d’esquerra a dreta, i els nombres de l’1 al 4 de dalt a baix. En aquest plànol la fletxa del nord apunta cap a dalt.'),
+          taula(['Referència', 'Casella'], [['Entrada', 'A4'], ['Font', 'A2'], ['Arbre', 'C2'], ['Casal', 'D2']], 52)],
+        [p('Marca l’entrada a A4, la font a A2, l’arbre a C2 i el casal a D2.'),
+          passos('Troba l’entrada i la font a la columna A.', 'Troba l’arbre i el casal a la fila 2.')]),
+      apartat('orientar', 'Com fem coincidir el plànol amb la plaça?',
+        'La punta marcada de l’agulla de la **brúixola** indica aproximadament el nord. Gira el plànol fins que la seva fletxa del nord apunti en el mateix sentit.',
+        [p('Deixa la brúixola plana i espera que l’agulla s’aturi. Aparta-la d’imants i d’objectes metàl·lics grans. Quan el plànol estigui orientat, comprova si la font es troba cap on la situa el plànol. Si mires cap al nord, tindràs l’est a la dreta i l’oest a l’esquerra.')],
+        [passos('Posa la brúixola plana.', 'Busca la punta que indica el nord.', 'Gira el plànol fins que la seva fletxa apunti igual.')]),
+      apartat('itinerari', 'Com anem de l’entrada al casal?',
+        'En un **itinerari** podem indicar cap on anem, quanta distància recorrem i quina referència trobarem abans de canviar de direcció.',
+        [p('Al plànol de la plaça, surt de l’entrada A4 i avança dues caselles cap al nord fins a la font A2. Des de la font, avança tres caselles cap a l’est. Passaràs pel costat de l’arbre C2 i arribaràs al casal D2.'),
+          repte('Guia una altra persona', 'Traça el camí i escriu els dos trams. Afegeix el nom del lloc on canviaràs de direcció i el d’una referència que et permeti comprovar el segon tram.')],
+        [passos('Des d’A4, puja dues caselles cap a la font.', 'A la font, avança tres caselles cap a l’est.', 'Digues quina referència trobes abans d’arribar.')]),
+    ],
+    ampliacio: repte('Tanquem un tram del camí', 'El tram entre la font A2 i la casella B2 està tancat. La fila 3 és transitable i s’hi pot entrar pels costats A i D. Troba una volta per arribar de la font al casal. Escriu la direcció i les caselles de cada tram.'),
+  });
+
+  fitxa({
+    code: 'M144', id: 'seguir-les-pistes-del-paleolitic', title: 'Com vivien els grups que es movien per trobar aliment?', theme: 'Prehistòria i arqueologia',
+    description: 'Llegeix tres restes d’una excavació escolar i explica què poden indicar sobre la vida al paleolític.',
+    intro: 'Fa uns 60.000 anys, grups de neandertals van fer estades a l’Abric Romaní, a Capellades. Les persones que hi excaven han trobat fogars, eines de pedra i restes d’animals. Què ens poden explicar?',
+    curriculum: [['passat', 'restes', 'Interpreta restes arqueològiques i relaciona activitats del paleolític amb les proves que permeten proposar-les.']],
+    sources: [['IPHES-CERCA · Les excavacions a l’Abric Romaní', 'https://comunicacio.iphes.cat/cat/news/new/369/category/1/noticies.html']],
+    apartats: [
+      apartat('moure', 'Per què es movien alguns grups?',
+        'Durant el **paleolític**, molts grups es desplaçaven per trobar aliments i altres recursos. Podien fer estada en un lloc protegit i aprofitar el que hi havia a prop.',
+        [p('Els animals i els aliments vegetals que es podien trobar canviaven segons el lloc i l’època de l’any. Un abric sota la roca podia protegir part del campament. Els grups podien tornar a un lloc en altres moments.')],
+        [p('Alguns grups canviaven de lloc per trobar menjar. Digues què podrien fer en un lloc protegit de la pluja.')]),
+      apartat('restes', 'Què trobem quan excavem?',
+        'Les **restes arqueològiques** són materials del passat que podem observar. També és important anotar on s’han trobat i quines restes hi havia a prop.',
+        [p('Les tres observacions següents formen un model d’aula inspirat en el jaciment.'),
+          taula(['Resta', 'Què hi observem?'], [['A · Carbó i pedres', 'Són junts i les pedres tenen senyals de calor.'], ['B · Pedra tallada', 'Té una vora tallant i senyals de talla.'], ['C · Os d’animal', 'A la superfície hi ha marques fines.']], 42)],
+        [passos('A és carbó amb pedres escalfades.', 'B és una pedra amb una vora tallant.', 'C és un os amb marques fines.')]),
+      apartat('interpretar', 'Què ens indiquen les restes?',
+        'A partir de les restes podem proposar una **interpretació**. Quan trobem carbó i pedres escalfades en un mateix punt, podem investigar si allà hi havia un fogar.',
+        [p('La pedra tallada indica que algú va treballar la pedra. Per saber com es feia servir, podem examinar el desgast de la vora. Si a l’os hi ha marques, n’estudiem la forma per veure si podrien haver-se fet en tallar la carn.'),
+          repte('De la resta a l’explicació', 'Tria A, B o C. Escriu què hi pots observar, què et fa pensar i quina altra pista t’ajudaria a comprovar-ho.')],
+        [passos('Tria la resta que pot indicar on es feia foc.', 'Digues què hi veus i què et fa pensar.')]),
+    ],
+    ampliacio: repte('Apareix un os lluny del fogar', 'L’equip troba un altre os amb marques més lluny de les restes de carbó. Abans de dir que tots dos ossos són de la mateixa estada, proposa què compararies. Pensa en la capa de terra, la posició i les marques.'),
+  });
 }
