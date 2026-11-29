@@ -1,5 +1,9 @@
 # Historial de versions
 
+## 0.1.109 · 29 de novembre de 2026
+
+- Completa la revisió dels 71 apartats de cicle superior amb les vuit làmines complementàries restants.
+
 ## 0.1.108 · 29 de novembre de 2026
 
 - Afegeix les primeres làmines complementàries dels apartats revisats de cicle superior, amb textos alternatius i peus.
