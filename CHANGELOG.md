@@ -1,5 +1,10 @@
 # Historial de versions
 
+## 0.1.97 · 29 de novembre de 2026
+
+- Incorpora 108 figures noves i 155 làmines a 45 fitxes de l’M043 a l’M087.
+- El mapa curricular identifica les fitxes amb il·lustracions pendents de validar.
+
 ## 0.1.96 · 28 de novembre de 2026
 
 - Revisa l’M038 amb un mapa compartit dels tres períodes i noves lectures del paisatge en Pla i Atles.

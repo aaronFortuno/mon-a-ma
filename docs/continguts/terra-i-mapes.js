@@ -3388,6 +3388,42 @@ window.quaderns ??= [];
           },
         },
       },
+      {
+        id: 'del-poble-a-labsis-de-sant-climent', section: 'boi', name: 'Del poble a l’absis de Sant Climent', ratio: 2280 / 1535,
+        width: 100, position: 'center', wrap: false, anchor: 'lead',
+        variants: {
+          pla: {
+            src: 'illustracions/m043/del-poble-a-labsis-de-sant-climent-pla.png', thumbnail: 'illustracions/m043/miniatures/del-poble-a-labsis-de-sant-climent-pla.jpg',
+            alt: 'Planta de Sant Climent de Taüll amb tres absis, campanar i files de pilars. Un punt marca l’absis central i una fletxa indica des d’on es veu a l’Atles.',
+            caption: 'Segueix la nau central amb el dit fins a l’absis marcat. El punt de vista indica el costat des d’on es veu a la fotografia.',
+            credit: 'Dibuix simplificat a partir d’un plànol conservat a l’Arxiu Fotogràfic del Centre Excursionista de Catalunya.',
+          },
+          atles: {
+            src: 'illustracions/m043/del-poble-a-labsis-de-sant-climent-atles.png', thumbnail: 'illustracions/m043/miniatures/del-poble-a-labsis-de-sant-climent-atles.jpg',
+            alt: 'Fotografia exterior de Sant Climent de Taüll. Un punt assenyala l’absis central, a la dreta del campanar. Les guies assenyalen el campanar i el sòcol de pedra.',
+            caption: 'Des de fora, busca el mateix absis que al plànol. Què deixa veure la fotografia de la forma del mur i de la pedra?',
+            credit: 'Fotografia de Félix, 16 de setembre de 2020, CC BY-SA 2.0. S’hi han afegit guies, marques i rètols. Làmina Pla i Atles de Món a mà.',
+          },
+        },
+      },
+      {
+        id: 'una-mateixa-nau-de-dues-maneres', section: 'santa-maria', name: 'Una mateixa nau, de dues maneres', ratio: 2280 / 1390,
+        width: 100, position: 'center', wrap: false, anchor: 'lead',
+        variants: {
+          pla: {
+            src: 'illustracions/m043/una-mateixa-nau-de-dues-maneres-pla.png', thumbnail: 'illustracions/m043/miniatures/una-mateixa-nau-de-dues-maneres-pla.jpg',
+            alt: 'Secció transversal de Santa Maria del Mar. La nau central és una mica més alta que les laterals. Les guies toquen un pilar, un arc apuntat i un finestral lateral projectat.',
+            caption: 'Compara l’alçada de les tres naus. Els finestrals laterals es mostren en projecció perquè en puguis relacionar l’alçada amb la dels arcs.',
+            credit: 'Secció didàctica a partir de la secció transversal de Barcelona gòtica i de la descripció de la basílica.',
+          },
+          atles: {
+            src: 'illustracions/m043/una-mateixa-nau-de-dues-maneres-atles.png', thumbnail: 'illustracions/m043/miniatures/una-mateixa-nau-de-dues-maneres-atles.jpg',
+            alt: 'Fotografia des d’una nau lateral de Santa Maria del Mar amb pilars de pedra, arcs apuntats repetits i un vitrall alt a la capçalera.',
+            caption: 'Mira entre els pilars cap a la capçalera. Localitza un finestral i segueix visualment el ritme dels arcs al fons.',
+            credit: 'Fotografia de JnCrlsMG, 12 d’octubre de 2015, CC BY-SA 4.0. Guies i rètols afegits.',
+          },
+        },
+      },
     ],
     sections: [
       section('romanic', 'Arcs rodons i pintures murals',
@@ -3408,12 +3444,19 @@ window.quaderns ??= [];
     collection: { id: 'medieval', title: 'L’edat mitjana' },
     theme: 'Història',
     figureStyles: [
-      { id: 'pla', label: 'Pla', description: 'Perfils per comparar la forma dels arcs i les obertures.' },
-      { id: 'atles', label: 'Atles', description: 'Vistes interiors per observar la llum i els materials.' },
+      { id: 'pla', label: 'Pla', description: 'Perfils, planta i secció per localitzar els elements.' },
+      { id: 'atles', label: 'Atles', description: 'Interiors i fotografies per veure la llum, la pedra i la profunditat.' },
     ],
     description: 'Distingeix elements del romànic i del gòtic i compara la Vall de Boí i Santa Maria del Mar.',
     curriculum: [{ row: 'medi:passat', section: 'santa-maria', note: 'Distingeix elements del romànic i del gòtic i compara la Vall de Boí i Santa Maria del Mar.' }],
     sources: [
+      ['Planta històrica de Sant Climent · Arxiu Fotogràfic del CEC', 'https://commons.wikimedia.org/wiki/File:Reproducci%C3%B3_del_pl%C3%A0nol_de_la_planta_de_l\'Esgl%C3%A9sia_de_Sant_Climent_de_Ta%C3%BCll.jpeg'],
+      ['Fotografia de Sant Climent · Félix · CC BY-SA 2.0', 'https://commons.wikimedia.org/wiki/File:Iglesia_de_Sant_Climent_de_Ta%C3%BCll.jpg'],
+      ['Llicència de la fotografia de Sant Climent · CC BY-SA 2.0', 'https://creativecommons.org/licenses/by-sa/2.0/'],
+      ['Santa Maria del Mar · L’edifici', 'https://www.santamariadelmar.barcelona/en/building/'],
+      ['Secció transversal de Santa Maria del Mar · Barcelona gòtica, pàg. 63', 'https://www.triangle.cat/pdfs/bgo-1.pdf'],
+      ['Fotografia de la nau lateral · JnCrlsMG · CC BY-SA 4.0', 'https://commons.wikimedia.org/wiki/File:Bas%C3%ADlica_de_Santa_Mar%C3%ADa_del_Mar_(Barcelona)_-_Nave_Lateral.jpg'],
+      ['Llicència de la fotografia de la nau lateral · CC BY-SA 4.0', 'https://creativecommons.org/licenses/by-sa/4.0/'],
       ['Centre del Romànic · Sant Climent de Taüll', 'https://www.centreromanic.com/esglesia/sant-climent-de-taull/'],
       ['Ajuntament de Barcelona · Santa Maria del Mar', 'https://guia.barcelona.cat/detall/visites-a-santa-maria-del-mar_99400477080.html'],
       ['UNESCO · Esglésies romàniques de la Vall de Boí', 'https://whc.unesco.org/en/list/988/'],
@@ -3425,6 +3468,43 @@ window.quaderns ??= [];
     id: 'materia-viva-i-cellules',
     title: 'La vida vista de prop',
     intro: 'Una fulla i un animal poden semblar molt diferents. Si els observem amb prou ampliació, hi reconeixem unitats petites que fan possible la vida.',
+    coverFigure: 'de-lorganisme-a-la-cellula',
+    figures: [
+      {
+        id: 'de-lorganisme-a-la-cellula', section: 'cellula', name: 'De l’organisme a la cèl·lula', ratio: 2280 / 1305,
+        width: 100, position: 'center', wrap: false, anchor: 'lead',
+        variants: {
+          pla: {
+            src: 'illustracions/m044/de-lorganisme-a-la-cellula-pla.png', thumbnail: 'illustracions/m044/miniatures/de-lorganisme-a-la-cellula-pla.jpg',
+            alt: 'Dibuix d’una planta d’elodea. Un requadre es repeteix d’una fulla al fragment, i d’un fragment als contorns de les cèl·lules.',
+            caption: 'Segueix els dos salts del requadre, dels centímetres de la planta als micròmetres de les cèl·lules. Les mides indiquen l’ordre de grandària.',
+            credit: 'Dibuix didàctic de producció pròpia.',
+          },
+          atles: {
+            src: 'illustracions/m044/de-lorganisme-a-la-cellula-atles.png', thumbnail: 'illustracions/m044/miniatures/de-lorganisme-a-la-cellula-atles.jpg',
+            alt: 'Un dibuix de l’elodea i una microfotografia de la punta d’una fulla. A la dreta es veu una ampliació exacta del requadre marcat sobre la microfotografia.',
+            caption: 'El retall surt de la mateixa microfotografia. Fixa’t en les parets que separen les cèl·lules. El 100× correspon a la captura al microscopi.',
+            credit: 'Microfotografia d’Elodea canadensis de Karl Gaff, 24 d’octubre de 2021, CC BY 4.0. Requadre i retall afegits. La font no inclou cap barra física calibrada.',
+          },
+        },
+      },
+      {
+        id: 'una-cellula-que-viu-sola-i-moltes-que-collaboren', section: 'organitzacio', name: 'Una cèl·lula que viu sola i moltes que col·laboren', ratio: 2280 / 1310,
+        width: 100, position: 'center', wrap: false, anchor: 'lead',
+        src: 'illustracions/m044/una-cellula-que-viu-sola-i-moltes-que-collaboren.png', thumbnail: 'illustracions/m044/miniatures/una-cellula-que-viu-sola-i-moltes-que-collaboren.jpg',
+        alt: 'Dues targetes. A l’esquerra el requadre envolta tota la cèl·lula d’un llevat. A la dreta el contorn aïlla una sola cèl·lula entre moltes en una fulla.',
+        caption: 'Assenyala la targeta en què una cèl·lula és l’organisme sencer. Les dues ampliacions són esquemàtiques.',
+        credit: 'Dibuix didàctic de producció pròpia.',
+      },
+      {
+        id: 'el-criteri-de-lorganitzacio-cellular', section: 'virus', name: 'El criteri de l’organització cel·lular', ratio: 2280 / 1310,
+        width: 100, position: 'center', wrap: false, anchor: 'lead',
+        src: 'illustracions/m044/el-criteri-de-lorganitzacio-cellular.png', thumbnail: 'illustracions/m044/miniatures/el-criteri-de-lorganitzacio-cellular.jpg',
+        alt: 'El llevat i l’alzina apareixen al marc dels organismes cel·lulars. La targeta del virus apareix a la dreta, fora del marc.',
+        caption: 'Agrupa els exemples segons si estan formats per cèl·lules. Què explica que el virus tingui un marc separat?',
+        credit: 'Esquema didàctic amb una targeta simbòlica de virus.',
+      },
+    ],
     sections: [
       section('materia', 'Què tenen en comú els éssers vius?',
         essencial('Els éssers vius estan formats per una o més **cèl·lules** i duen a terme funcions vitals.'),
@@ -3443,9 +3523,17 @@ window.quaderns ??= [];
   }, {
     collection: { id: 'vida', title: 'La diversitat de la vida' },
     theme: 'Éssers vius',
+    figureStyles: [
+      { id: 'pla', label: 'Pla', description: 'Dos salts d’ampliació amb el mateix requadre.' },
+      { id: 'atles', label: 'Atles', description: 'Una microfotografia amb el seu retall exacte.' },
+    ],
     description: 'Distingeix matèria viva, cèl·lules, organismes unicel·lulars i pluricel·lulars, i situa els virus al marge de la classificació cel·lular.',
     curriculum: [{ row: 'medi:vida', section: 'virus', note: 'Distingeix matèria viva, cèl·lules, organismes unicel·lulars i pluricel·lulars, i situa els virus al marge de la classificació cel·lular.' }],
     sources: [
+      ['Karl Gaff · Microfotografia de la punta d’una fulla d’elodea · CC BY 4.0', 'https://commons.wikimedia.org/wiki/File:Canadian_Pond_Weed_Leaf_Tip.jpg'],
+      ['Llicència de la microfotografia · CC BY 4.0', 'https://creativecommons.org/licenses/by/4.0/'],
+      ['Christian Fischer · Elodea canadensis · Referència morfològica', 'https://commons.wikimedia.org/wiki/File:ElodeaCanadensis.jpg'],
+      ['OpenStax · Comparació de cèl·lules eucariotes', 'https://openstax.org/books/biology-2e/pages/4-3-eukaryotic-cells'],
       ['OpenStax · Biologia', 'https://openstax.org/books/biology-2e/pages/1-introduction'],
       ['NHGRI · Virus', 'https://www.genome.gov/genetics-glossary/Virus'],
     ],
@@ -3455,6 +3543,43 @@ window.quaderns ??= [];
     id: 'biodiversitat-i-funcions',
     title: 'La vida fa moltes coses de maneres diferents',
     intro: 'Un faig no es mou com una formiga i totes dues espècies responen a l’entorn. Compararem com obtenen matèria i energia, com detecten canvis i com deixen descendència.',
+    coverFigure: 'tres-maneres-dobtenir-materia-i-energia',
+    figures: [
+      {
+        id: 'tres-maneres-dobtenir-materia-i-energia', section: 'nutricio', name: 'Tres maneres d’obtenir matèria i energia', ratio: 2280 / 1340,
+        width: 100, position: 'center', wrap: false, anchor: 'lead',
+        src: 'illustracions/m045/tres-maneres-dobtenir-materia-i-energia.png', thumbnail: 'illustracions/m045/miniatures/tres-maneres-dobtenir-materia-i-energia.jpg',
+        alt: 'Tres requadres amb una planta, un animal i un fong. Les fletxes mostren matèria que obtenen i una clau separada indica d’on obtenen energia.',
+        caption: 'Compara la matèria que obté cada organisme. La clau d’energia et permet trobar quin utilitza la llum i quins aprofiten l’energia dels nutrients.',
+        credit: 'Dibuix didàctic de producció pròpia.',
+      },
+      {
+        id: 'un-canvi-a-lentorn-i-una-resposta', section: 'relacio', name: 'Un canvi a l’entorn i una resposta', ratio: 2280 / 1640,
+        width: 100, position: 'center', wrap: false, anchor: 'lead',
+        variants: {
+          pla: {
+            src: 'illustracions/m045/un-canvi-a-lentorn-i-una-resposta-pla.png', thumbnail: 'illustracions/m045/miniatures/un-canvi-a-lentorn-i-una-resposta-pla.jpg',
+            alt: 'Dues seqüències amb fletxes. Una tija creix cap a la llum d’una finestra. Una granota se separa de la pedra al costat de la qual cau una fulla.',
+            caption: 'Separa el canvi a l’entorn de la resposta de cada ésser viu. Les fletxes marquen la llum, la caiguda de la fulla i el salt de la granota.',
+            credit: 'Dibuix didàctic de producció pròpia.',
+          },
+          atles: {
+            src: 'illustracions/m045/un-canvi-a-lentorn-i-una-resposta-atles.png', thumbnail: 'illustracions/m045/miniatures/un-canvi-a-lentorn-i-una-resposta-atles.jpg',
+            alt: 'La mateixa finestra i el mateix test abans i després que la tija creixi cap a la llum. La mateixa pedra abans i després que caigui una fulla i la granota s’aparti.',
+            caption: 'Utilitza el test, la finestra i la pedra per comparar els dos moments. El creixement de la tija té lloc al llarg de dies, i el salt succeeix de seguida.',
+            credit: 'Reconstrucció didàctica generada i retolada per a Món a mà.',
+          },
+        },
+      },
+      {
+        id: 'dues-formes-de-continuitat', section: 'reproduccio', name: 'Dues formes de continuïtat', ratio: 2280 / 1440,
+        width: 100, position: 'center', wrap: false, anchor: 'lead',
+        src: 'illustracions/m045/dues-formes-de-continuitat.png', thumbnail: 'illustracions/m045/miniatures/dues-formes-de-continuitat.jpg',
+        alt: 'La primera seqüència va d’una planta a una descendent a través de les llavors. La segona va d’una cèl·lula inicial a dues cèl·lules filles.',
+        caption: 'Localitza el punt de partida i la descendència en cada filera. En què es diferencia la descendència de fer-se més gran?',
+        credit: 'Esquema didàctic de dos exemples de reproducció. Mides esquemàtiques.',
+      },
+    ],
     sections: [
       section('nutricio', 'Obtenir matèria i energia',
         essencial('Amb la **nutrició**, els éssers vius obtenen matèria i energia per mantenir-se i créixer.'),
@@ -3473,9 +3598,15 @@ window.quaderns ??= [];
   }, {
     collection: { id: 'vida', title: 'La diversitat de la vida' },
     theme: 'Éssers vius',
+    figureStyles: [
+      { id: 'pla', label: 'Pla', description: 'Fletxes per distingir l’estímul i la resposta.' },
+      { id: 'atles', label: 'Atles', description: 'Vistes del mateix espai abans i després.' },
+    ],
     description: 'Relaciona biodiversitat, formes de vida i les funcions vitals de nutrició, relació i reproducció.',
     curriculum: [{ row: 'medi:vida', section: 'diversitat', note: 'Relaciona biodiversitat, formes de vida i les funcions vitals de nutrició, relació i reproducció.' }],
     sources: [
+      ['OpenStax · Respostes de les plantes a la llum', 'https://openstax.org/books/biology-2e/pages/30-6-plant-sensory-systems-and-responses'],
+      ['OpenStax · Els fongs', 'https://openstax.org/books/biology-2e/pages/24-1-characteristics-of-fungi'],
       ['OpenStax · Biologia', 'https://openstax.org/books/biology-2e/pages/1-introduction'],
     ],
   });
@@ -3484,6 +3615,33 @@ window.quaderns ??= [];
     id: 'classificar-vida',
     title: 'De l’espècie als grans grups',
     intro: 'Classificar és com ordenar molts llibres amb etiquetes. En biologia, canviem les etiquetes quan tenim proves noves sobre el parentiu.',
+    coverFigure: 'cap-dins-de-cap',
+    figures: [
+      {
+        id: 'cap-dins-de-cap', section: 'categories', name: 'Cap dins de cap', ratio: 2280 / 1460,
+        width: 100, position: 'center', wrap: false, anchor: 'lead',
+        src: 'illustracions/m046/cap-dins-de-cap.png', thumbnail: 'illustracions/m046/miniatures/cap-dins-de-cap.jpg',
+        alt: 'Set caixes niades classifiquen l’alzina des de Plantae fins a Quercus ilex. La família i el gènere tenen contorn gruixut i símbols diferents.',
+        caption: 'Segueix les caixes que contenen l’alzina. En la mateixa classificació, quin dels grups destacats és a dins de l’altre?',
+        credit: 'Classificació de referència amb un exemple per rang. Esquema propi.',
+      },
+      {
+        id: 'dos-sistemes-que-agrupen-de-manera-diferent', section: 'dominis', name: 'Dos sistemes que agrupen de manera diferent', ratio: 2280 / 1415,
+        width: 100, position: 'center', wrap: false, anchor: 'lead',
+        src: 'illustracions/m046/dos-sistemes-que-agrupen-de-manera-diferent.png', thumbnail: 'illustracions/m046/miniatures/dos-sistemes-que-agrupen-de-manera-diferent.jpg',
+        alt: 'Dos marcs separats. Un enumera els cinc regnes del model històric. L’altre indica els tres dominis i quins tenen cèl·lules amb nucli.',
+        caption: 'Llegeix els cinc regnes històrics de Whittaker i la proposta dels tres dominis de Woese i col·laboradors en els seus marcs respectius.',
+        credit: 'Comparació didàctica a partir de Whittaker (1969) i Woese, Kandler i Wheelis (1990).',
+      },
+      {
+        id: 'semblances-visibles-i-criteris-despecie', section: 'especies', name: 'Semblances visibles i criteris d’espècie', ratio: 2280 / 1340,
+        width: 100, position: 'center', wrap: false, anchor: 'lead',
+        src: 'illustracions/m046/semblances-visibles-i-criteris-despecie.png', thumbnail: 'illustracions/m046/miniatures/semblances-visibles-i-criteris-despecie.jpg',
+        alt: 'Fotografies de les fulles d’una alzina i d’una surera. Les fitxes sota les fotos indiquen el gènere Quercus compartit i els dos noms d’espècie diferents.',
+        caption: 'Les fulles comparteixen alguns trets. Busca el gènere de tots dos arbres i el nom científic de cadascuna de les espècies. Quina altra dada voldries consultar?',
+        credit: 'Fotografies retallades de Daniel Cahen i Clive Freedman, CC BY 4.0, documentades a GBIF 5938105065 i 5938055077.',
+      },
+    ],
     sections: [
       section('categories', 'Grups dins de grups',
         essencial('Una classificació pot anar de grups amplis a grups més concrets. Els rangs habituals són **regne, fílum o divisió, classe, ordre, família, gènere i espècie**.'),
@@ -3505,6 +3663,12 @@ window.quaderns ??= [];
     description: 'Practica les categories taxonòmiques i compara la classificació històrica en cinc regnes amb el model dels tres dominis.',
     curriculum: [{ row: 'medi:vida', section: 'dominis', note: 'Practica les categories taxonòmiques i compara la classificació històrica en cinc regnes amb el model dels tres dominis.' }],
     sources: [
+      ['Kew · Quercus ilex', 'https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:296290-1'],
+      ['Whittaker · New Concepts of Kingdoms of Organisms (1969)', 'https://doi.org/10.1126/science.163.3863.150'],
+      ['Woese, Kandler i Wheelis · Proposta dels tres dominis (1990)', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC54159/'],
+      ['Alzina · Daniel Cahen · GBIF 5938105065 · Fotografia CC BY 4.0', 'https://www.gbif.org/occurrence/5938105065'],
+      ['Surera · Clive Freedman · GBIF 5938055077 · Fotografia CC BY 4.0', 'https://www.gbif.org/occurrence/5938055077'],
+      ['Llicència de les fotografies · CC BY 4.0', 'https://creativecommons.org/licenses/by/4.0/'],
       ['OpenStax · Classificació i tres dominis', 'https://openstax.org/books/biology-2e/pages/1-2-themes-and-concepts-of-biology'],
     ],
   });
@@ -3513,6 +3677,63 @@ window.quaderns ??= [];
     id: 'vertebrats-i-entorn',
     title: 'Vertebrats que viuen en medis diferents',
     intro: 'Com pots saber que un ratpenat és mamífer i una balena també? Per classificar un animal necessitem més d’una pista sobre el seu cos.',
+    coverFigure: 'la-columna-es-pot-seguir-sota-formes-diferents',
+    figures: [
+      {
+        id: 'la-columna-es-pot-seguir-sota-formes-diferents', section: 'columna', name: 'La columna es pot seguir sota formes diferents', ratio: 2280 / 1540,
+        width: 100, position: 'center', wrap: false, anchor: 'lead',
+        variants: {
+          pla: {
+            src: 'illustracions/m047/la-columna-es-pot-seguir-sota-formes-diferents-pla.png', thumbnail: 'illustracions/m047/miniatures/la-columna-es-pot-seguir-sota-formes-diferents-pla.jpg',
+            alt: 'Perfil d’una perca, un colom i un conill. Un traç discontinu recorre la columna dins de cada cos.',
+            caption: 'Segueix el traç des del darrere del cap. On es corba més el camí de la columna?',
+            credit: 'Dibuix didàctic de producció pròpia.',
+          },
+          atles: {
+            src: 'illustracions/m047/la-columna-es-pot-seguir-sota-formes-diferents-atles.png', thumbnail: 'illustracions/m047/miniatures/la-columna-es-pot-seguir-sota-formes-diferents-atles.jpg',
+            alt: 'Una làmina d’esquelet de perca, una de colom i una fotografia d’esquelet de conill. En cada cas un cercle assenyala una vèrtebra i es repeteix en un retall ampliat.',
+            caption: 'Busca la mateixa crida gràfica en els tres esquelets. Els retalls ampliats permeten localitzar una de les peces de la columna.',
+            credit: 'Làmines de H. Ludwig i A. B. Meyer en domini públic. Fotografia del MAV–USP i Wagner Souza e Silva, CC BY-SA 4.0. Retalls i guies afegits.',
+          },
+        },
+      },
+      {
+        id: 'respirar-aire-en-un-medi-aquatic', section: 'mamifers', name: 'Respirar aire en un medi aquàtic', ratio: 2280 / 1350,
+        width: 100, position: 'center', wrap: false, anchor: 'lead',
+        variants: {
+          pla: {
+            src: 'illustracions/m047/respirar-aire-en-un-medi-aquatic-pla.png', thumbnail: 'illustracions/m047/miniatures/respirar-aire-en-un-medi-aquatic-pla.jpg',
+            alt: 'Perfil d’una perca sota l’aigua amb les brànquies marcades. Perfil d’un dofí mular a la superfície amb una fletxa que porta aire a l’espiracle.',
+            caption: 'Fixa’t en el lloc per on capta oxigen cadascun. En quin medi agafa aire el dofí?',
+            credit: 'Dibuix didàctic de producció pròpia.',
+          },
+          atles: {
+            src: 'illustracions/m047/respirar-aire-en-un-medi-aquatic-atles.png', thumbnail: 'illustracions/m047/miniatures/respirar-aire-en-un-medi-aquatic-atles.jpg',
+            alt: 'Reconstrucció d’una perca que neda sota l’aigua. Al costat hi ha un dofí mular amb l’espiracle per damunt de la superfície.',
+            caption: 'A la perca es veu l’opercle que cobreix les brànquies. Al dofí, segueix la guia fins a l’espiracle, per on pren aire.',
+            credit: 'Reconstrucció didàctica generada i retolada per a Món a mà.',
+          },
+        },
+      },
+      {
+        id: 'una-granota-en-dues-fases', section: 'peixos-amfibis', name: 'Una granota en dues fases', ratio: 2280 / 1310,
+        width: 100, position: 'center', wrap: false, anchor: 'lead',
+        variants: {
+          pla: {
+            src: 'illustracions/m047/una-granota-en-dues-fases-pla.png', thumbnail: 'illustracions/m047/miniatures/una-granota-en-dues-fases-pla.jpg',
+            alt: 'Tres perfils de granota roja. El capgròs té una cua llarga. A la transició hi apareixen potes, i l’adult ja no té cua.',
+            caption: 'Troba un canvi en el cos i un canvi en el medi. La transició representa un moment de la metamorfosi.',
+            credit: 'Dibuix didàctic de producció pròpia.',
+          },
+          atles: {
+            src: 'illustracions/m047/una-granota-en-dues-fases-atles.png', thumbnail: 'illustracions/m047/miniatures/una-granota-en-dues-fases-atles.jpg',
+            alt: 'Tres fotografies de granota roja en la mateixa orientació. Mostren un capgròs, una larva amb potes i cua i una granota adulta sobre fusta humida.',
+            caption: 'Compara la cua i les potes i mira en quin entorn apareix cada fase. Són vistes de detall i la mida orientativa de l’adult es dona a banda.',
+            credit: 'Viridiflavus, CC BY-SA 3.0, i Holger Krisp, CC BY 3.0. Fotografies retallades. La imatge de transició s’ha invertit horitzontalment.',
+          },
+        },
+      },
+    ],
     sections: [
       section('columna', 'Una columna a l’interior',
         essencial('Els **vertebrats** tenen columna vertebral. Amb l’esquelet intern poden sostenir el cos i protegir parts delicades.'),
@@ -3531,9 +3752,25 @@ window.quaderns ??= [];
   }, {
     collection: { id: 'vida', title: 'La diversitat de la vida' },
     theme: 'Éssers vius',
+    figureStyles: [
+      { id: 'pla', label: 'Pla', description: 'Perfils per seguir la columna, la respiració i els canvis corporals.' },
+      { id: 'atles', label: 'Atles', description: 'Esquelets documentats, vistes sota l’aigua i mostres d’una granota.' },
+    ],
     description: 'Compara peixos, amfibis, rèptils, ocells i mamífers amb trets observables i contraexemples.',
     curriculum: [{ row: 'medi:vida', section: 'mamifers', note: 'Compara peixos, amfibis, rèptils, ocells i mamífers amb trets observables i contraexemples.' }],
     sources: [
+      ['Làmina de l’esquelet de la perca · Hubert Ludwig · Domini públic', 'https://commons.wikimedia.org/wiki/File:Fischskelett-drawing.jpg'],
+      ['Làmina de l’esquelet del colom · Adolf Bernhard Meyer · 1879 · Domini públic', 'https://commons.wikimedia.org/wiki/File:Columba_livia_90.jpg'],
+      ['Esquelet de conill · MAV–USP i Wagner Souza e Silva · CC BY-SA 4.0', 'https://commons.wikimedia.org/wiki/File:Rabbit_skeleton_at_MAV-USP.jpg'],
+      ['Respiració del dofí mular · Smithsonian Ocean', 'https://ocean.si.edu/ocean-life/marine-mammals/common-bottlenose-dolphin'],
+      ['Capgròs de granota roja · Viridiflavus · CC BY-SA 3.0', 'https://commons.wikimedia.org/wiki/File:RanaTemporariaLarva2.jpg'],
+      ['Transició de granota roja · Viridiflavus · CC BY-SA 3.0', 'https://commons.wikimedia.org/wiki/File:Rana_Temporaria_-_Larva_Final_Stage.jpg'],
+      ['Granota roja adulta · Holger Krisp · CC BY 3.0', 'https://commons.wikimedia.org/wiki/File:Grasfrosch-Rana-temporaria-side.jpg'],
+      ['Granota roja · Fases i hàbitat · Naturalis', 'https://reptiles-and-amphibians.linnaeus.naturalis.nl/linnaeus_ng/app/views/species/taxon.php?id=98989'],
+      ['Granota roja · Guia de mides · Environmental Records Centre for Cornwall and the Isles of Scilly', 'https://erccis.org.uk/sites/default/files/uploads/FAQsWildlife/FAQs_Amphibians_in_Your_Garden2019.pdf'],
+      ['Llicència de la fotografia de conill · CC BY-SA 4.0', 'https://creativecommons.org/licenses/by-sa/4.0/'],
+      ['Llicència de les fotografies de les larves · CC BY-SA 3.0', 'https://creativecommons.org/licenses/by-sa/3.0/'],
+      ['Llicència de la fotografia de l’adult · CC BY 3.0', 'https://creativecommons.org/licenses/by/3.0/'],
       ['OpenStax · Biologia', 'https://openstax.org/books/biology-2e/pages/1-introduction'],
     ],
   });
@@ -3542,6 +3779,53 @@ window.quaderns ??= [];
     id: 'invertebrats-i-formes',
     title: 'Sis pistes per reconèixer invertebrats',
     intro: 'La majoria de les espècies animals no tenen columna vertebral. Una medusa i una formiga ens mostren fins a quin punt es poden assemblar poc.',
+    coverFigure: 'un-cos-en-anells-i-un-cos-amb-tentacles',
+    figures: [
+      {
+        id: 'un-cos-en-anells-i-un-cos-amb-tentacles', section: 'cucs', name: 'Un cos en anells i un cos amb tentacles', ratio: 2280 / 1320,
+        width: 100, position: 'center', wrap: false, anchor: 'lead',
+        variants: {
+          pla: {
+            src: 'illustracions/m048/un-cos-en-anells-i-un-cos-amb-tentacles-pla.png', thumbnail: 'illustracions/m048/miniatures/un-cos-en-anells-i-un-cos-amb-tentacles-pla.jpg',
+            alt: 'Un cuc de terra té anells repetits. Una hidra té tentacles al voltant de l’extrem superior.',
+            caption: 'Ressegueix els segments del cuc i busca d’on surten els tentacles de la hidra. Els dos detalls es mostren sense escala comuna.',
+            credit: 'Esquema didàctic de producció pròpia.',
+          },
+          atles: {
+            src: 'illustracions/m048/un-cos-en-anells-i-un-cos-amb-tentacles-atles.png', thumbnail: 'illustracions/m048/miniatures/un-cos-en-anells-i-un-cos-amb-tentacles-atles.jpg',
+            alt: 'Detall de la pell segmentada d’un cuc de terra i de la corona de tentacles d’una hidra d’aigua dolça.',
+            caption: 'Observa com es repeteixen els segments del cuc de terra i com es disposen els tentacles al voltant de la boca de la hidra.',
+            credit: 'Reconstrucció naturalista generada i retolada per a Món a mà.',
+          },
+        },
+      },
+      {
+        id: 'tres-invertebrats-de-formes-molt-diferents', section: 'marins', name: 'Tres invertebrats de formes molt diferents', ratio: 2280 / 1480,
+        width: 100, position: 'center', wrap: false, anchor: 'lead',
+        src: 'illustracions/m048/tres-invertebrats-de-formes-molt-diferents.png', thumbnail: 'illustracions/m048/miniatures/tres-invertebrats-de-formes-molt-diferents.jpg',
+        alt: 'Una esponja tubular, una estrella de mar de cinc braços i un musclo amb dues valves. Un requadre relaciona cada animal amb el detall ampliat.',
+        caption: 'Els detalls mostren porus petits de l’esponja, cinc braços al voltant del centre de l’estrella i la unió de les dues valves del musclo. Les mides són orientatives.',
+        credit: 'Reconstrucció naturalista generada i retolada per a Món a mà.',
+      },
+      {
+        id: 'potes-en-trams-i-unions-visibles', section: 'articulats', name: 'Potes en trams i unions visibles', ratio: 2280 / 1320,
+        width: 100, position: 'center', wrap: false, anchor: 'lead',
+        variants: {
+          pla: {
+            src: 'illustracions/m048/potes-en-trams-i-unions-visibles-pla.png', thumbnail: 'illustracions/m048/miniatures/potes-en-trams-i-unions-visibles-pla.jpg',
+            alt: 'Una pota del mig destacada en una formiga i el detall de tres trams, amb cercles a les articulacions.',
+            caption: 'Comença al cos i segueix la pota ampliada. On es poden moure dos trams l’un respecte de l’altre?',
+            credit: 'Esquema didàctic de producció pròpia.',
+          },
+          atles: {
+            src: 'illustracions/m048/potes-en-trams-i-unions-visibles-atles.png', thumbnail: 'illustracions/m048/miniatures/potes-en-trams-i-unions-visibles-atles.jpg',
+            alt: 'Perfil naturalista d’una formiga. Tres marques segueixen la pota del mig des del cos fins a les unions fèmur–tíbia i tíbia–tars.',
+            caption: 'Fixa’t en les dues unions de la pota del mig. Quines pistes de forma et permeten distingir una articulació d’una ratlla?',
+            credit: 'Reconstrucció naturalista generada i retolada per a Món a mà.',
+          },
+        },
+      },
+    ],
     sections: [
       section('cucs', 'Anèl·lids i altres animals amb cos allargat',
         essencial('Els **anèl·lids**, com el cuc de terra, tenen el cos dividit en segments.'),
@@ -3557,9 +3841,19 @@ window.quaderns ??= [];
   }, {
     collection: { id: 'vida', title: 'La diversitat de la vida' },
     theme: 'Éssers vius',
+    figureStyles: [
+      { id: 'pla', label: 'Pla', description: 'Dibuixos per identificar estructures i seguir una pota ampliada.' },
+      { id: 'atles', label: 'Atles', description: 'Reconstruccions de prop per reconèixer estructures i articulacions.' },
+    ],
     description: 'Reconeix anèl·lids, cnidaris, equinoderms, porífers, mol·luscs i artròpodes per trets del seu cos.',
     curriculum: [{ row: 'medi:vida', section: 'articulats', note: 'Reconeix anèl·lids, cnidaris, equinoderms, porífers, mol·luscs i artròpodes per trets del seu cos.' }],
     sources: [
+      ['OpenStax · Esponges', 'https://openstax.org/books/biology-2e/pages/28-1-phylum-porifera'],
+      ['OpenStax · Cnidaris', 'https://openstax.org/books/biology-2e/pages/28-2-phylum-cnidaria'],
+      ['Smithsonian · Esponja tubular groga, Aplysina fistularis', 'https://repository.si.edu/server/api/core/bitstreams/b96b9267-0914-4bed-b796-7fc97b3777cb/content'],
+      ['AntWeb · Perfil d’una formiga negra', 'https://www.antweb.org/specimen.do?name=casent0178775'],
+      ['Marine Life Information Network · Musclo comú', 'https://www.marlin.ac.uk/species/detail/1421'],
+      ['Marine Life Information Network · Estrella de mar comuna', 'https://www.marlin.ac.uk/species/detail/1194'],
       ['OpenStax · Biologia', 'https://openstax.org/books/biology-2e/pages/1-introduction'],
     ],
   });
@@ -3568,6 +3862,53 @@ window.quaderns ??= [];
     id: 'plantes-i-grans-grups',
     title: 'Plantes amb espores, llavors i flors',
     intro: 'Una molsa al peu d’un mur, una falguera i un pi poden viure sense tenir flors vistoses. Mirem quina informació ens dona cada estructura.',
+    coverFigure: 'que-entra-a-la-fulla-i-que-en-surt',
+    figures: [
+      {
+        id: 'que-entra-a-la-fulla-i-que-en-surt', section: 'llum', name: 'Què entra a la fulla i què en surt', ratio: 2280 / 1320,
+        width: 100, position: 'center', wrap: false, anchor: 'lead',
+        src: 'illustracions/m049/que-entra-a-la-fulla-i-que-en-surt.png', thumbnail: 'illustracions/m049/miniatures/que-entra-a-la-fulla-i-que-en-surt.jpg',
+        alt: 'Una fletxa blava puja de les arrels. Uns raigs arriben a la fulla ampliada, hi entra diòxid de carboni i en surt oxigen.',
+        caption: 'Ressegueix l’aigua de les arrels fins a la fulla. Els raigs indiquen l’energia de la llum, i les fletxes indiquen el recorregut de l’aigua i els gasos en la fotosíntesi.',
+        credit: 'Esquema didàctic de producció pròpia.',
+      },
+      {
+        id: 'les-espores-al-revers', section: 'espores', name: 'Les espores al revers', ratio: 2280 / 1320,
+        width: 100, position: 'center', wrap: false, anchor: 'lead',
+        variants: {
+          pla: {
+            src: 'illustracions/m049/les-espores-al-revers-pla.png', thumbnail: 'illustracions/m049/miniatures/les-espores-al-revers-pla.jpg',
+            alt: 'Dos requadres relacionen la molsa amb una càpsula i el revers de la fronda d’una falguera amb un grup d’esporangis.',
+            caption: 'Localitza els dos requadres a les plantes. Quina estructura es troba al capdamunt d’un pedicel i quina és al revers d’una fronda?',
+            credit: 'Esquema didàctic de producció pròpia.',
+          },
+          atles: {
+            src: 'illustracions/m049/les-espores-al-revers-atles.png', thumbnail: 'illustracions/m049/miniatures/les-espores-al-revers-atles.jpg',
+            alt: 'Una molsa amb càpsules al capdamunt dels pedicels i una falguera amb grups rodons d’esporangis al revers.',
+            caption: 'Busca una càpsula entre les de la molsa i un grup d’esporangis al revers de la falguera. Les recreacions tenen enquadraments comparables i amplien estructures de mides diferents.',
+            credit: 'Reconstrucció naturalista generada i retolada per a Món a mà.',
+          },
+        },
+      },
+      {
+        id: 'llavors-associades-a-flors-i-a-pinyes', section: 'llavors', name: 'Llavors associades a flors i a pinyes', ratio: 2280 / 1320,
+        width: 100, position: 'center', wrap: false, anchor: 'lead',
+        variants: {
+          pla: {
+            src: 'illustracions/m049/llavors-associades-a-flors-i-a-pinyes-pla.png', thumbnail: 'illustracions/m049/miniatures/llavors-associades-a-flors-i-a-pinyes-pla.jpg',
+            alt: 'La flor d’una tomaquera i el fruit tallat amb llavors. Una pinya i una escata separada amb dos pinyons.',
+            caption: 'Compara què envolta les llavors al tomàquet amb la posició dels pinyons respecte d’una escata.',
+            credit: 'Esquema didàctic de producció pròpia.',
+          },
+          atles: {
+            src: 'illustracions/m049/llavors-associades-a-flors-i-a-pinyes-atles.png', thumbnail: 'illustracions/m049/miniatures/llavors-associades-a-flors-i-a-pinyes-atles.jpg',
+            alt: 'Un tomàquet tallat amb diverses llavors al seu interior i una pinya oberta al costat d’una escata amb pinyons.',
+            caption: 'Les barres són orientatives i corresponen a dos models de referència. El tomàquet fa uns 7 cm de diàmetre i la pinya uns 9 cm de llarg.',
+            credit: 'Reconstrucció naturalista generada i retolada per a Món a mà.',
+          },
+        },
+      },
+    ],
     sections: [
       section('llum', 'Matèria i energia a partir de la llum',
         essencial('En la **fotosíntesi**, moltes plantes utilitzen llum, aigua i diòxid de carboni per elaborar sucres i alliberen oxigen.'),
@@ -3583,9 +3924,15 @@ window.quaderns ??= [];
   }, {
     collection: { id: 'vida', title: 'La diversitat de la vida' },
     theme: 'Éssers vius',
+    figureStyles: [
+      { id: 'pla', label: 'Pla', description: 'Esquemes de la planta sencera i seqüències per seguir els canvis.' },
+      { id: 'atles', label: 'Atles', description: 'Detalls botànics per observar càpsules, esporangis i la posició de les llavors.' },
+    ],
     description: 'Explica la fotosíntesi i diferencia molses, falgueres, gimnospermes i angiospermes.',
     curriculum: [{ row: 'medi:vida', section: 'llavors', note: 'Explica la fotosíntesi i diferencia molses, falgueres, gimnospermes i angiospermes.' }],
     sources: [
+      ['OpenStax · Una visió general de la fotosíntesi', 'https://openstax.org/books/biology-2e/pages/8-1-overview-of-photosynthesis'],
+      ['Royal Botanic Gardens, Kew · Pi pinyer', 'https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:263221-1/general-information'],
       ['OpenStax · Biologia', 'https://openstax.org/books/biology-2e/pages/1-introduction'],
     ],
   });
@@ -3594,6 +3941,53 @@ window.quaderns ??= [];
     id: 'vida-dels-fongs',
     title: 'Fongs que veiem i fongs que passen desapercebuts',
     intro: 'Un bolet apunta fora de terra. Una floridura cobreix una superfície i un llevat fa créixer una massa de pa. Què comparteixen?',
+    coverFigure: 'que-veiem-del-fong-i-que-queda-sota-la-fullaraca',
+    figures: [
+      {
+        id: 'una-fulla-caiguda-torna-al-sol', section: 'nutricio', name: 'Una fulla caiguda torna al sòl', ratio: 2280 / 1320,
+        width: 100, position: 'center', wrap: false, anchor: 'lead',
+        variants: {
+          pla: {
+            src: 'illustracions/m050/una-fulla-caiguda-torna-al-sol-pla.png', thumbnail: 'illustracions/m050/miniatures/una-fulla-caiguda-torna-al-sol-pla.jpg',
+            alt: 'La mateixa fulla en tres fases. Apareixen taques i esquerdes, la fulla es fragmenta i una fletxa apunta cap al sòl.',
+            caption: 'Segueix la fulla des que cau fins que se’n desfan els fragments. Què explica la fletxa que baixa cap al sòl?',
+            credit: 'Esquema didàctic de producció pròpia.',
+          },
+          atles: {
+            src: 'illustracions/m050/una-fulla-caiguda-torna-al-sol-atles.png', thumbnail: 'illustracions/m050/miniatures/una-fulla-caiguda-torna-al-sol-atles.jpg',
+            alt: 'Tall de fullaraca amb fulles recents a sobre, fulles fosques a sota i un detall de filaments de miceli.',
+            caption: 'La fullaraca mostra fulles recents damunt de capes més fosques que es descomponen. El requadre amplia els filaments clars del miceli.',
+            credit: 'Reconstrucció naturalista generada i retolada per a Món a mà.',
+          },
+        },
+      },
+      {
+        id: 'que-veiem-del-fong-i-que-queda-sota-la-fullaraca', section: 'bolets', name: 'Què veiem del fong i què queda sota la fullaraca', ratio: 2280 / 1320,
+        width: 100, position: 'center', wrap: false, anchor: 'lead',
+        variants: {
+          pla: {
+            src: 'illustracions/m050/que-veiem-del-fong-i-que-queda-sota-la-fullaraca-pla.png', thumbnail: 'illustracions/m050/miniatures/que-veiem-del-fong-i-que-queda-sota-la-fullaraca-pla.jpg',
+            alt: 'Tall de terra amb un bolet damunt el sòl i filaments de miceli sota la fullaraca.',
+            caption: 'Assenyala el bolet i segueix els filaments que s’estenen sota terra. Quines parts del fong revela el tall?',
+            credit: 'Esquema didàctic de producció pròpia.',
+          },
+          atles: {
+            src: 'illustracions/m050/que-veiem-del-fong-i-que-queda-sota-la-fullaraca-atles.png', thumbnail: 'illustracions/m050/miniatures/que-veiem-del-fong-i-que-queda-sota-la-fullaraca-atles.jpg',
+            alt: 'Bolet vist a nivell de terra, amb un tall de fullaraca que en mostra la base connectada a una xarxa de filaments.',
+            caption: 'Mira com la base del bolet es relaciona amb els filaments clars. S’han ressaltat perquè es puguin seguir al tall de la fullaraca.',
+            credit: 'Reconstrucció naturalista generada i retolada per a Món a mà.',
+          },
+        },
+      },
+      {
+        id: 'pistes-visuals-per-comparar-dos-fongs', section: 'llevats-floridures', name: 'Pistes visuals per comparar dos fongs', ratio: 2280 / 1320,
+        width: 100, position: 'center', wrap: false, anchor: 'lead',
+        src: 'illustracions/m050/pistes-visuals-per-comparar-dos-fongs.png', thumbnail: 'illustracions/m050/miniatures/pistes-visuals-per-comparar-dos-fongs.jpg',
+        alt: 'Dues microfotografies amb escales separades. El llevat mostra cèl·lules arrodonides i la floridura mostra filaments ramificats.',
+        caption: 'Els requadres amplien un detall de cada microfotografia. Compara la forma de les cèl·lules del llevat amb el filament ramificat de la floridura. Cada foto té la seva barra d’escala.',
+        credit: 'Ball i Peccoud, CIL:39614 (CC BY 3.0). Rodríguez-Andrade i col., fig. 4 (CC BY 4.0). Retalls i barres d’escala recompostes.',
+      },
+    ],
     sections: [
       section('nutricio', 'Els fongs absorbeixen nutrients',
         essencial('Els **fongs** són heteròtrofs. Obtenen nutrients de matèria orgànica de l’entorn.'),
@@ -3609,9 +4003,15 @@ window.quaderns ??= [];
   }, {
     collection: { id: 'vida', title: 'La diversitat de la vida' },
     theme: 'Éssers vius',
+    figureStyles: [
+      { id: 'pla', label: 'Pla', description: 'Seqüència de la descomposició i tall esquemàtic del sòl.' },
+      { id: 'atles', label: 'Atles', description: 'Vistes de la fullaraca i del miceli des de prop.' },
+    ],
     description: 'Distingeix bolets, llevats i floridures, i descriu el paper dels fongs en el reciclatge de la matèria i en la vida quotidiana.',
     curriculum: [{ row: 'medi:vida', section: 'llevats-floridures', note: 'Distingeix bolets, llevats i floridures, i descriu el paper dels fongs en el reciclatge de la matèria i en la vida quotidiana.' }],
     sources: [
+      ['Ball i Peccoud · Llevat de pa (CIL:39614)', 'https://www.cellimagelibrary.org/images/39614'],
+      ['Rodríguez-Andrade, Cano i Stchigel · Penicillium del sòl, fig. 4', 'https://www.mdpi.com/2309-608X/7/2/126'],
       ['OpenStax · Biologia', 'https://openstax.org/books/biology-2e/pages/1-introduction'],
     ],
   });
@@ -3620,6 +4020,43 @@ window.quaderns ??= [];
     id: 'microorganismes-i-microbiota',
     title: 'Món microscòpic, algues, protists i bacteris',
     intro: 'En una gota d’aigua i també dins del cos es poden trobar éssers vius molt petits. Les paraules que els agrupen no volen dir totes el mateix.',
+    coverFigure: 'una-gota-amb-un-organisme-que-es-mou',
+    figures: [
+      {
+        id: 'una-gota-amb-un-organisme-que-es-mou', section: 'protists', name: 'Una gota amb un organisme que es mou', ratio: 2280 / 1320,
+        width: 100, position: 'center', wrap: false, anchor: 'lead',
+        variants: {
+          pla: {
+            src: 'illustracions/m051/una-gota-amb-un-organisme-que-es-mou-pla.png', thumbnail: 'illustracions/m051/miniatures/una-gota-amb-un-organisme-que-es-mou-pla.jpg',
+            alt: 'Una gota amb un requadre ampliat. Dos dibuixos mostren el mateix organisme en posicions diferents respecte d’una creu fixa.',
+            caption: 'La creu marca el mateix punt del camp en tots dos dibuixos. Fes-la servir per comparar la posició del protist.',
+            credit: 'Esquema didàctic de producció pròpia.',
+          },
+          atles: {
+            src: 'illustracions/m051/una-gota-amb-un-organisme-que-es-mou-atles.png', thumbnail: 'illustracions/m051/miniatures/una-gota-amb-un-organisme-que-es-mou-atles.jpg',
+            alt: 'Dos fotogrames del mateix camp al microscopi, separats per dos segons. Un cercle marca la mateixa euglena i la barra val 100 micròmetres.',
+            caption: 'Segueix l’euglena encerclada entre els segons 11 i 13 del vídeo. Els dos fotogrames conserven el mateix retall. La barra de 100 µm correspon a la de 0,1 mm de la font.',
+            credit: 'Hossain i col. (2016), vídeo S5 de LudusScope. CC BY 4.0. Retalls i barra d’escala recomposta.',
+          },
+        },
+      },
+      {
+        id: 'microbiota-i-mida-microscopica', section: 'bacteris', name: 'Microbiota i mida microscòpica', ratio: 2280 / 1320,
+        width: 100, position: 'center', wrap: false, anchor: 'lead',
+        src: 'illustracions/m051/microbiota-i-mida-microscopica.png', thumbnail: 'illustracions/m051/miniatures/microbiota-i-mida-microscopica.jpg',
+        alt: 'En una silueta humana es destaca l’intestí. Un requadre ampliat mostra formes esquemàtiques de bacteris rodons i allargats.',
+        caption: 'El detall representa algunes de les formes dels bacteris que poden formar part de la microbiota intestinal. El cos i l’ampliació són esquemàtics.',
+        credit: 'Esquema didàctic de producció pròpia.',
+      },
+      {
+        id: 'algues-visibles-i-algues-microscopiques', section: 'algues', name: 'Algues visibles i algues microscòpiques', ratio: 2280 / 1320,
+        width: 100, position: 'center', wrap: false, anchor: 'lead',
+        src: 'illustracions/m051/algues-visibles-i-algues-microscopiques.png', thumbnail: 'illustracions/m051/miniatures/algues-visibles-i-algues-microscopiques.jpg',
+        alt: 'Un exemplar d’Ulva, amb escala en centímetres, i una imatge de Chlamydomonas, amb escala en micròmetres i una cèl·lula ampliada.',
+        caption: 'Les dues imatges ocupen un espai semblant. Compara els centímetres de l’exemplar d’Ulva amb els micròmetres del camp de Chlamydomonas. El requadre amplia una cèl·lula de la mateixa foto.',
+        credit: 'Herbari Smithsonian, US 228920 (CC0), barra derivada del regle de la fitxa. Palomba i col., fig. 3a, control (CC BY 4.0). Retalls.',
+      },
+    ],
     sections: [
       section('protists', 'Protists, un nom que agrupa molta diversitat',
         essencial('Sovint diem **protists** a molts organismes eucariotes que no es classifiquen com a animals, plantes terrestres o fongs.'),
@@ -3635,9 +4072,16 @@ window.quaderns ??= [];
   }, {
     collection: { id: 'vida', title: 'La diversitat de la vida' },
     theme: 'Éssers vius',
+    figureStyles: [
+      { id: 'pla', label: 'Pla', description: 'Esquema de la gota i seguiment en dos moments amb una referència fixa.' },
+      { id: 'atles', label: 'Atles', description: 'Dos fotogrames reals amb el mateix camp i la mateixa escala.' },
+    ],
     description: 'Compara algues, protozous i bacteris i explica què és la microbiota.',
     curriculum: [{ row: 'medi:vida', section: 'bacteris', note: 'Compara algues, protozous i bacteris i explica què és la microbiota.' }],
     sources: [
+      ['Hossain i col. · Vídeo S5 de l’euglena', 'https://doi.org/10.1371/journal.pone.0162602.s015'],
+      ['Smithsonian · Exemplar d’Ulva lactuca US 228920', 'https://www.gbif.org/occurrence/3897768149'],
+      ['Palomba i col. · Chlamydomonas, fig. 3a, control', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC9183124/#plants-11-01436-f003'],
       ['OpenStax · Classificació i tres dominis', 'https://openstax.org/books/biology-2e/pages/1-2-themes-and-concepts-of-biology'],
       ['OpenStax · Biologia', 'https://openstax.org/books/biology-2e/pages/1-introduction'],
     ],

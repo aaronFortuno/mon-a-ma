@@ -33,7 +33,7 @@
     const illustratedTopics = new Set(topics.filter(hasPublishedIllustration));
     const states = {
       draft: 'Esborrany',
-      illustrated: 'Il·lustracions en validació',
+      illustrated: 'Il·lustracions pendents de validar',
       definitive: 'Definitiu',
     };
     const materialState = topic => {

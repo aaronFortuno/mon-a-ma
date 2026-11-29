@@ -15,7 +15,7 @@ window.variantsMaterials ??= {};
     };
   }
 
-  function fitxa(grup, code, id, title, intro, { descripcio, curriculum, fonts, apartats, guia, ampliacio }) {
+  function fitxa(grup, code, id, title, intro, { descripcio, curriculum, fonts, apartats, guia, ampliacio, coverFigure, figures, figureStyles }) {
     const ultimApartat = apartats.at(-1).id;
     const suport = Object.fromEntries(apartats.map(({ id }) => [id, []]));
     suport[ultimApartat] = [{ type: 'steps', items: guia }];
@@ -25,7 +25,8 @@ window.variantsMaterials ??= {};
       description: descripcio,
       curriculum: curriculum.map(([row, section, note]) => ({ row: 'medi:' + row, section, note })),
       sources: fonts,
-      chapters: [{ id, title, intro, sections: apartats }],
+      ...(figureStyles ? { figureStyles } : {}),
+      chapters: [{ id, title, intro, sections: apartats, ...(figures ? { coverFigure, figures } : {}) }],
     });
     window.variantsMaterials[code] = {
       [id]: {
@@ -43,6 +44,39 @@ window.variantsMaterials ??= {};
       descripcio: 'Distingeix drets, deures i compromisos i practica com reparar un acord incomplert.',
       curriculum: [['civica', 'drets', 'Diferencia els drets dels infants de les normes i els compromisos de convivència.']],
       fonts: [convencio],
+      coverFigure: 'una-promesa-feta-amb-temps-per-reparar-la',
+      figures: [
+        {
+          id: 'una-promesa-feta-amb-temps-per-reparar-la', section: 'paraula', name: 'Una promesa feta amb temps per reparar-la', ratio: 2280 / 1320,
+          width: 100, position: 'center', wrap: false, anchor: 'lead',
+          variants: {
+            pla: {
+              src: 'illustracions/m052/una-promesa-feta-amb-temps-per-reparar-la-pla.png', thumbnail: 'illustracions/m052/miniatures/una-promesa-feta-amb-temps-per-reparar-la-pla.jpg',
+              alt: 'Tres vinyetes amb el mateix llibre. Una alumna promet tornar-lo abans del pati, reconeix que se n’ha oblidat i el torna.',
+              caption: 'Ordena els tres moments i troba el gest que repara l’acord. Què han de decidir perquè sigui més fàcil complir-lo la pròxima vegada?',
+              credit: 'Esquema didàctic de producció pròpia.',
+            },
+            atles: {
+              src: 'illustracions/m052/una-promesa-feta-amb-temps-per-reparar-la-atles.png', thumbnail: 'illustracions/m052/miniatures/una-promesa-feta-amb-temps-per-reparar-la-atles.jpg',
+              alt: 'Tres infants enraonen davant d’un llibre retornat. Es miren, una infant hi posa la mà al costat i una altra fa un gest amb el palmell obert.',
+              caption: 'El llibre torna a ser a taula. Busca gestos o paraules que mostrin que cadascú pot explicar què ha passat i participar en el nou acord.',
+              credit: 'Escena escolar fictícia generada i retolada per a Món a mà.',
+            },
+          },
+        },
+        {
+          id: 'tres-targetes-per-a-un-mateix-acord', section: 'drets', name: 'Tres targetes per a un mateix acord', ratio: 2280 / 1320,
+          width: 100, position: 'center', wrap: false, anchor: 'lead',
+          src: 'illustracions/m052/tres-targetes-per-a-un-mateix-acord.png', thumbnail: 'illustracions/m052/miniatures/tres-targetes-per-a-un-mateix-acord.jpg',
+          alt: 'Tres targetes sobre un llibre de classe. Dret a l’educació, deure de cuidar els llibres i compromís de tornar el llibre abans del pati.',
+          caption: 'Compara a qui afecta cada targeta. A la franja inferior pots escriure un altre compromís que ajudi a compartir els llibres de la classe.',
+          credit: 'Esquema de producció pròpia. Convenció sobre els Drets de l’Infant, article 28.',
+        },
+      ],
+      figureStyles: [
+        { id: 'pla', label: 'Pla', description: 'Tres vinyetes per ordenar l’acord, l’endarreriment i la reparació.' },
+        { id: 'atles', label: 'Atles', description: 'Escena a la taula per observar com s’escolten i reparen l’acord.' },
+      ],
       apartats: [
         apartat('paraula', 'Què implica donar la paraula?',
           'Un **compromís** és una cosa que acordem fer. Si no el podem complir, podem avisar i buscar una manera de reparar les conseqüències.',
@@ -66,7 +100,48 @@ window.variantsMaterials ??= {};
         ['civica', 'expressio', 'Distingeix el dret a ser escoltat i la llibertat d’expressió.'],
         ['digital', 'fonts', 'Comprova autoria, data, font original i privadesa en compartir informació.'],
       ],
-      fonts: [convencio, ['XTEC · Currículum de primària', 'https://xtec.gencat.cat/ca/curriculum/primaria/curriculum-175-2022/']],
+      fonts: [convencio, ["UNICEF · Text de la Convenció sobre els Drets de l’Infant","https://www.unicef.org/child-rights-convention/convention-text"], ['XTEC · Currículum de primària', 'https://xtec.gencat.cat/ca/curriculum/primaria/curriculum-175-2022/']],
+      coverFigure: 'un-torn-de-paraula-que-es-pot-veure',
+      figures: [
+        {
+          id: 'un-torn-de-paraula-que-es-pot-veure', section: 'expressio', name: "Un torn de paraula que es pot veure", ratio: 2280 / 1320,
+          width: 100, position: 'center', wrap: false, anchor: 'lead',
+          variants: {
+            pla: {
+              src: 'illustracions/m053/un-torn-de-paraula-que-es-pot-veure-pla.png', thumbnail: 'illustracions/m053/miniatures/un-torn-de-paraula-que-es-pot-veure-pla.jpg',
+              alt: "Vista des de dalt d’una taula amb tres persones. Dues miren cap a la persona que té el testimoni de paraula al davant.",
+              caption: "Les fletxes assenyalen cap a qui s’orienten les persones que escolten. On deixaries lloc si una altra persona s’incorporés al grup?",
+              credit: "Esquema didàctic de producció pròpia.",
+            },
+            atles: {
+              src: 'illustracions/m053/un-torn-de-paraula-que-es-pot-veure-atles.png', thumbnail: 'illustracions/m053/miniatures/un-torn-de-paraula-que-es-pot-veure-atles.jpg',
+              alt: "Tres infants al voltant d’una taula. La persona del mig parla amb la mà oberta. Les altres dues es giren cap a ella. Al davant hi ha un testimoni rodó.",
+              caption: "Busca el testimoni de paraula i fixa’t en les mans i en la direcció de les mirades. Què et permet identificar qui parla i qui escolta?",
+              credit: "Reconstrucció fictícia generada i retolada per a Món a mà.",
+            },
+          },
+        },
+        {
+          id: 'del-que-creiem-al-que-podem-comprovar', section: 'fonts', name: "Del que creiem al que podem comprovar", ratio: 2280 / 1320,
+          width: 100, position: 'center', wrap: false, anchor: 'lead',
+          src: 'illustracions/m053/del-que-creiem-al-que-podem-comprovar.png', thumbnail: 'illustracions/m053/miniatures/del-que-creiem-al-que-podem-comprovar.jpg',
+          alt: "Un missatge reenviat diu que la festa s’ha ajornat. Un avís posterior de l’equip de l’escola diu que comença a les 17 h.",
+          caption: "Compara l’autoria, la data i el contingut dels dos missatges ficticis. Quina dada confirma l’avís i quina pregunta podries fer a l’escola?",
+          credit: "Exemple fictici de producció pròpia.",
+        },
+        {
+          id: 'de-lopinio-a-una-decisio-de-grup', section: 'decisio', name: "De l’opinió a una decisió de grup", ratio: 2280 / 1320,
+          width: 100, position: 'center', wrap: false, anchor: 'lead',
+          src: 'illustracions/m053/de-lopinio-a-una-decisio-de-grup.png', thumbnail: 'illustracions/m053/miniatures/de-lopinio-a-una-decisio-de-grup.jpg',
+          alt: "Tres columnes proposen tres hores d’inici de la mateixa festa. Cada opció té un argument i una pregunta per comprovar-lo.",
+          caption: "Quina informació sobre les famílies, el pati o l’ombra podria reforçar una proposta o fer-nos canviar de parer?",
+          credit: "Exemple fictici de producció pròpia.",
+        },
+      ],
+      figureStyles: [
+        { id: 'pla', label: 'Pla', description: "Vista des de dalt per reconèixer la disposició del grup i seguir el torn." },
+        { id: 'atles', label: 'Atles', description: "Escena a peu de taula per observar la mirada, el gest i el testimoni de paraula." },
+      ],
       apartats: [
         apartat('expressio', 'Tenir veu quan una decisió ens afecta',
           'Els infants tenen dret a **expressar les seves opinions** i a ser escoltats en els assumptes que els afecten.',
@@ -86,7 +161,48 @@ window.variantsMaterials ??= {};
     'Una escola té escales a l’única entrada. Al poble, el transport que arriba al centre de salut passa poques vegades. Com afecten aquests obstacles la vida dels infants?', {
       descripcio: 'Identifica barreres d’accés a l’educació i la salut i pensa com es poden reduir.',
       curriculum: [['civica', 'barreres', 'Relaciona drets, barreres d’accés i mesures d’equitat.']],
-      fonts: [convencio],
+      fonts: [convencio, ["UNICEF · Text de la Convenció sobre els Drets de l’Infant","https://www.unicef.org/child-rights-convention/convention-text"]],
+      coverFigure: 'dos-recorreguts-fins-al-mateix-servei',
+      figures: [
+        {
+          id: 'dos-recorreguts-fins-al-mateix-servei', section: 'barreres', name: "Dos recorreguts fins al mateix servei", ratio: 2280 / 1320,
+          width: 100, position: 'center', wrap: false, anchor: 'lead',
+          variants: {
+            pla: {
+              src: 'illustracions/m054/dos-recorreguts-fins-al-mateix-servei-pla.png', thumbnail: 'illustracions/m054/miniatures/dos-recorreguts-fins-al-mateix-servei-pla.jpg',
+              alt: "Plànol fictici de casa a l’escola. La ruta curta té escales i una porta amb horari. La ruta llarga fa la volta per una rampa.",
+              caption: "A les 8.45 h, què impediria passar per la ruta A? Assenyala la diferència entre els graons i l’hora d’obertura de la porta.",
+              credit: "Exemple fictici de producció pròpia.",
+            },
+            atles: {
+              src: 'illustracions/m054/dos-recorreguts-fins-al-mateix-servei-atles.png', thumbnail: 'illustracions/m054/miniatures/dos-recorreguts-fins-al-mateix-servei-atles.jpg',
+              alt: "A l’esquerra hi ha uns graons amb porta. A la dreta hi ha una rampa corba. Les dues vies arriben a la mateixa porta de l’escola.",
+              caption: "Des de la plaça, compara el recorregut pels graons i el de la rampa fins al mateix replà. Què canviaries perquè menys persones haguessin de fer la volta?",
+              credit: "Reconstrucció fictícia generada i retolada per a Món a mà.",
+            },
+          },
+        },
+        {
+          id: 'una-escola-que-facilita-lacces', section: 'educacio', name: "Una escola que facilita l’accés", ratio: 2280 / 1320,
+          width: 100, position: 'center', wrap: false, anchor: 'lead',
+          src: 'illustracions/m054/una-escola-que-facilita-lacces.png', thumbnail: 'illustracions/m054/miniatures/una-escola-que-facilita-lacces.jpg',
+          alt: "Dos plànols de la mateixa escola amb la mateixa entrada. En el primer, un graó atura el recorregut accessible. En el segon, una rampa el continua fins a l’acollida.",
+          caption: "Comença a la mateixa entrada dels dos plànols. Quin element s’ha canviat i a quin lloc permet arribar?",
+          credit: "Esquema didàctic de producció pròpia.",
+        },
+        {
+          id: 'arribar-a-una-consulta-tambe-depen-de-lhorari', section: 'salut', name: "Arribar a una consulta també depèn de l’horari", ratio: 2280 / 1320,
+          width: 100, position: 'center', wrap: false, anchor: 'lead',
+          src: 'illustracions/m054/arribar-a-una-consulta-tambe-depen-de-lhorari.png', thumbnail: 'illustracions/m054/miniatures/arribar-a-una-consulta-tambe-depen-de-lhorari.jpg',
+          alt: "Un centre fictici tanca a les dotze. Els dos trajectes duren vint minuts. Un hi arriba a les 11.40 h i l’altre, a les 12.10 h.",
+          caption: "Compara els finals de les dues fletxes amb la línia de tancament. Els camins duren igual. Quina dada explica el resultat?",
+          credit: "Exemple fictici de producció pròpia.",
+        },
+      ],
+      figureStyles: [
+        { id: 'pla', label: 'Pla', description: "Plànol amb dues rutes i una clau que separa els graons de la barrera d’horari." },
+        { id: 'atles', label: 'Atles', description: "Vista del mateix accés per veure els graons, la volta per la rampa i el replà comú." },
+      ],
       apartats: [
         apartat('salut', 'Poder tenir cura de la salut',
           'El **dret a la salut** inclou accedir a l’atenció sanitària quan cal i créixer en condicions que protegeixin la salut.',
@@ -106,7 +222,40 @@ window.variantsMaterials ??= {};
     'En un projecte, les mateixes persones sempre fan servir les eines i unes altres sempre prenen notes. Com es decideix qui fa cada feina?', {
       descripcio: 'Detecta estereotips, discriminació i repartiments desiguals en situacions escolars.',
       curriculum: [['civica', 'igualtat', 'Identifica discriminacions i proposa mesures d’igualtat entre nenes i nens.']],
-      fonts: [convencio],
+      fonts: [convencio, ["UNICEF · Text de la Convenció sobre els Drets de l’Infant","https://www.unicef.org/child-rights-convention/convention-text"]],
+      coverFigure: 'qui-fa-que-al-grup',
+      figures: [
+        {
+          id: 'qui-fa-que-al-grup', section: 'estereotips', name: "Qui fa què al grup?", ratio: 2280 / 1320,
+          width: 100, position: 'center', wrap: false, anchor: 'lead',
+          variants: {
+            pla: {
+              src: 'illustracions/m055/qui-fa-que-al-grup-pla.png', thumbnail: 'illustracions/m055/miniatures/qui-fa-que-al-grup-pla.jpg',
+              alt: "Graella amb quatre persones i quatre feines. Als dos primers torns fan sempre la mateixa feina. Al tercer, cadascú en fa una de diferent.",
+              caption: "Ressegueix cada columna. Què feien l’Iu, la Mar, el Biel i la Jana abans de fer rotació? Quina feina fa cadascú ara?",
+              credit: "Exemple fictici de producció pròpia.",
+            },
+            atles: {
+              src: 'illustracions/m055/qui-fa-que-al-grup-atles.png', thumbnail: 'illustracions/m055/miniatures/qui-fa-que-al-grup-atles.jpg',
+              alt: "Les mateixes quatre persones seuen en el mateix ordre. A la primera escena, l’Iu té les tisores i la Mar el llapis. A la segona se’ls intercanvien. El paper i el regle també passen de mans.",
+              caption: "Mira les eines i la posició de cada persona. A qui passen les tisores, el llapis, el regle i el paper quan canvien els torns?",
+              credit: "Reconstrucció fictícia generada i retolada per a Món a mà.",
+            },
+          },
+        },
+        {
+          id: 'repartir-recursos-perque-tothom-hi-participi', section: 'igualtat', name: "Repartir recursos perquè tothom hi participi", ratio: 2280 / 1320,
+          width: 100, position: 'center', wrap: false, anchor: 'lead',
+          src: 'illustracions/m055/repartir-recursos-perque-tothom-hi-participi.png', thumbnail: 'illustracions/m055/miniatures/repartir-recursos-perque-tothom-hi-participi.jpg',
+          alt: "Dues maneres de repartir dues cordes entre sis persones en sis minuts. En un cas hi participen dues persones. En l’altre hi participen totes sis en torns de dos minuts.",
+          caption: "Compara el nombre de persones amb torn i els minuts que té cadascú. Proposa un tercer repartiment i explica què canviaria.",
+          credit: "Exemple fictici de producció pròpia.",
+        },
+      ],
+      figureStyles: [
+        { id: 'pla', label: 'Pla', description: "Graella per comparar quatre rols i trobar quins es repeteixen o canvien." },
+        { id: 'atles', label: 'Atles', description: "Dues vistes de la mateixa taula per seguir les eines quan canvien de mans." },
+      ],
       apartats: [
         apartat('respecte', 'La dignitat de cada persona',
           'Respectar algú és tractar-lo amb **dignitat** i tenir en compte els seus drets, les seves necessitats i els seus límits.',
@@ -127,6 +276,39 @@ window.variantsMaterials ??= {};
       descripcio: 'Compara itineraris escolars segons la visibilitat, les cruïlles i l’accessibilitat.',
       curriculum: [['civica', 'auditoria', 'Analitza la mobilitat segura i accessible en un recorregut escolar.']],
       fonts: [['Servei Català de Trànsit · Vianants', 'https://transit.gencat.cat/ca/seguretat_viaria/col-lectius-vulnerables/vianants/']],
+      coverFigure: 'dos-camins-a-peu-cap-a-lescola',
+      figures: [
+        {
+          id: 'dos-camins-a-peu-cap-a-lescola', section: 'auditoria', name: "Dos camins a peu cap a l’escola", ratio: 2280 / 1390,
+          width: 100, position: 'center', wrap: false, anchor: 'lead',
+          variants: {
+            pla: {
+              src: 'illustracions/m056/dos-camins-a-peu-cap-a-lescola-pla.png', thumbnail: 'illustracions/m056/miniatures/dos-camins-a-peu-cap-a-lescola-pla.jpg',
+              alt: "Barri fictici amb una ruta de 350 m amb vorera estreta i visibilitat reduïda i una de 470 m amb dos passos amb semàfor.",
+              caption: "Troba la cruïlla del test de fang i els vehicles que poden tapar la vista. Compara l’amplada de pas i els encreuaments. El plànol representa les distàncies d’exemple de la fitxa.",
+              credit: "Esquema didàctic de producció pròpia.",
+            },
+            atles: {
+              src: 'illustracions/m056/dos-camins-a-peu-cap-a-lescola-atles.png', thumbnail: 'illustracions/m056/miniatures/dos-camins-a-peu-cap-a-lescola-atles.jpg',
+              alt: "A peu de carrer es veu la cruïlla del test de fang, un pas de vianants i un infant esperant a la vorera. Una furgoneta estacionada interromp la línia de visió del conductor.",
+              caption: "Reconeix a la vista el pas, el test de fang i els vehicles estacionats del plànol. On s’interromp la línia de visió?",
+              credit: "Reconstrucció fictícia generada i retolada per a Món a mà.",
+            },
+          },
+        },
+        {
+          id: 'des-don-ens-podem-veure', section: 'creuar', name: "Des d’on ens podem veure?", ratio: 2280 / 1320,
+          width: 100, position: 'center', wrap: false, anchor: 'lead',
+          src: 'illustracions/m056/des-don-ens-podem-veure.png', thumbnail: 'illustracions/m056/miniatures/des-don-ens-podem-veure.jpg',
+          alt: "Dos alçats idèntics amb una furgoneta, un pas i una persona a la vorera. La línia del punt A topa amb el vehicle. La del punt B arriba a la persona.",
+          caption: "Assenyala l’obstacle que interromp la visió. Què queda a la vista quan canvia el punt d’observació? Els dos punts són referències del model.",
+          credit: "Esquema didàctic de producció pròpia.",
+        },
+      ],
+      figureStyles: [
+        { id: 'pla', label: 'Pla', description: "Plànol de dues rutes per comparar l’amplada, els passos i la visibilitat." },
+        { id: 'atles', label: 'Atles', description: "Vista de la cruïlla del test de fang per veure què pot tapar la furgoneta." },
+      ],
       apartats: [
         apartat('risc', 'Els punts que cal mirar en un plànol',
           'Per comparar recorreguts, fixa’t en els **encreuaments**, la visibilitat, la continuïtat de les voreres i els passos de vianants.',
@@ -151,6 +333,39 @@ window.variantsMaterials ??= {};
       descripcio: 'Compara compra, reparació i reutilització segons el cost, la durada i els residus.',
       curriculum: [['ecosocial', 'opcions', 'Argumenta una decisió de consum amb criteris socials, econòmics i ambientals.']],
       fonts: [['Agència Catalana del Consum · Escola del Consum de Catalunya', 'https://consum.gencat.cat/ca/lagencia/escola-del-consum-de-catalunya/docencia/sobre-lescola/']],
+      coverFigure: 'tres-vides-per-a-una-mateixa-motxilla',
+      figures: [
+        {
+          id: 'tres-vides-per-a-una-mateixa-motxilla', section: 'opcions', name: "Tres vides per a una mateixa motxilla", ratio: 2280 / 1320,
+          width: 100, position: 'center', wrap: false, anchor: 'lead',
+          variants: {
+            pla: {
+              src: 'illustracions/m057/tres-vides-per-a-una-mateixa-motxilla-pla.png', thumbnail: 'illustracions/m057/miniatures/tres-vides-per-a-una-mateixa-motxilla-pla.jpg',
+              alt: "Taula amb tres opcions per a una motxilla. Reparar costa 8 €, reutilitzar en costa 0 i comprar-ne una de nova en costa 20. La taula compara disponibilitat i residus.",
+              caption: "Les dades de cost i disponibilitat són les de l’exemple de la fitxa. Busca dos criteris per valorar les opcions abans de triar.",
+              credit: "Exemple fictici de producció pròpia.",
+            },
+            atles: {
+              src: 'illustracions/m057/tres-vides-per-a-una-mateixa-motxilla-atles.png', thumbnail: 'illustracions/m057/miniatures/tres-vides-per-a-una-mateixa-motxilla-atles.jpg',
+              alt: "Primer pla d’una costura que es cus, d’una motxilla usada que canvia de mans i d’una motxilla nova amb la mateixa butxaca.",
+              caption: "El racó de la butxaca permet reconèixer el mateix model. La costura descosida és un altre cas de reparació, al costat del cas de la cremallera de la fitxa.",
+              credit: "Reconstrucció fictícia generada i retolada per a Món a mà.",
+            },
+          },
+        },
+        {
+          id: 'quina-informacio-hi-ha-darrere-lanunci', section: 'publicitat', name: "Quina informació hi ha darrere l’anunci?", ratio: 2280 / 1320,
+          width: 100, position: 'center', wrap: false, anchor: 'lead',
+          src: 'illustracions/m057/quina-informacio-hi-ha-darrere-lanunci.png', thumbnail: 'illustracions/m057/miniatures/quina-informacio-hi-ha-darrere-lanunci.jpg',
+          alt: "Etiqueta fictícia amb el reclam «Feta per durar!» i una capacitat de 18 litres. Al costat, es pregunta si hi ha recanvis per canviar la cremallera.",
+          caption: "Troba el reclam i una dada que es pugui mesurar. Què preguntaries per saber si podràs reparar la motxilla?",
+          credit: "Exemple fictici de producció pròpia.",
+        },
+      ],
+      figureStyles: [
+        { id: 'pla', label: 'Pla', description: "Taula per comparar el cost, la disponibilitat i els residus de tres opcions." },
+        { id: 'atles', label: 'Atles', description: "Tres primers plans de la mateixa butxaca que mostren reparar, cedir i comprar." },
+      ],
       apartats: [
         apartat('necessitat', 'Quina necessitat volem cobrir?',
           'El **consum responsable** comença preguntant què necessitem i què podem aprofitar abans de comprar.',
@@ -181,7 +396,58 @@ window.variantsMaterials ??= {};
     'La xocolata es fon quan l’escalfem i s’endureix quan es refreda. Un pa de pessic canvia al forn. Què ha passat en cada cas?', {
       descripcio: 'Compara canvis físics i químics al voltant de la cuina i distingeix observacions i proves.',
       curriculum: [['materia', 'quimics', 'Relaciona els canvis de la matèria amb la formació de substàncies noves.']],
-      fonts: [propietats],
+      fonts: [propietats, ["Journal of Chemical Education · Canvis de les proteïnes de la clara amb la cocció","https://doi.org/10.1021/acs.jchemed.6b00319"]],
+      coverFigure: 'un-canvi-destat-a-la-cuina',
+      figures: [
+        {
+          id: 'un-canvi-destat-a-la-cuina', section: 'fisics', name: "Un canvi d’estat a la cuina", ratio: 2280 / 1320,
+          width: 100, position: 'center', wrap: false, anchor: 'lead',
+          variants: {
+            pla: {
+              src: 'illustracions/m058/un-canvi-destat-a-la-cuina-pla.png', thumbnail: 'illustracions/m058/miniatures/un-canvi-destat-a-la-cuina-pla.jpg',
+              alt: "El mateix got amb tres glaçons a l’inici i amb aigua líquida al fons quan s’han fos. Dues marques al got es mantenen al mateix lloc.",
+              caption: "Compara el gel i l’aigua líquida amb les dues ratlles de referència. El material és aigua en tots dos moments.",
+              credit: "Esquema didàctic de producció pròpia.",
+            },
+            atles: {
+              src: 'illustracions/m058/un-canvi-destat-a-la-cuina-atles.png', thumbnail: 'illustracions/m058/miniatures/un-canvi-destat-a-la-cuina-atles.jpg',
+              alt: "Tres vistes del mateix got. Primer hi ha glaçons. Després queda gel dins d’un bassal d’aigua. Al final només es veu aigua líquida.",
+              caption: "Fixa’t en les dues ratlles del got i en els cantells del gel. Assenyala quan apareix el líquid i què es veu al final.",
+              credit: "Reconstrucció didàctica generada i retolada per a Món a mà.",
+            },
+          },
+        },
+        {
+          id: 'el-canvi-que-observem-en-un-ou-cuinat', section: 'quimics', name: "El canvi que observem en un ou cuinat", ratio: 2280 / 1320,
+          width: 100, position: 'center', wrap: false, anchor: 'lead',
+          variants: {
+            pla: {
+              src: 'illustracions/m058/el-canvi-que-observem-en-un-ou-cuinat-pla.png', thumbnail: 'illustracions/m058/miniatures/el-canvi-que-observem-en-un-ou-cuinat-pla.jpg',
+              alt: "Dos perfils d’un ou a la mateixa paella. La clara crua s’estén en capa fina. La clara cuita queda presa i manté un contorn.",
+              caption: "En el perfil, la clara crua flueix i la cuita manté la forma. La calor canvia la forma de les proteïnes i fa que s’agrupin. Això ajuda a explicar el canvi de consistència i d’opacitat.",
+              credit: "Esquema didàctic de producció pròpia.",
+            },
+            atles: {
+              src: 'illustracions/m058/el-canvi-que-observem-en-un-ou-cuinat-atles.png', thumbnail: 'illustracions/m058/miniatures/el-canvi-que-observem-en-un-ou-cuinat-atles.jpg',
+              alt: "El rovell es manté al centre en totes dues vistes. Una marca de tres punts es veu a través de la clara crua. La clara cuita tapa el mateix punt.",
+              caption: "El rovell i la vora de la paella et permeten trobar el mateix lloc. Mira la marca a través de la clara crua. Què t’indica que la clara cuita és opaca?",
+              credit: "Reconstrucció didàctica generada i retolada per a Món a mà.",
+            },
+          },
+        },
+        {
+          id: 'observacio-o-prova-dun-canvi', section: 'pistes', name: "Observació o prova d’un canvi?", ratio: 2280 / 1320,
+          width: 100, position: 'center', wrap: false, anchor: 'lead',
+          src: 'illustracions/m058/observacio-o-prova-dun-canvi.png', thumbnail: 'illustracions/m058/miniatures/observacio-o-prova-dun-canvi.jpg',
+          alt: "Dues targetes separen què es veu i com s’explica. L’aigua que bull fa bombolles. El pa de pessic té crosta daurada i forats a la molla.",
+          caption: "Tria una observació de cada targeta. Proposa una comprovació que ajudi a explicar els forats de la molla o el canvi de color.",
+          credit: "Esquema didàctic de producció pròpia.",
+        },
+      ],
+      figureStyles: [
+        { id: 'pla', label: 'Pla', description: "Talls per comparar els estats de l’aigua i el comportament de la clara." },
+        { id: 'atles', label: 'Atles', description: "Seqüències amb el mateix recipient i claus per observar la fusió i l’opacitat." },
+      ],
       apartats: [
         apartat('fisics', 'Fondre i barrejar',
           'En un **canvi físic**, les substàncies continuen sent les mateixes, encara que en canviï la forma, l’estat o la distribució.',
@@ -203,6 +469,39 @@ window.variantsMaterials ??= {};
       descripcio: 'Distingeix mescles homogènies i heterogènies i observa què passa quan es deixen reposar.',
       curriculum: [['materia', 'comparacio', 'Classifica mescles a partir de la distribució dels components.']],
       fonts: [mescles],
+      coverFigure: 'quan-encara-veiem-els-components',
+      figures: [
+        {
+          id: 'quan-encara-veiem-els-components', section: 'components', name: "Quan encara veiem els components", ratio: 2280 / 1320,
+          width: 100, position: 'center', wrap: false, anchor: 'lead',
+          variants: {
+            pla: {
+              src: 'illustracions/m059/quan-encara-veiem-els-components-pla.png', thumbnail: 'illustracions/m059/miniatures/quan-encara-veiem-els-components-pla.jpg',
+              alt: "Dos talls amb el mateix nivell. Al primer got hi ha una mescla uniforme d’aigua i sucre. Al segon hi ha grans de sorra al fons i alguns per damunt.",
+              caption: "Compara el fons amb la part alta de la mescla. A quin got hi ha regions amb composicions diferents?",
+              credit: "Esquema didàctic de producció pròpia.",
+            },
+            atles: {
+              src: 'illustracions/m059/quan-encara-veiem-els-components-atles.png', thumbnail: 'illustracions/m059/miniatures/quan-encara-veiem-els-components-atles.jpg',
+              alt: "Dos gots transparents amb la mateixa llum. L’aigua amb sucre dissolt és clara fins al fons. A l’altre got la sorra forma una capa granulosa.",
+              caption: "Segueix el nivell i observa el fons de cada got. Què et permet identificar la sorra a ull nu?",
+              credit: "Reconstrucció didàctica generada i retolada per a Món a mà.",
+            },
+          },
+        },
+        {
+          id: 'el-que-canvia-quan-deixem-reposar', section: 'comparacio', name: "El que canvia quan deixem reposar", ratio: 2280 / 1320,
+          width: 100, position: 'center', wrap: false, anchor: 'lead',
+          src: 'illustracions/m059/el-que-canvia-quan-deixem-reposar.png', thumbnail: 'illustracions/m059/miniatures/el-que-canvia-quan-deixem-reposar.jpg',
+          alt: "El mateix got d’aigua i sorra en tres moments. Les marques d’altura es mantenen fixes i els grans s’acumulen progressivament al fons.",
+          caption: "Segueix la sorra des que es remena fins que reposa. Els temps són orientatius i depenen, entre altres factors, de la mida dels grans.",
+          credit: "Esquema didàctic de producció pròpia.",
+        },
+      ],
+      figureStyles: [
+        { id: 'pla', label: 'Pla', description: "Talls dels gots per assenyalar les regions i els grans que es poden distingir." },
+        { id: 'atles', label: 'Atles', description: "Vista dels mateixos nivells i fons per comparar les mostres a ull nu." },
+      ],
       apartats: [
         apartat('components', 'Els components d’una mescla',
           'Una **mescla** conté dues substàncies o més. Podem combinar materials en proporcions diferents.',
@@ -225,6 +524,39 @@ window.variantsMaterials ??= {};
       descripcio: 'Explica què són solut i dissolvent, interpreta una dilució i reconeix una dissolució saturada.',
       curriculum: [['materia', 'saturacio', 'Distingeix dissolució, dilució i saturació en dades senzilles.']],
       fonts: [dissolucions],
+      coverFigure: 'on-queda-la-sal',
+      figures: [
+        {
+          id: 'on-queda-la-sal', section: 'dissolucio', name: "On queda la sal?", ratio: 2280 / 1320,
+          width: 100, position: 'center', wrap: false, anchor: 'lead',
+          variants: {
+            pla: {
+              src: 'illustracions/m060/on-queda-la-sal-pla.png', thumbnail: 'illustracions/m060/miniatures/on-queda-la-sal-pla.jpg',
+              alt: "Dos gots al mateix nivell. Els mateixos punts s’acumulen al fons del primer i es reparteixen per l’aigua del segon.",
+              caption: "Compara la posició dels punts. Representen la mateixa quantitat de sal en els dos moments. Són símbols del model i permeten imaginar on queda la sal dissolta.",
+              credit: "Esquema didàctic de producció pròpia.",
+            },
+            atles: {
+              src: 'illustracions/m060/on-queda-la-sal-atles.png', thumbnail: 'illustracions/m060/miniatures/on-queda-la-sal-atles.jpg',
+              alt: "Dos moments del mateix got. Els grans de sal són visibles al fons abans de remenar. Quan s’ha dissolt, el fons és transparent. Dos retalls mostren el mateix lloc.",
+              caption: "Compara el mateix tros del fons. Després de dissoldre’s, la sal queda repartida per l’aigua i els grans deixen de veure’s a ull nu. El got és un model d’uns 5 cm de diàmetre a la mida impresa.",
+              credit: "Reconstrucció didàctica generada i retolada per a Món a mà.",
+            },
+          },
+        },
+        {
+          id: 'diluir-o-arribar-al-limit', section: 'saturacio', name: "Diluir o arribar al límit", ratio: 2280 / 1320,
+          width: 100, position: 'center', wrap: false, anchor: 'lead',
+          src: 'illustracions/m060/diluir-o-arribar-al-limit.png', thumbnail: 'illustracions/m060/miniatures/diluir-o-arribar-al-limit.jpg',
+          alt: "A l’esquerra, 4 grams de sal en 100 i en 200 mil·lilitres de dissolució. A la dreta, dos gots a la mateixa temperatura i amb el mateix nivell representat. Al darrer queda sal sòlida al fons.",
+          caption: "A la dilució es conserva la quantitat de sal i augmenta el volum de dissolució. A la saturació, la quantitat d’aigua i la temperatura es mantenen. El sobrant continua visible al fons després de remenar i esperar.",
+          credit: "Esquema didàctic de producció pròpia.",
+        },
+      ],
+      figureStyles: [
+        { id: 'pla', label: 'Pla', description: "Model amb punts per seguir la mateixa quantitat de sal abans i després de dissoldre’s." },
+        { id: 'atles', label: 'Atles', description: "Dos fons de got amb la mateixa llum per comprovar què es veu a ull nu." },
+      ],
       apartats: [
         apartat('dissolucio', 'Solut i dissolvent',
           'En una **dissolució**, el **solut** queda repartit pel **dissolvent**. En aigua amb sal dissolta, la sal és el solut i l’aigua és el dissolvent.',
@@ -249,6 +581,39 @@ window.variantsMaterials ??= {};
       descripcio: 'Tria entre garbellar, imantar, filtrar, evaporar, cristal·litzar i destil·lar.',
       curriculum: [['materia', 'triar', 'Tria tècniques de separació segons les propietats dels components.']],
       fonts: [mescles, dissolucions],
+      coverFigure: 'que-recuperem-de-laigua-salada',
+      figures: [
+        {
+          id: 'quina-propietat-permet-separar-los', section: 'triar', name: "Quina propietat permet separar-los?", ratio: 2280 / 1320,
+          width: 100, position: 'center', wrap: false, anchor: 'lead',
+          src: 'illustracions/m061/quina-propietat-permet-separar-los.png', thumbnail: 'illustracions/m061/miniatures/quina-propietat-permet-separar-los.jpg',
+          alt: "Les pedres queden damunt del tamís i la sorra passa pels forats. Uns clips toquen l’imant. Un filtre reté els grans de la suspensió.",
+          caption: "Ressegueix els grans, les pedres i els clips. Quina propietat aprofita cada tècnica?",
+          credit: "Esquema didàctic de producció pròpia.",
+        },
+        {
+          id: 'que-recuperem-de-laigua-salada', section: 'recuperar', name: "Què recuperem de l’aigua salada?", ratio: 2280 / 1320,
+          width: 100, position: 'center', wrap: false, anchor: 'lead',
+          variants: {
+            pla: {
+              src: 'illustracions/m061/que-recuperem-de-laigua-salada-pla.png', thumbnail: 'illustracions/m061/miniatures/que-recuperem-de-laigua-salada-pla.jpg',
+              alt: "En l’esquema de cristal·lització, l’aigua s’evapora i els cristalls queden al recipient. En el de destil·lació, el vapor es refreda i es recull aigua en un altre recipient.",
+              caption: "Segueix l’aigua a cada esquema. On queda la sal i on es recull l’aigua que s’ha condensat?",
+              credit: "Esquema didàctic de producció pròpia.",
+            },
+            atles: {
+              src: 'illustracions/m061/que-recuperem-de-laigua-salada-atles.png', thumbnail: 'illustracions/m061/miniatures/que-recuperem-de-laigua-salada-atles.jpg',
+              alt: "Un recipient baix amb cristalls de sal i un vas transparent amb aigua condensada. Cada primer pla identifica el material recuperat.",
+              caption: "Fixa’t en els cantells dels cristalls i el nivell del líquid. Quin resultat triaries si el que volguessis recuperar fos l’aigua?",
+              credit: "Reconstrucció didàctica generada i retolada per a Món a mà.",
+            },
+          },
+        },
+      ],
+      figureStyles: [
+        { id: 'pla', label: 'Pla', description: "Esquemes per seguir l’evaporació, la cristal·lització i la condensació." },
+        { id: 'atles', label: 'Atles', description: "Dos primers plans per reconèixer els materials recuperats al recipient final." },
+      ],
       apartats: [
         apartat('triar', 'Què diferencia els components?',
           'Cada tècnica aprofita una **propietat** dels materials, com la mida de les partícules, el magnetisme o la facilitat d’evaporar-se.',
@@ -274,6 +639,49 @@ window.variantsMaterials ??= {};
         ['indagacio', 'comparar', 'Identifica la variable que canvia en una prova comparativa.'],
       ],
       fonts: [propietats, ['OpenStax · Fermentació', 'https://openstax.org/books/biology-2e/pages/7-5-metabolism-without-oxygen']],
+      coverFigure: 'el-mateix-clau-en-entorns-diferents',
+      figures: [
+        {
+          id: 'el-mateix-clau-en-entorns-diferents', section: 'oxidacio', name: "El mateix clau en entorns diferents", ratio: 2280 / 1320,
+          width: 100, position: 'center', wrap: false, anchor: 'lead',
+          variants: {
+            pla: {
+              src: 'illustracions/m062/el-mateix-clau-en-entorns-diferents-pla.png', thumbnail: 'illustracions/m062/miniatures/el-mateix-clau-en-entorns-diferents-pla.jpg',
+              alt: "Dos claus de ferro iguals, en safates iguals. Un és sobre paper sec i l’altre sobre paper humit. Les fletxes assenyalen la superfície del ferro.",
+              caption: "La temperatura, el tipus de clau i la durada es mantenen. Quina condició canvia i quin tros del ferro observaries?",
+              credit: "Esquema didàctic de producció pròpia.",
+            },
+            atles: {
+              src: 'illustracions/m062/el-mateix-clau-en-entorns-diferents-atles.png', thumbnail: 'illustracions/m062/miniatures/el-mateix-clau-en-entorns-diferents-atles.jpg',
+              alt: "Dos claus iguals vistos al cap del mateix temps. El de l’ambient sec té la superfície llisa i el de l’ambient humit presenta zones rugoses.",
+              caption: "Assenyala el rovell a partir del relleu irregular. Compara la posició de les taques amb la superfície llisa del clau de l’ambient sec.",
+              credit: "Reconstrucció didàctica generada i retolada per a Món a mà.",
+            },
+          },
+        },
+        {
+          id: 'la-massa-abans-i-despres', section: 'fermentacio', name: "La massa abans i després", ratio: 2280 / 1320,
+          width: 100, position: 'center', wrap: false, anchor: 'lead',
+          variants: {
+            pla: {
+              src: 'illustracions/m062/la-massa-abans-i-despres-pla.png', thumbnail: 'illustracions/m062/miniatures/la-massa-abans-i-despres-pla.jpg',
+              alt: "Dos talls del mateix bol. La massa arriba més amunt després del repòs. Un requadre amplia les bombolles de gas.",
+              caption: "Compara els nivells a partir de les marques fixes. Després mira les bombolles que ocupen espai dins la massa.",
+              credit: "Esquema didàctic de producció pròpia.",
+            },
+            atles: {
+              src: 'illustracions/m062/la-massa-abans-i-despres-atles.png', thumbnail: 'illustracions/m062/miniatures/la-massa-abans-i-despres-atles.jpg',
+              alt: "El mateix bol vist a la mateixa altura i abans i després del repòs. A la dreta, una reconstrucció ampliada de l’interior mostra cavitats en la massa.",
+              caption: "Les ratlles permeten comparar l’altura de la massa en un bol igual. El tall ampliat mostra l’espai ocupat pel gas que queda atrapat a l’interior.",
+              credit: "Reconstrucció didàctica generada i retolada per a Món a mà.",
+            },
+          },
+        },
+      ],
+      figureStyles: [
+        { id: 'pla', label: 'Pla', description: "Models de les condicions dels claus i dels nivells de la massa." },
+        { id: 'atles', label: 'Atles', description: "Detalls de la textura del rovell i secció ampliada de l’interior de la massa." },
+      ],
       apartats: [
         apartat('oxidacio', 'Com es forma el rovell?',
           'Quan el ferro reacciona amb l’oxigen en presència d’aigua es poden formar substàncies que constitueixen el **rovell**.',
@@ -296,7 +704,40 @@ window.variantsMaterials ??= {};
         ['materia', 'reaccio', 'Explica la combustió com a transformació de matèria amb alliberament d’energia.'],
         ['ecosocial', 'aire', 'Relaciona la tria d’una font d’energia amb les emissions i l’aire de l’entorn.'],
       ],
-      fonts: [propietats, ['EPA · El fum de la fusta', 'https://www.epa.gov/burnwise/wood-smoke-and-your-health']],
+      fonts: [propietats, ['EPA · El fum de la fusta', 'https://www.epa.gov/burnwise/wood-smoke-and-your-health'], ["EPA · Partícules en suspensió","https://www.epa.gov/pm-pollution/particulate-matter-pm-basics"]],
+      coverFigure: 'entrades-i-sortides-duna-combustio-quotidiana',
+      figures: [
+        {
+          id: 'entrades-i-sortides-duna-combustio-quotidiana', section: 'reaccio', name: "Entrades i sortides d’una combustió quotidiana", ratio: 2280 / 1320,
+          width: 100, position: 'center', wrap: false, anchor: 'lead',
+          src: 'illustracions/m063/entrades-i-sortides-duna-combustio-quotidiana.png', thumbnail: 'illustracions/m063/miniatures/entrades-i-sortides-duna-combustio-quotidiana.jpg',
+          alt: "Diagrama d’una estufa de llenya. Les fletxes rectes marquen l’entrada de llenya i oxigen i la sortida de diòxid de carboni i vapor d’aigua. Les fletxes ondulades assenyalen la calor cap a l’habitació.",
+          caption: "Segueix les fletxes de l’estufa i separa l’entrada i la sortida de matèria de la transferència d’energia.",
+          credit: "Esquema didàctic original de Món a mà.",
+        },
+        {
+          id: 'el-mateix-carrer-vist-des-del-punt-de-mesura', section: 'aire', name: "El mateix carrer vist des del punt de mesura", ratio: 2280 / 1320,
+          width: 100, position: 'center', wrap: false, anchor: 'lead',
+          variants: {
+            pla: {
+              src: 'illustracions/m063/el-mateix-carrer-vist-des-del-punt-de-mesura-pla.png', thumbnail: 'illustracions/m063/miniatures/el-mateix-carrer-vist-des-del-punt-de-mesura-pla.jpg',
+              alt: "Plànol d’un carrer amb els punts A i B a voreres oposades, un banc, uns porticons, un test i una fletxa del vent. En una columna hi ha dues lectures i unes possibles explicacions.",
+              caption: "Els punts A i B tenen lectures fictícies de partícules fines preses al mateix moment. Què més voldries observar abans de proposar una causa?",
+              credit: "Esquema didàctic original de Món a mà.",
+            },
+            atles: {
+              src: 'illustracions/m063/el-mateix-carrer-vist-des-del-punt-de-mesura-atles.png', thumbnail: 'illustracions/m063/miniatures/el-mateix-carrer-vist-des-del-punt-de-mesura-atles.jpg',
+              alt: "Vista a peu de carrer amb un aparell de mesura al punt A, al costat d’un banc. A l’altra vorera hi ha un test i uns porticons. Al carrer hi circulen un cotxe i una bicicleta.",
+              caption: "Situa el punt A amb l’ajuda del banc i mira què hi ha a l’altra vorera. El valor de partícules fines és fictici.",
+              credit: "Reconstrucció visual generada i retolada per a Món a mà.",
+            },
+          },
+        },
+      ],
+      figureStyles: [
+        { id: 'pla', label: 'Pla', description: "Situa els dos punts de mesura en un plànol del carrer." },
+        { id: 'atles', label: 'Atles', description: "Reconeix les referències del carrer des del punt A." },
+      ],
       apartats: [
         apartat('reaccio', 'Combustible, oxigen i energia',
           'En la **combustió**, materials com la fusta o el gas reaccionen amb l’oxigen i alliberen energia, sobretot en forma de calor.',
@@ -319,7 +760,34 @@ window.variantsMaterials ??= {};
     'Un llevat pot fer aparèixer una cèl·lula nova al seu costat. Un ocell es desenvolupa a partir d’un ou fecundat. Què tenen en comú aquests processos?', {
       descripcio: 'Compara reproducció sexual i asexual i diferencia regeneració i formació de descendència.',
       curriculum: [['vida', 'asexual', 'Distingeix formes de reproducció i explica com es forma un individu nou.']],
-      fonts: [reproduccioAnimal, ['OpenStax · Reproducció sexual', 'https://openstax.org/books/biology-2e/pages/11-2-sexual-reproduction']],
+      fonts: [reproduccioAnimal, ['OpenStax · Reproducció sexual', 'https://openstax.org/books/biology-2e/pages/11-2-sexual-reproduction'], ["OpenStax · Mètodes de reproducció","https://openstax.org/books/biology-2e/pages/43-1-reproduction-methods"]],
+      coverFigure: 'reparar-una-part-o-formar-un-organisme',
+      figures: [
+        {
+          id: 'reparar-una-part-o-formar-un-organisme', section: 'fragments', name: "Reparar una part o formar un organisme", ratio: 2280 / 1320,
+          width: 100, position: 'center', wrap: false, anchor: 'lead',
+          src: 'illustracions/m064/reparar-una-part-o-formar-un-organisme.png', thumbnail: 'illustracions/m064/miniatures/reparar-una-part-o-formar-un-organisme.jpg',
+          alt: "A dalt, una sargantana recupera part de la cua i continua sent un individu. A baix, en l’exemple d’alguns cucs plans, de dos fragments en resulten dos individus.",
+          caption: "Compara el nombre d’individus al final de les dues seqüències. En quina es forma un altre individu?",
+          credit: "Esquema didàctic original de Món a mà.",
+        },
+        {
+          id: 'un-esquema-amb-dos-punts-de-partida', section: 'sexual', name: "Un esquema amb dos punts de partida", ratio: 2280 / 1320,
+          width: 100, position: 'center', wrap: false, anchor: 'lead',
+          src: 'illustracions/m064/un-esquema-amb-dos-punts-de-partida.png', thumbnail: 'illustracions/m064/miniatures/un-esquema-amb-dos-punts-de-partida.jpg',
+          alt: "Dues files amb una mateixa clau de progenitor i descendència. En una fila la descendència parteix d’un sol progenitor. A l’altra, dos gàmetes s’uneixen i formen un zigot.",
+          caption: "Segueix les fletxes de cada fila fins a la descendència. La segona fila se centra en la unió de dos gàmetes.",
+          credit: "Esquema didàctic original de Món a mà.",
+        },
+        {
+          id: 'una-descendencia-que-comenca-en-un-individu', section: 'asexual', name: "Una descendència que comença en un individu", ratio: 2280 / 1320,
+          width: 100, position: 'center', wrap: false, anchor: 'lead',
+          src: 'illustracions/m064/una-descendencia-que-comenca-en-un-individu.png', thumbnail: 'illustracions/m064/miniatures/una-descendencia-que-comenca-en-un-individu.jpg',
+          alt: "Tres fotogrames mostren un llevat, el brot mentre creix i les dues cèl·lules quan el brot se separa. Una marca identifica la cèl·lula original.",
+          caption: "Localitza la cèl·lula inicial als tres dibuixos i compta quantes cèl·lules hi ha al final.",
+          credit: "Esquema didàctic original de Món a mà.",
+        },
+      ],
       apartats: [
         apartat('asexual', 'Un individu produeix descendència',
           'En la **reproducció asexual** no s’uneixen gàmetes. La descendència acostuma a tenir informació genètica molt semblant a la de l’organisme de partida. Se’n pot dir **clon**.',
@@ -340,7 +808,40 @@ window.variantsMaterials ??= {};
     'Un maduixer creix de costat i arrela en un punt nou. Un gira-sol forma llavors. Seguirem els passos que poden donar lloc a cada planta nova.', {
       descripcio: 'Compara esqueixos, estolons i tubercles amb la reproducció sexual de les plantes amb flor.',
       curriculum: [['vida', 'pollinitzacio', 'Diferencia la propagació vegetativa, la pol·linització i la fecundació.']],
-      fonts: [['OpenStax · Reproducció de les plantes', 'https://openstax.org/books/biology-2e/pages/32-chapter-summary']],
+      fonts: [['OpenStax · Reproducció de les plantes', 'https://openstax.org/books/biology-2e/pages/32-chapter-summary'], ["Universitat de Minnesota · Tiges, estolons i tubercles","https://open.lib.umn.edu/horticulture/chapter/3-2-shoots/"], ["Universitat de Minnesota · Com creix la maduixera","https://extension.umn.edu/agriculture/specialty-fruit-production/strawberry-farming/how-strawberry-plants-grow"], ["Universitat de Kentucky · Els borrons del tubercle","https://publications.ca.uky.edu/sites/publications.ca.uky.edu/files/ID1.pdf"], ["Oregon State University · Les flors del gira-sol","https://extension.oregonstate.edu/imported-publication/sunflowers"]],
+      coverFigure: 'estolo-i-tubercle-de-prop',
+      figures: [
+        {
+          id: 'estolo-i-tubercle-de-prop', section: 'vegetativa', name: "Estoló i tubercle, de prop", ratio: 2280 / 1320,
+          width: 100, position: 'center', wrap: false, anchor: 'lead',
+          variants: {
+            pla: {
+              src: 'illustracions/m065/estolo-i-tubercle-de-prop-pla.png', thumbnail: 'illustracions/m065/miniatures/estolo-i-tubercle-de-prop-pla.jpg',
+              alt: "Tall esquemàtic del sòl. L’estoló d’una maduixera passa per damunt del sòl fins a una planta nova. Un brot de patatera surt d’un ull del tubercle sota el sòl.",
+              caption: "Segueix les dues connexions amb el dit. En quin exemple el punt de partida queda sota terra?",
+              credit: "Esquema didàctic original de Món a mà.",
+            },
+            atles: {
+              src: 'illustracions/m065/estolo-i-tubercle-de-prop-atles.png', thumbnail: 'illustracions/m065/miniatures/estolo-i-tubercle-de-prop-atles.jpg',
+              alt: "Il·lustració botànica amb les arrels visibles. L’estoló uneix dues maduixeres i el brot de la patatera es corba des d’un ull del tubercle fins a l’exterior.",
+              caption: "Busca el punt on l’estoló arriba a la planta nova i el lloc exacte on el brot surt del tubercle.",
+              credit: "Reconstrucció visual generada i retolada per a Món a mà.",
+            },
+          },
+        },
+        {
+          id: 'del-pollen-al-fruit', section: 'pollinitzacio', name: "Del pol·len al fruit", ratio: 2280 / 1320,
+          width: 100, position: 'center', wrap: false, anchor: 'lead',
+          src: 'illustracions/m065/del-pollen-al-fruit.png', thumbnail: 'illustracions/m065/miniatures/del-pollen-al-fruit.jpg',
+          alt: "Tres vistes del gira-sol i els seus detalls. El pol·len arriba a l’estigma d’una flor petita, els gàmetes s’uneixen dins l’òvul i, després, el fruit conté una llavor.",
+          caption: "El disc del gira-sol té moltes flors petites. Segueix què passa a l’estigma, a l’òvul i finalment al fruit d’una d’aquestes flors.",
+          credit: "Esquema didàctic original de Món a mà.",
+        },
+      ],
+      figureStyles: [
+        { id: 'pla', label: 'Pla', description: "Segueix l’estoló i el brot amb el dibuix del tall." },
+        { id: 'atles', label: 'Atles', description: "Localitza la unió al punt exacte amb una vista botànica de prop." },
+      ],
       apartats: [
         apartat('vegetativa', 'Quan una part de la planta arrela',
           'La **reproducció vegetativa** permet obtenir una planta nova a partir d’una part d’una altra planta, sense formar llavors.',
@@ -361,7 +862,26 @@ window.variantsMaterials ??= {};
     'En moltes granotes els ous es troben a l’aigua. En una gallina l’ou es pon més endavant. En quin moment s’han unit els gàmetes?', {
       descripcio: 'Distingeix fecundació interna i externa i separa el lloc de fecundació del de desenvolupament.',
       curriculum: [['vida', 'desenvolupament', 'Compara fecundació i desenvolupament embrionari en animals.']],
-      fonts: [reproduccioAnimal],
+      fonts: [reproduccioAnimal, ["OpenStax · Fecundació","https://openstax.org/books/biology-2e/pages/43-2-fertilization"], ["Penn State Extension · Reproducció de la gallina","https://extension.psu.edu/hen-reproduction"]],
+      coverFigure: 'on-es-troben-els-gametes',
+      figures: [
+        {
+          id: 'on-es-troben-els-gametes', section: 'fecundacio', name: "On es troben els gàmetes?", ratio: 2280 / 1320,
+          width: 100, position: 'center', wrap: false, anchor: 'lead',
+          src: 'illustracions/m066/on-es-troben-els-gametes.png', thumbnail: 'illustracions/m066/miniatures/on-es-troben-els-gametes.jpg',
+          alt: "Silueta d’una granota amb el punt d’unió dels gàmetes a l’aigua, fora del cos. En una gallina, el punt és a l’entrada de l’oviducte, dins del cos.",
+          caption: "Busca el punt d’unió en relació amb el contorn de cada animal. En quin cas el punt queda dins del cos?",
+          credit: "Esquema didàctic original de Món a mà.",
+        },
+        {
+          id: 'dues-preguntes-dos-llocs', section: 'desenvolupament', name: "Dues preguntes, dos llocs", ratio: 2280 / 1320,
+          width: 100, position: 'center', wrap: false, anchor: 'lead',
+          src: 'illustracions/m066/dues-preguntes-dos-llocs.png', thumbnail: 'illustracions/m066/miniatures/dues-preguntes-dos-llocs.jpg',
+          alt: "Quadre amb exemples de moltes granotes, la gallina i el gat. Cada fila separa el lloc de fecundació i el de desenvolupament. La fila de la gallina ressalta el pas del cos a l’ou post.",
+          caption: "Llegeix les files d’esquerra a dreta. A la fila de la gallina, compara on es produeix la fecundació i on continua el desenvolupament un cop post l’ou.",
+          credit: "Esquema didàctic original de Món a mà.",
+        },
+      ],
       apartats: [
         apartat('fecundacio', 'Dins o fora del cos',
           'La **fecundació externa** passa fora del cos de l’animal que allibera els òvuls. La **interna** passa dins del cos.',
@@ -383,7 +903,34 @@ window.variantsMaterials ??= {};
     'Els canvis de la pubertat no comencen el mateix dia per a tothom. Conèixer el cos ajuda a posar nom als canvis i a preguntar amb confiança.', {
       descripcio: 'Identifica òrgans reproductors, canvis de pubertat i la funció de la menstruació.',
       curriculum: [['vida', 'cicle', 'Explica canvis de la pubertat, anatomia reproductora i menstruació amb vocabulari de salut.']],
-      fonts: [anatomia],
+      fonts: [anatomia, ["OpenStax · Control hormonal de la reproducció humana","https://openstax.org/books/biology-2e/pages/43-4-hormonal-control-of-human-reproduction"], ["Canal Salut · Cicle i menstruació","https://canalsalut.gencat.cat/ca/salut-a-z/m/medicaments-farmacia/tractaments/millorar-curar/dolor-menstrual/index.html"]],
+      coverFigure: 'els-canvis-no-segueixen-el-mateix-ritme',
+      figures: [
+        {
+          id: 'els-canvis-no-segueixen-el-mateix-ritme', section: 'canvis', name: "Els canvis no segueixen el mateix ritme", ratio: 2280 / 1320,
+          width: 100, position: 'center', wrap: false, anchor: 'lead',
+          src: 'illustracions/m067/els-canvis-no-segueixen-el-mateix-ritme.png', thumbnail: 'illustracions/m067/miniatures/els-canvis-no-segueixen-el-mateix-ritme.jpg',
+          alt: "Roda oberta amb quatre escenes quotidianes. Dues mostren canvis del cos, com l’alçada, la veu i la pell. Les altres mostren emocions diverses i la possibilitat de parlar-ne.",
+          caption: "Observa les situacions de la roda. Cada persona pot notar canvis en moments i a ritmes diferents.",
+          credit: "Esquema didàctic original de Món a mà.",
+        },
+        {
+          id: 'orientar-se-en-dos-esquemes-anatomics', section: 'organs', name: "Orientar-se en dos esquemes anatòmics", ratio: 2280 / 1320,
+          width: 100, position: 'center', wrap: false, anchor: 'lead',
+          src: 'illustracions/m067/orientar-se-en-dos-esquemes-anatomics.png', thumbnail: 'illustracions/m067/miniatures/orientar-se-en-dos-esquemes-anatomics.jpg',
+          alt: "Vista frontal dels ovaris, les trompes uterines, l’úter, la vagina i la vulva. Vista lateral, amb el davant a l’esquerra, del testicle, el conducte deferent, la pròstata, el penis i l’escrot, amb la bufeta com a referència.",
+          caption: "Localitza els òrgans seguint les guies. La bufeta ajuda a orientar la vista de costat. Formes i proporcions simplificades.",
+          credit: "Esquema didàctic original de Món a mà.",
+        },
+        {
+          id: 'una-sequencia-que-es-repeteix-amb-ritmes-diferents', section: 'cicle', name: "Una seqüència que es repeteix amb ritmes diferents", ratio: 2280 / 1320,
+          width: 100, position: 'center', wrap: false, anchor: 'lead',
+          src: 'illustracions/m067/una-sequencia-que-es-repeteix-amb-ritmes-diferents.png', thumbnail: 'illustracions/m067/miniatures/una-sequencia-que-es-repeteix-amb-ritmes-diferents.jpg',
+          alt: "Quatre fites del cicle menstrual unides en cercle. A sota, una franja explica la menstruació i compara dos intervals ficticis de 29 i 34 dies.",
+          caption: "Ressegueix les quatre fites des de l’inici de la menstruació. Els dos intervals són exemples ficticis i el dibuix és esquemàtic.",
+          credit: "Esquema didàctic original de Món a mà.",
+        },
+      ],
       apartats: [
         apartat('canvis', 'Els canvis tenen ritmes diferents',
           'La **pubertat** és una etapa en què les hormones desencadenen canvis físics i maduren els òrgans reproductors.',
@@ -407,6 +954,47 @@ window.variantsMaterials ??= {};
       fonts: [
         ['OpenStax · Fecundació i desenvolupament embrionari inicial', 'https://openstax.org/books/biology-2e/pages/43-6-fertilization-and-early-embryonic-development'],
         ['Canal Salut · Relacions personals i benestar', 'https://canalsalut.gencat.cat/ca/vida-saludable/salut-mental/consells-tenir-cura/cuidar-relacions-personals/'],
+      ],
+      coverFigure: 'de-la-primera-unio-a-la-implantacio',
+      figures: [
+        {
+          id: 'de-la-primera-unio-a-la-implantacio', section: 'inici', name: "De la primera unió a la implantació", ratio: 2280 / 1320,
+          width: 100, position: 'center', wrap: false, anchor: 'lead',
+          src: 'illustracions/m068/de-la-primera-unio-a-la-implantacio.png', thumbnail: 'illustracions/m068/miniatures/de-la-primera-unio-a-la-implantacio.jpg',
+          alt: "Tres vinyetes amb el mateix dibuix de l’úter i les trompes. Un punt marca la fecundació a la trompa, un segon mostra les primeres divisions durant el desplaçament i un tercer marca la implantació al revestiment de l’úter. Cada detall està ampliat.",
+          caption: "Assenyala la trompa al primer pas i el revestiment de l’úter a l’últim. En quin lloc comença cada procés?",
+          credit: "Dibuix didàctic original de Món a mà.",
+        },
+        {
+          id: 'com-situem-placenta-cordo-i-fetus', section: 'embaras', name: "Com situem placenta, cordó i fetus?", ratio: 2280 / 1320,
+          width: 100, position: 'center', wrap: false, anchor: 'lead',
+          src: 'illustracions/m068/com-situem-placenta-cordo-i-fetus.png', thumbnail: 'illustracions/m068/miniatures/com-situem-placenta-cordo-i-fetus.jpg',
+          alt: "Tall simplificat de l’úter en l’embaràs. La placenta se situa sobre una part de la paret interna, i el cordó umbilical va de la placenta fins a l’abdomen del fetus.",
+          caption: "Ressegueix el cordó amb el dit i explica què connecta. La posició de la placenta és un exemple.",
+          credit: "Dibuix esquemàtic original a partir de referències d’OpenStax i de University Hospitals Sussex NHS.",
+        },
+        {
+          id: 'preguntar-escoltar-i-respectar', section: 'limits', name: "Preguntar, escoltar i respectar", ratio: 2280 / 1320,
+          width: 100, position: 'center', wrap: false, anchor: 'lead',
+          variants: {
+            pla: {
+              src: 'illustracions/m068/preguntar-escoltar-i-respectar-pla.png', thumbnail: 'illustracions/m068/miniatures/preguntar-escoltar-i-respectar-pla.jpg',
+              alt: "Tres vinyetes. Una persona pregunta si pot fer una abraçada, l’altra prefereix saludar amb la mà i acaben saludant-se a distància.",
+              caption: "Identifica la frase que expressa el límit i la resposta que el respecta.",
+              credit: "Dibuix didàctic original de Món a mà.",
+            },
+            atles: {
+              src: 'illustracions/m068/preguntar-escoltar-i-respectar-atles.png', thumbnail: 'illustracions/m068/miniatures/preguntar-escoltar-i-respectar-atles.jpg',
+              alt: "Dos plans a l’alçada de dues persones al pati. A la primera vista parlen mantenint distància. A la segona, totes dues saluden amb la mà.",
+              caption: "Observa com es col·loquen i se saluden. Quina frase podria acompanyar el gest de cadascú?",
+              credit: "Escena fictícia generada i retolada per a Món a mà.",
+            },
+          },
+        },
+      ],
+      figureStyles: [
+        { id: 'pla', label: 'Pla', description: "Segueix els passos de la conversa en tres vinyetes." },
+        { id: 'atles', label: 'Atles', description: "Observa els gestos i l’espai entre les persones des del pati." },
       ],
       apartats: [
         apartat('inici', 'Fecundació i implantació',
@@ -434,6 +1022,47 @@ window.variantsMaterials ??= {};
       descripcio: 'Parla de felicitat, emocions i autoestima a partir d’una situació compartida.',
       curriculum: [['vida', 'respostes', 'Identifica emocions i proposa respostes que cuiden el benestar.']],
       fonts: [infancia, relacions],
+      coverFigure: 'una-situacio-diverses-maneres-de-veure-la',
+      figures: [
+        {
+          id: 'allo-que-ajuda-en-moments-diferents', section: 'felicitat', name: "Allò que ajuda en moments diferents", ratio: 2280 / 1320,
+          width: 100, position: 'center', wrap: false, anchor: 'lead',
+          src: 'illustracions/m069/allo-que-ajuda-en-moments-diferents.png', thumbnail: 'illustracions/m069/miniatures/allo-que-ajuda-en-moments-diferents.jpg',
+          alt: "Les mateixes tres persones al pati. A la primera vinyeta juguen amb una pilota i un cèrcol. A la segona comparteixen una estona tranquil·la al banc. Cadascuna deixa lloc per anotar un detall.",
+          caption: "Anota una acció que podria ajudar el grup en cada moment. Seria la mateixa per a tothom?",
+          credit: "Dibuix didàctic original de Món a mà.",
+        },
+        {
+          id: 'una-situacio-diverses-maneres-de-veure-la', section: 'autoestima', name: "Una situació, diverses maneres de veure-la", ratio: 2280 / 1320,
+          width: 100, position: 'center', wrap: false, anchor: 'lead',
+          variants: {
+            pla: {
+              src: 'illustracions/m069/una-situacio-diverses-maneres-de-veure-la-pla.png', thumbnail: 'illustracions/m069/miniatures/una-situacio-diverses-maneres-de-veure-la-pla.jpg',
+              alt: "En una taula hi ha un paper a mig plegar, un full amb els passos i un llapis. Dues bafarades proposen què es podria pensar i un requadre espera una tercera idea.",
+              caption: "Tria o escriu un pensament possible davant la tasca. En què es fixa cadascuna de les propostes?",
+              credit: "Dibuix didàctic original de Món a mà.",
+            },
+            atles: {
+              src: 'illustracions/m069/una-situacio-diverses-maneres-de-veure-la-atles.png', thumbnail: 'illustracions/m069/miniatures/una-situacio-diverses-maneres-de-veure-la-atles.jpg',
+              alt: "Dues vistes de la mateixa taula i dues persones. En una vista queda més a prop el paper blau a mig plegar. A l’altra es veuen de prop els dibuixos dels passos.",
+              caption: "Compara què es veu més de prop des de cada lloc. Proposa què podria cridar l’atenció de cada persona.",
+              credit: "Escena fictícia generada i retolada per a Món a mà.",
+            },
+          },
+        },
+        {
+          id: 'dues-accions-de-cura-en-un-dia-dificil', section: 'respostes', name: "Dues accions de cura en un dia difícil", ratio: 2280 / 1320,
+          width: 100, position: 'center', wrap: false, anchor: 'lead',
+          src: 'illustracions/m069/dues-accions-de-cura-en-un-dia-dificil.png', thumbnail: 'illustracions/m069/miniatures/dues-accions-de-cura-en-un-dia-dificil.jpg',
+          alt: "Tres vinyetes al mateix pati, amb una motxilla sobre el banc. Després d’ajornar una sortida, el grup es planteja fer una pausa, parlar o buscar la tutora.",
+          caption: "Tria dues propostes que podrien ajudar davant del malestar. Explica en quin moment tindria sentit cadascuna.",
+          credit: "Dibuix didàctic original de Món a mà.",
+        },
+      ],
+      figureStyles: [
+        { id: 'pla', label: 'Pla', description: "Compara dos pensaments possibles i proposa’n un altre." },
+        { id: 'atles', label: 'Atles', description: "Mira la mateixa taula des dels dos costats." },
+      ],
       apartats: [
         apartat('felicitat', 'La sort i les condicions per estar bé',
           'El **benestar** depèn de diversos factors, com el descans, la seguretat i les relacions. També hi ha coses que passen per atzar o que escapen a les nostres decisions.',
@@ -454,6 +1083,39 @@ window.variantsMaterials ??= {};
       descripcio: 'Valora habilitats diverses i prova estratègies d’aprenentatge segons la tasca.',
       curriculum: [['vida', 'practica', 'Relaciona l’aprenentatge, la confiança i la possibilitat de demanar suport.']],
       fonts: [['IES · Estudi sobre practicar la recuperació de coneixements', 'https://ies.ed.gov/ncee/WWC/Study/67306']],
+      coverFigure: 'una-mateixa-tasca-feines-complementaries',
+      figures: [
+        {
+          id: 'una-mateixa-tasca-feines-complementaries', section: 'habilitats', name: "Una mateixa tasca, feines complementàries", ratio: 2280 / 1320,
+          width: 100, position: 'center', wrap: false, anchor: 'lead',
+          variants: {
+            pla: {
+              src: 'illustracions/m070/una-mateixa-tasca-feines-complementaries-pla.png', thumbnail: 'illustracions/m070/miniatures/una-mateixa-tasca-feines-complementaries-pla.jpg',
+              alt: "Un mapa escolar va d’una porta a un mirador per un pont. Al voltant hi ha quatre targetes que expliquen què aporta ordenar, explicar, provar i escoltar.",
+              caption: "Busca com es nota cada aportació al resultat del grup. Què faria falta si una de les feines quedés per fer?",
+              credit: "Dibuix didàctic original de Món a mà.",
+            },
+            atles: {
+              src: 'illustracions/m070/una-mateixa-tasca-feines-complementaries-atles.png', thumbnail: 'illustracions/m070/miniatures/una-mateixa-tasca-feines-complementaries-atles.jpg',
+              alt: "Vista zenital d’una taula amb un plànol i quatre aportacions: ordenar targetes, assenyalar el traçat, moure una fitxa i preparar-se per anotar.",
+              caption: "Mira què fan les mans i què tenen al davant. Relaciona cada acció amb una feina que ajuda a resoldre el repte.",
+              credit: "Escena fictícia generada i retolada per a Món a mà.",
+            },
+          },
+        },
+        {
+          id: 'fer-una-prova-revisar-la-i-tornar-hi', section: 'practica', name: "Fer una prova, revisar-la i tornar-hi", ratio: 2280 / 1320,
+          width: 100, position: 'center', wrap: false, anchor: 'lead',
+          src: 'illustracions/m070/fer-una-prova-revisar-la-i-tornar-hi.png', thumbnail: 'illustracions/m070/miniatures/fer-una-prova-revisar-la-i-tornar-hi.jpg',
+          alt: "Tres vinyetes amb el mateix criteri, recordar l’aigua i la sal en una dissolució. Al primer intent només s’escriu aigua. Es comprova amb la fitxa i al segon intent s’escriuen les dues parts.",
+          caption: "Compara què s’ha escrit a la primera i a la segona prova. Anota quin canvi ha fet possible trobar les dues parts.",
+          credit: "Dibuix didàctic original de Món a mà.",
+        },
+      ],
+      figureStyles: [
+        { id: 'pla', label: 'Pla', description: "Relaciona les quatre feines amb un resultat al plànol." },
+        { id: 'atles', label: 'Atles', description: "Reconeix cada aportació per les mans i els materials." },
+      ],
       apartats: [
         apartat('habilitats', 'Les habilitats es desenvolupen',
           'Podem desenvolupar **habilitats** diferents, com comunicar, orientar-nos o organitzar feina. La pràctica, l’ajuda i les oportunitats hi influeixen.',
@@ -475,6 +1137,39 @@ window.variantsMaterials ??= {};
         infancia,
         ['Canal Salut · Trastorns de la conducta alimentària', 'https://canalsalut.gencat.cat/ca/salut-a-z/t/trastorns-conducta-alimentaria/'],
       ],
+      coverFigure: 'cossos-diversos-a-la-mateixa-activitat',
+      figures: [
+        {
+          id: 'cossos-diversos-a-la-mateixa-activitat', section: 'cura', name: "Cossos diversos a la mateixa activitat", ratio: 2280 / 1320,
+          width: 100, position: 'center', wrap: false, anchor: 'lead',
+          variants: {
+            pla: {
+              src: 'illustracions/m071/cossos-diversos-a-la-mateixa-activitat-pla.png', thumbnail: 'illustracions/m071/miniatures/cossos-diversos-a-la-mateixa-activitat-pla.jpg',
+              alt: "Dibuix d’un pati amb un cèrcol per encertar amb saquets des d’una cadira o dempeus. Al costat hi ha un banc de descans i un berenar amb pa i fruita.",
+              caption: "Situa les dues maneres de jugar i troba els elements que permeten fer una pausa i berenar.",
+              credit: "Dibuix didàctic original de Món a mà.",
+            },
+            atles: {
+              src: 'illustracions/m071/cossos-diversos-a-la-mateixa-activitat-atles.png', thumbnail: 'illustracions/m071/miniatures/cossos-diversos-a-la-mateixa-activitat-atles.jpg',
+              alt: "Escena a peu de pati. Una persona llança un saquet des de la seva cadira de rodes i una altra espera el torn dreta. Al banc hi ha dues persones descansant amb un berenar.",
+              caption: "Observa què facilita la participació i el descans al mateix lloc. Què podríem adaptar en un joc del nostre pati?",
+              credit: "Escena fictícia generada i retolada per a Món a mà.",
+            },
+          },
+        },
+        {
+          id: 'un-cami-per-demanar-suport', section: 'ajuda', name: "Un camí per demanar suport", ratio: 2280 / 1320,
+          width: 100, position: 'center', wrap: false, anchor: 'lead',
+          src: 'illustracions/m071/un-cami-per-demanar-suport.png', thumbnail: 'illustracions/m071/miniatures/un-cami-per-demanar-suport.jpg',
+          alt: "Tres passos en un centre escolar. Una persona identifica el malestar pels comentaris que rep, tria un tutor de confiança i li explica què la preocupa.",
+          caption: "Busca quina frase inicia la conversa. Qui podria ser una persona adulta de confiança en un altre cas?",
+          credit: "Dibuix didàctic original de Món a mà.",
+        },
+      ],
+      figureStyles: [
+        { id: 'pla', label: 'Pla', description: "Segueix les accions en un pati amb joc, pausa i berenar." },
+        { id: 'atles', label: 'Atles', description: "Mira el joc i l’espai de descans des de l’interior del pati." },
+      ],
       apartats: [
         apartat('cura', 'Els cossos es desenvolupen de maneres diferents',
           'El **benestar físic** inclou menjar de manera variada i suficient, descansar i trobar maneres de moure’ns que ens agradin.',
@@ -494,6 +1189,47 @@ window.variantsMaterials ??= {};
       descripcio: 'Reconeix riscos del tabac, la nicotina i l’alcohol i practica respostes davant la pressió.',
       curriculum: [['vida', 'pressio', 'Analitza riscos per a la salut i practica formes de demanar suport.']],
       fonts: [['Canal Salut · Efectes i riscos del consum de drogues', 'https://canalsalut.gencat.cat/ca/salut-a-z/d/drogues-addiccions-comportamentals/efectes-riscos/']],
+      coverFigure: 'una-resposta-clara-davant-la-pressio',
+      figures: [
+        {
+          id: 'respirar-en-un-espai-compartit', section: 'tabac', name: "Respirar en un espai compartit", ratio: 2280 / 1320,
+          width: 100, position: 'center', wrap: false, anchor: 'lead',
+          src: 'illustracions/m072/respirar-en-un-espai-compartit.png', thumbnail: 'illustracions/m072/miniatures/respirar-en-un-espai-compartit.jpg',
+          alt: "Dues escenes amb un origen de fum i camins discontinus. En un espai tancat el traç queda entre les parets. A l’exterior el vent en fa variar el recorregut i pot portar-ne cap a altres persones.",
+          caption: "Assenyala qui comparteix l’aire en cada escena. El dibuix mostra recorreguts possibles amb concentracions desconegudes.",
+          credit: "Esquema original basat en el material de prevenció de Canal Salut.",
+        },
+        {
+          id: 'un-malentes-sobre-lalcohol', section: 'alcohol', name: "Un malentès sobre l’alcohol", ratio: 2280 / 1320,
+          width: 100, position: 'center', wrap: false, anchor: 'lead',
+          src: 'illustracions/m072/un-malentes-sobre-lalcohol.png', thumbnail: 'illustracions/m072/miniatures/un-malentes-sobre-lalcohol.jpg',
+          alt: "Dues targetes. La primera mostra el comentari fictici que una beguda que sembla un refresc és inofensiva. La segona indica que l’alcohol pot dificultar la coordinació i alentir la reacció.",
+          caption: "Quina frase podria posar a prova el grup amb una font sanitària? Relaciona el contingut de la beguda amb la informació sobre els efectes.",
+          credit: "Dibuix original. Informació sanitària de Canal Salut.",
+        },
+        {
+          id: 'una-resposta-clara-davant-la-pressio', section: 'pressio', name: "Una resposta clara davant la pressió", ratio: 2280 / 1320,
+          width: 100, position: 'center', wrap: false, anchor: 'lead',
+          variants: {
+            pla: {
+              src: 'illustracions/m072/una-resposta-clara-davant-la-pressio-pla.png', thumbnail: 'illustracions/m072/miniatures/una-resposta-clara-davant-la-pressio-pla.jpg',
+              alt: "Tres vinyetes amb una invitació a provar un vapejador, un «No, gràcies» i la proposta d’anar cap a dins amb una altra persona.",
+              caption: "Assenyala la resposta breu i la proposta per apartar-se amb algú. A quina persona adulta es podria acudir si calgués?",
+              credit: "Dibuix didàctic original de Món a mà.",
+            },
+            atles: {
+              src: 'illustracions/m072/una-resposta-clara-davant-la-pressio-atles.png', thumbnail: 'illustracions/m072/miniatures/una-resposta-clara-davant-la-pressio-atles.jpg',
+              alt: "Tres persones en un porxo al costat d’una entrada. Una estén la mà per parlar, una altra es gira cap a l’entrada i la tercera fa espai per acompanyar-la.",
+              caption: "Busca un gest que permeti expressar la decisió i el lloc per on es poden apartar. Imagina una frase per a aquest moment.",
+              credit: "Escena fictícia generada i retolada per a Món a mà.",
+            },
+          },
+        },
+      ],
+      figureStyles: [
+        { id: 'pla', label: 'Pla', description: "Llegeix una invitació, una resposta curta i una sortida amb suport." },
+        { id: 'atles', label: 'Atles', description: "Identifica els gestos i l’espai que permeten apartar-se o anar en companyia." },
+      ],
       apartats: [
         apartat('tabac', 'El tabac, els vapejadors i la nicotina',
           'El fum del **tabac** perjudica la salut. La **nicotina** és una substància que pot crear dependència i pot ser present en els vapejadors.',
@@ -517,6 +1253,39 @@ window.variantsMaterials ??= {};
         ['civica', 'acord', 'Aplica l’escolta i el diàleg a un desacord quotidià.'],
       ],
       fonts: [relacions],
+      coverFigure: 'un-mateix-gest-pot-tenir-lectures-diferents',
+      figures: [
+        {
+          id: 'un-mateix-gest-pot-tenir-lectures-diferents', section: 'gestos', name: "Un mateix gest pot tenir lectures diferents", ratio: 2280 / 1320,
+          width: 100, position: 'center', wrap: false, anchor: 'lead',
+          variants: {
+            pla: {
+              src: 'illustracions/m073/un-mateix-gest-pot-tenir-lectures-diferents-pla.png', thumbnail: 'illustracions/m073/miniatures/un-mateix-gest-pot-tenir-lectures-diferents-pla.jpg',
+              alt: "Dues vinyetes amb la mateixa postura davant d’una llibreta. En una arriba un full de feina i a l’altra es recull el material. Sota les vinyetes hi ha una bafarada buida.",
+              caption: "Imagina una pregunta respectuosa que serveixi en les dues situacions. Escriu-la a la bafarada.",
+              credit: "Dibuix didàctic original de Món a mà.",
+            },
+            atles: {
+              src: 'illustracions/m073/un-mateix-gest-pot-tenir-lectures-diferents-atles.png', thumbnail: 'illustracions/m073/miniatures/un-mateix-gest-pot-tenir-lectures-diferents-atles.jpg',
+              alt: "Dos plans pròxims d’una alumna amb el cap inclinat i les mans prop de la llibreta. A l’esquerra, algú porta un full de feina. A la dreta, apila els papers i ha desat el llapis.",
+              caption: "Compara les mans, el cap i el material. Què li podries preguntar per saber com ho viu?",
+              credit: "Escena fictícia generada i retolada per a Món a mà.",
+            },
+          },
+        },
+        {
+          id: 'dir-la-necessitat-i-provar-un-acord', section: 'acord', name: "Dir la necessitat i provar un acord", ratio: 2280 / 1320,
+          width: 100, position: 'center', wrap: false, anchor: 'lead',
+          src: 'illustracions/m073/dir-la-necessitat-i-provar-un-acord.png', thumbnail: 'illustracions/m073/miniatures/dir-la-necessitat-i-provar-un-acord.jpg',
+          alt: "En tres vinyetes l’Aina vol veure com es fa el primer pas i l’Iu necessita temps per provar-lo. Després escriuen un acord de dos minuts per persona abans de fer el canvi.",
+          caption: "Subratlla allò que necessita cadascú i assenyala la frase que permet comprovar si han respectat els torns.",
+          credit: "Dibuix didàctic original de Món a mà.",
+        },
+      ],
+      figureStyles: [
+        { id: 'pla', label: 'Pla', description: "Compara dos contextos i escriu una pregunta a la bafarada." },
+        { id: 'atles', label: 'Atles', description: "Mira de prop què fan les mans i quins materials hi ha a cada moment." },
+      ],
       apartats: [
         apartat('gestos', 'Els gestos són pistes',
           'El **llenguatge no verbal** inclou gestos, mirades, postura i to de veu. Un mateix gest pot tenir significats diferents.',
@@ -537,6 +1306,39 @@ window.variantsMaterials ??= {};
       descripcio: 'Distingeix ajuda puntual i voluntariat i planifica una acció comunitària acotada.',
       curriculum: [['civica', 'projecte', 'Distingeix formes de participació i planifica una acció comunitària acordada.']],
       fonts: [['Generalitat · Què és el voluntariat?', 'https://voluntariat.gencat.cat/ciutadania/que-vol-dir-fer-voluntari-i-participar-a-una-entitat/']],
+      coverFigure: 'una-ajuda-puntual-i-un-compromis-continuat',
+      figures: [
+        {
+          id: 'una-ajuda-puntual-i-un-compromis-continuat', section: 'participar', name: "Una ajuda puntual i un compromís continuat", ratio: 2280 / 1320,
+          width: 100, position: 'center', wrap: false, anchor: 'lead',
+          variants: {
+            pla: {
+              src: 'illustracions/m074/una-ajuda-puntual-i-un-compromis-continuat-pla.png', thumbnail: 'illustracions/m074/miniatures/una-ajuda-puntual-i-un-compromis-continuat-pla.jpg',
+              alt: "Dues línies al mateix hort de barri. A la primera es torna un guant trobat. A la segona s’acorda preparar etiquetes un dissabte i col·locar-les i revisar-les el següent.",
+              caption: "Quina acció acaba en un sol moment? Quina implica tornar i complir una tasca acordada?",
+              credit: "Dibuix didàctic original de Món a mà.",
+            },
+            atles: {
+              src: 'illustracions/m074/una-ajuda-puntual-i-un-compromis-continuat-atles.png', thumbnail: 'illustracions/m074/miniatures/una-ajuda-puntual-i-un-compromis-continuat-atles.jpg',
+              alt: "Al mateix hort, un infant torna un guant a una adulta. En una altra visita, col·loca etiquetes amb l’ajuda del grup i l’adulta segueix la tasca amb una carpeta.",
+              caption: "Fixa’t en la jardinera que es repeteix. Què fa cadascú en la segona escena i què indica que el grup s’ha organitzat?",
+              credit: "Escena fictícia generada i retolada per a Món a mà.",
+            },
+          },
+        },
+        {
+          id: 'una-accio-amb-responsabilitats-i-seguiment', section: 'projecte', name: "Una acció amb responsabilitats i seguiment", ratio: 2280 / 1320,
+          width: 100, position: 'center', wrap: false, anchor: 'lead',
+          src: 'illustracions/m074/una-accio-amb-responsabilitats-i-seguiment.png', thumbnail: 'illustracions/m074/miniatures/una-accio-amb-responsabilitats-i-seguiment.jpg',
+          alt: "Tauler amb la fita de posar noms llegibles als conreus. Una fila d’exemple indica el primer torn i qui farà les etiquetes. Queden camps per a un segon torn i per comprovar-ne la llegibilitat.",
+          caption: "Completa quan es farà el seguiment i qui hi participarà. Què preguntareu a l’entitat per saber si les etiquetes són útils?",
+          credit: "Dibuix didàctic original de Món a mà.",
+        },
+      ],
+      figureStyles: [
+        { id: 'pla', label: 'Pla', description: "Compara un gest puntual amb dos torns que formen part del mateix pla." },
+        { id: 'atles', label: 'Atles', description: "Reconeix l’hort i observa què fan les persones en dos moments." },
+      ],
       apartats: [
         apartat('participar', 'Ajudar per decisió pròpia',
           'El **voluntariat** és una participació lliure, solidària i sense remuneració que es fa de manera organitzada amb una entitat i dins d’un projecte.',
@@ -559,7 +1361,40 @@ window.variantsMaterials ??= {};
     'En plena guerra, algunes famílies havien d’allotjar i mantenir soldats. Com podia convertir-se un problema de les cases i els pobles en una revolta?', {
       descripcio: 'Relaciona la vida de la pagesia, els allotjaments militars i la guerra dels Segadors.',
       curriculum: [['passat', 'revolta', 'Explica el pas d’un conflicte social a un conflicte polític del segle XVII.']],
-      fonts: [['Museu d’Història de Catalunya · La guerra dels Segadors', 'https://www.mhcat.cat/exposicions/la_memoria_d_un_pais/a_la_periferia_de_l_imperi/la_guerra_dels_segadors']],
+      fonts: [['Museu d’Història de Catalunya · La guerra dels Segadors', 'https://www.mhcat.cat/exposicions/la_memoria_d_un_pais/a_la_periferia_de_l_imperi/la_guerra_dels_segadors'], ["Museu d’Història de Catalunya · La masia del segle XVII","https://www.mhcat.cat/enmhc/exhibitions/the_memory_of_a_country/on_the_periphery_of_the_empire/a_corner_of_the_empire/the_masia_or_farmhouse"]],
+      coverFigure: 'qui-fa-servir-la-mateixa-casa-i-el-mateix-rebost',
+      figures: [
+        {
+          id: 'qui-fa-servir-la-mateixa-casa-i-el-mateix-rebost', section: 'cases', name: "Qui fa servir la mateixa casa i el mateix rebost?", ratio: 2280 / 1320,
+          width: 100, position: 'center', wrap: false, anchor: 'lead',
+          variants: {
+            pla: {
+              src: 'illustracions/m075/qui-fa-servir-la-mateixa-casa-i-el-mateix-rebost-pla.png', thumbnail: 'illustracions/m075/miniatures/qui-fa-servir-la-mateixa-casa-i-el-mateix-rebost-pla.jpg',
+              alt: "Dues plantes de la mateixa casa amb camp i rebost. Un traç continu marca els recursos de la família. Un traç discontinu i un llit marquen obligacions afegides quan hi ha allotjament de tropes.",
+              caption: "Segueix els recursos del camp fins al rebost. Què ha d’oferir també la família quan hi allotja altres persones?",
+              credit: "Dibuix didàctic original de Món a mà.",
+            },
+            atles: {
+              src: 'illustracions/m075/qui-fa-servir-la-mateixa-casa-i-el-mateix-rebost-atles.png', thumbnail: 'illustracions/m075/miniatures/qui-fa-servir-la-mateixa-casa-i-el-mateix-rebost-atles.jpg',
+              alt: "Interior rural del segle XVII. Una família mira les provisions a la taula, hi ha atuells al rebost i una persona es veu a la porta del fons.",
+              caption: "Busca quines provisions té la família i què es veu a l’entrada. Aquesta llar és un exemple imaginari.",
+              credit: "Reconstrucció didàctica generada i retolada per a Món a mà. Referència material del Museu d’Història de Catalunya.",
+            },
+          },
+        },
+        {
+          id: 'de-les-carregues-de-guerra-a-la-revolta-de-1640', section: 'revolta', name: "De les càrregues de guerra a la revolta de 1640", ratio: 2280 / 1320,
+          width: 100, position: 'center', wrap: false, anchor: 'lead',
+          src: 'illustracions/m075/de-les-carregues-de-guerra-a-la-revolta-de-1640.png', thumbnail: 'illustracions/m075/miniatures/de-les-carregues-de-guerra-a-la-revolta-de-1640.jpg',
+          alt: "Una franja destaca la guerra, els allotjaments, les males collites i els abusos com a antecedents. L’eix ordena el Corpus de Sang el 1640, la rendició de Barcelona el 1652 i el tractat dels Pirineus el 1659.",
+          caption: "Tria un antecedent i un dels fets datats. Per què apareixen en parts diferents del dibuix?",
+          credit: "Dibuix didàctic original de Món a mà.",
+        },
+      ],
+      figureStyles: [
+        { id: 'pla', label: 'Pla', description: "Compara l’ús quotidià dels recursos i les obligacions que s’hi afegeixen." },
+        { id: 'atles', label: 'Atles', description: "Mira la casa des de dins i relaciona el rebost, la família i la porta." },
+      ],
       apartats: [
         apartat('cases', 'El cost d’allotjar tropes',
           'Al segle XVII, la guerra entre les monarquies hispànica i francesa va dur tropes a Catalunya. Els **allotjaments** obligaven moltes llars a acollir soldats.',
@@ -577,7 +1412,48 @@ window.variantsMaterials ??= {};
     'Quan va morir Carles II sense descendència directa, diverses potències europees van intervenir en la disputa per la corona. Per què Barcelona va continuar en guerra després dels acords entre potències?', {
       descripcio: 'Situa la guerra de Successió, el setge de Barcelona i els decrets de Nova Planta.',
       curriculum: [['passat', 'despres', 'Relaciona un conflicte europeu amb els canvis polítics a Catalunya després de 1714.']],
-      fonts: [['Museu d’Història de Catalunya · Catalunya i la Guerra de Successió', 'https://1714.mhcat.cat/intro.html'], diada],
+      fonts: [['Museu d’Història de Catalunya · Catalunya i la Guerra de Successió', 'https://1714.mhcat.cat/intro.html'], diada, ["Bibliothèque nationale de France · Plànol del setge de 1714, GED-6598","https://catalogue.bnf.fr/ark:/12148/cb40678801f"], ["Plànol de 1714 digitalitzat per la BnF · Fitxa i reproducció de domini públic","https://commons.wikimedia.org/wiki/File:Barcelone._-_Plan_de_Barcelone,_auquel_sont_marqu%C3%A9s_les_attaques_faites_en_1714_-_btv1b8445508r.jpg"], ["El Born Centre Cultural · Ruta 1714","https://patrimoni.gencat.cat/sites/default/files/imatges-editor/01elborn_barcelona_ruta1714.pdf"], ["Arxiu de la Corona d’Aragó · Decret de Nova Planta de l’Audiència, 1716","https://patrimoni.gencat.cat/ca/catalunyapaisdarxius/recurs-digital/recurs/document/decret-de-nova-planta-de-laudiencia-del-principat-de-catalunya/"]],
+      coverFigure: 'barcelona-i-la-vida-quotidiana-durant-el-setge',
+      figures: [
+        {
+          id: 'dues-candidatures-i-una-successio-disputada', section: 'disputa', name: "Dues candidatures i una successió disputada", ratio: 2280 / 1320,
+          width: 100, position: 'center', wrap: false, anchor: 'lead',
+          src: 'illustracions/m076/dues-candidatures-i-una-successio-disputada.png', thumbnail: 'illustracions/m076/miniatures/dues-candidatures-i-una-successio-disputada.jpg',
+          alt: "Diagrama des de la mort de Carles II, l’any 1700, amb dues branques per a Felip de Borbó i l’arxiduc Carles. Una franja separada assenyala el canvi de suports relacionat amb Utrecht el 1713.",
+          caption: "Identifica què obre la disputa i en quin moment canvia el suport internacional.",
+          credit: "Dibuix didàctic original de Món a mà.",
+        },
+        {
+          id: 'barcelona-i-la-vida-quotidiana-durant-el-setge', section: 'setge', name: "Barcelona i la vida quotidiana durant el setge", ratio: 2280 / 1320,
+          width: 100, position: 'center', wrap: false, anchor: 'lead',
+          variants: {
+            pla: {
+              src: 'illustracions/m076/barcelona-i-la-vida-quotidiana-durant-el-setge-pla.png', thumbnail: 'illustracions/m076/miniatures/barcelona-i-la-vida-quotidiana-durant-el-setge-pla.jpg',
+              alt: "Mapa amb la façana marítima de Barcelona, el recinte emmurallat i un traç d’aïllament. A dins hi ha dues referències, l’Hospital de la Santa Creu i Santa Maria del Mar.",
+              caption: "Localitza els dos llocs dins el recinte. Com pot afectar l’arribada de queviures l’aïllament de la ciutat?",
+              credit: "Adaptació esquemàtica d’un plànol manuscrit datat el 1714. Bibliothèque nationale de France, GED-6598.",
+            },
+            atles: {
+              src: 'illustracions/m076/barcelona-i-la-vida-quotidiana-durant-el-setge-atles.png', thumbnail: 'illustracions/m076/miniatures/barcelona-i-la-vida-quotidiana-durant-el-setge-atles.jpg',
+              alt: "En un pati de la ciutat, una persona reparteix un pa. Alguns veïns fan cua i un infant porta un cistell per endur-se menjar.",
+              caption: "Observa el pa, els cistells i les persones que esperen. La reconstrucció mostra un possible efecte de l’escassetat en la vida civil.",
+              credit: "Reconstrucció didàctica generada i retolada per a Món a mà. Context del setge documentat pel Museu d’Història de Catalunya.",
+            },
+          },
+        },
+        {
+          id: 'el-despres-del-setge-en-dues-fonts', section: 'despres', name: "El després del setge en dues fonts", ratio: 2280 / 1320,
+          width: 100, position: 'center', wrap: false, anchor: 'lead',
+          src: 'illustracions/m076/el-despres-del-setge-en-dues-fonts.png', thumbnail: 'illustracions/m076/miniatures/el-despres-del-setge-en-dues-fonts.jpg',
+          alt: "Dues targetes separen la caiguda de Barcelona l’11 de setembre de 1714 del Decret de Nova Planta del gener de 1716. Cadascuna inclou una nota didàctica i identifica la font.",
+          caption: "Distingeix quina data és un fet del setge i quina correspon a una decisió posterior de govern. Els enllaços als documents originals figuren als crèdits.",
+          credit: "Notes didàctiques a partir de la Bibliothèque nationale de France i de l’Arxiu de la Corona d’Aragó.",
+        },
+      ],
+      figureStyles: [
+        { id: 'pla', label: 'Pla', description: "Situa el recinte, el mar i dos llocs de la ciutat sobre un plànol." },
+        { id: 'atles', label: 'Atles', description: "Observa què pot significar l’escassetat de menjar per al veïnat." },
+      ],
       apartats: [
         apartat('disputa', 'Qui havia d’heretar la corona?',
           'A la **guerra de Successió** es van enfrontar els partidaris de Felip de Borbó i els de l’arxiduc Carles d’Àustria.',
@@ -597,7 +1473,40 @@ window.variantsMaterials ??= {};
     'Un refugi antiaeri conserva un banc, entrades i galeries. Què ens diu del temps en què la població de Barcelona s’havia de protegir dels bombardeigs?', {
       descripcio: 'Contextualitza la Segona República, la Guerra Civil i els refugis de la població civil.',
       curriculum: [['passat', 'refugis', 'Interpreta el patrimoni de la Guerra Civil com a font sobre la població civil.']],
-      fonts: [generalitat, ['Memorial Democràtic · Catalunya bombardejada', 'https://memoria.gencat.cat/web/.content/00_exposicions/exposicions_enlinia/catalunya_bombardejada/dossier_premsa_web.pdf']],
+      fonts: [generalitat, ['Memorial Democràtic · Catalunya bombardejada', 'https://memoria.gencat.cat/web/.content/00_exposicions/exposicions_enlinia/catalunya_bombardejada/dossier_premsa_web.pdf'], ["Museu d’Història de Barcelona · Refugi 307","https://guia.barcelona.cat/detall/visita-comentada-al-refugi-307_99400593355.html"]],
+      coverFigure: 'del-carrer-a-un-refugi-civil',
+      figures: [
+        {
+          id: 'on-se-situa-la-guerra-civil', section: 'republica', name: "On se situa la Guerra Civil?", ratio: 2280 / 1320,
+          width: 100, position: 'center', wrap: false, anchor: 'lead',
+          src: 'illustracions/m077/on-se-situa-la-guerra-civil.png', thumbnail: 'illustracions/m077/miniatures/on-se-situa-la-guerra-civil.jpg',
+          alt: "Tres franges mostren la Segona República des de 1931, la Guerra Civil entre 1936 i 1939 i la postguerra a partir de 1939. La marca de Barcelona i el refugi correspon a 1938.",
+          caption: "Situa el refugi en la línia i assenyala quins períodes se solapen en aquell any.",
+          credit: "Dibuix didàctic original de Món a mà.",
+        },
+        {
+          id: 'del-carrer-a-un-refugi-civil', section: 'refugis', name: "Del carrer a un refugi civil", ratio: 2280 / 1320,
+          width: 100, position: 'center', wrap: false, anchor: 'lead',
+          variants: {
+            pla: {
+              src: 'illustracions/m077/del-carrer-a-un-refugi-civil-pla.png', thumbnail: 'illustracions/m077/miniatures/del-carrer-a-un-refugi-civil-pla.jpg',
+              alt: "Tall longitudinal d’un carrer i d’un refugi imaginari. Una guia discontínua baixa per l’accés i les escales fins a una galeria amb llums i un banc.",
+              caption: "Comença al carrer i ressegueix l’accés fins al banc. És un model d’un possible refugi de l’època.",
+              credit: "Dibuix didàctic original de Món a mà.",
+            },
+            atles: {
+              src: 'illustracions/m077/del-carrer-a-un-refugi-civil-atles.png', thumbnail: 'illustracions/m077/miniatures/del-carrer-a-un-refugi-civil-atles.jpg',
+              alt: "Reconstrucció a l’alçada de les persones a dins d’una galeria de maó. Una bombeta petita il·lumina el pas. Hi ha persones assegudes en un banc d’obra i s’entreveu un tram d’escala.",
+              caption: "Compara el que es percep des del banc amb el que es veu al tall. El lloc representat és imaginari.",
+              credit: "Reconstrucció didàctica generada i retolada per a Món a mà. Trets inspirats en refugis civils documentats pel MUHBA i el Memorial Democràtic.",
+            },
+          },
+        },
+      ],
+      figureStyles: [
+        { id: 'pla', label: 'Pla', description: "Segueix des de dalt el pas pel carrer, l’accés i les escales fins a la galeria." },
+        { id: 'atles', label: 'Atles', description: "Observa què es veu de les escales, el banc i la volta des de dins." },
+      ],
       apartats: [
         apartat('republica', 'Un canvi polític i un cop militar',
           'La **Segona República** es va proclamar el 1931. Catalunya va recuperar institucions d’autogovern. Les Corts espanyoles van aprovar l’Estatut de Catalunya el 1932.',
@@ -615,7 +1524,40 @@ window.variantsMaterials ??= {};
     'El 1977 es va restablir provisionalment la Generalitat. Per entendre el canvi, seguirem què s’havia perdut durant la dictadura i què es va anar reconstruint.', {
       descripcio: 'Ordena dictadura franquista, transició, restabliment de la Generalitat i estatut d’autonomia.',
       curriculum: [['passat', 'restabliment', 'Situa fites de la democratització i la recuperació de l’autogovern.']],
-      fonts: [generalitat],
+      fonts: [generalitat, ["BOE · Reial decret llei 41/1977, BOE-A-1977-24354","https://www.boe.es/buscar/doc.php?id=BOE-A-1977-24354"], ["BOE · PDF del decret, pàgines 22047–22048","https://www.boe.es/boe/dias/1977/10/05/pdfs/A22047-22048.pdf"], ["Generalitat · Processos electorals celebrats a Catalunya","https://eleccions.gencat.cat/ca/resultats-i-eleccions-anteriors/processos-electorals-celebrats-a-catalunya/"], ["BOE · Constitució espanyola","https://www.boe.es/eli/es/c/1978/12/27/(1)/con"], ["BOE · Estatut d’autonomia de 1979","https://www.boe.es/buscar/doc.php?id=BOE-A-1979-30178"]],
+      coverFigure: 'canvis-institucionals-en-el-temps',
+      figures: [
+        {
+          id: 'canvis-institucionals-en-el-temps', section: 'transicio', name: "Canvis institucionals en el temps", ratio: 2280 / 1320,
+          width: 100, position: 'center', wrap: false, anchor: 'lead',
+          src: 'illustracions/m078/canvis-institucionals-en-el-temps.png', thumbnail: 'illustracions/m078/miniatures/canvis-institucionals-en-el-temps.jpg',
+          alt: "Línia del temps a escala entre 1975 i 1979 amb una fila d’àmbit espanyol i una de Catalunya. Situa la mort de Franco, les eleccions generals, el decret de restabliment, el retorn de Tarradellas, la publicació de la Constitució i l’Estatut.",
+          caption: "Ressegueix l’eix comú. Quines fites del 1977 es produeixen abans de la publicació de la Constitució?",
+          credit: "Dibuix didàctic original de Món a mà.",
+        },
+        {
+          id: 'una-documentacio-per-identificar-un-restabliment', section: 'restabliment', name: "Una documentació per identificar un restabliment", ratio: 2280 / 1320,
+          width: 100, position: 'center', wrap: false, anchor: 'lead',
+          variants: {
+            pla: {
+              src: 'illustracions/m078/una-documentacio-per-identificar-un-restabliment-pla.png', thumbnail: 'illustracions/m078/miniatures/una-documentacio-per-identificar-un-restabliment-pla.jpg',
+              alt: "Fitxa de lectura del Reial decret llei 41/1977. Identifica el títol, la data del decret, la data de publicació, l’autoritat emissora i l’article 1.",
+              caption: "Busca dues pistes que permetin trobar la disposició original. Quina data pots relacionar amb la cronologia?",
+              credit: "Requadre didàctic elaborat a partir del BOE-A-1977-24354.",
+            },
+            atles: {
+              src: 'illustracions/m078/una-documentacio-per-identificar-un-restabliment-atles.png', thumbnail: 'illustracions/m078/miniatures/una-documentacio-per-identificar-un-restabliment-atles.jpg',
+              alt: "Reproducció d’un fragment de la pàgina 22047 del BOE, del començament de l’article primer. A sota hi ha una transcripció parcial i una lectura breu sobre el caràcter provisional del restabliment.",
+              caption: "Localitza al fragment les paraules que indiquen el caràcter provisional i relaciona la font amb la fita del setembre de 1977.",
+              credit: "Font original · Jefatura del Estado, BOE núm. 238, 5 d’octubre de 1977, p. 22047. BOE-A-1977-24354.",
+            },
+          },
+        },
+      ],
+      figureStyles: [
+        { id: 'pla', label: 'Pla', description: "Localitza les pistes del títol, la data i la institució." },
+        { id: 'atles', label: 'Atles', description: "Llegeix el fragment original del BOE i la transcripció parcial." },
+      ],
       apartats: [
         apartat('dictadura', 'Drets i institucions sota el franquisme',
           'La **dictadura franquista** va suprimir llibertats polítiques i institucions d’autogovern. No hi havia eleccions lliures amb partits competint en igualtat.',
@@ -639,6 +1581,39 @@ window.variantsMaterials ??= {};
         ['Parlament de Catalunya · Funció legislativa', 'https://www.parlament.cat/pcat/parlament/funcions-del-parlament/funcio-legislativa/'],
         ['Síndic de Greuges · Preguntes freqüents', 'https://www.sindic.cat/ca/page.asp?id=29'],
       ],
+      coverFigure: 'qui-aprova-qui-governa-i-qui-escolta',
+      figures: [
+        {
+          id: 'qui-aprova-qui-governa-i-qui-escolta', section: 'autogovern', name: "Qui aprova, qui governa i qui escolta?", ratio: 2280 / 1320,
+          width: 100, position: 'center', wrap: false, anchor: 'lead',
+          src: 'illustracions/m079/qui-aprova-qui-governa-i-qui-escolta.png', thumbnail: 'illustracions/m079/miniatures/qui-aprova-qui-governa-i-qui-escolta.jpg',
+          alt: "Diagrama amb la ciutadania, Parlament, Presidència i Govern. Les fletxes identifiquen l’elecció, la direcció i el control. Un altre traç segueix una queixa de la ciutadania fins al Síndic.",
+          caption: "Associa cada institució amb un verb. Quines fletxes representen una elecció i quina indica el recorregut d’una queixa?",
+          credit: "Dibuix didàctic original de Món a mà.",
+        },
+        {
+          id: 'on-portaries-aquesta-questio', section: 'casos', name: "On portaries aquesta qüestió?", ratio: 2280 / 1320,
+          width: 100, position: 'center', wrap: false, anchor: 'lead',
+          variants: {
+            pla: {
+              src: 'illustracions/m079/on-portaries-aquesta-questio-pla.png', thumbnail: 'illustracions/m079/miniatures/on-portaries-aquesta-questio-pla.jpg',
+              alt: "Cas fictici d’una parada amb una vorera difícil d’accedir. Dues opcions relacionen una decisió sobre el pas amb el servei municipal i una queixa sobre l’administració amb el Síndic.",
+              caption: "Justifica l’opció que triaries primer i explica en quin altre cas podria tenir sentit l’altra.",
+              credit: "Dibuix didàctic original de Món a mà.",
+            },
+            atles: {
+              src: 'illustracions/m079/on-portaries-aquesta-questio-atles.png', thumbnail: 'illustracions/m079/miniatures/on-portaries-aquesta-questio-atles.jpg',
+              alt: "Dues vistes. Dues persones comparen la vorera i la carretera en una parada d’autobús. Més tard en parlen sobre un croquis, en una taula de la biblioteca.",
+              caption: "Descriu què fa difícil arribar a la parada. A qui traslladaries la pregunta de les dues persones?",
+              credit: "Escena recreada per a Món a mà amb una base generada i rètols editables.",
+            },
+          },
+        },
+      ],
+      figureStyles: [
+        { id: 'pla', label: 'Pla', description: "Compara dues opcions per a la qüestió de la parada." },
+        { id: 'atles', label: 'Atles', description: "Reconeix la dificultat a la vorera i segueix com es formula la consulta." },
+      ],
       apartats: [
         apartat('autogovern', 'La Generalitat, un conjunt d’institucions',
           'La **Generalitat** és el sistema institucional de l’autogovern de Catalunya. En formen part el Parlament, la Presidència i el Govern, entre altres institucions.',
@@ -656,7 +1631,40 @@ window.variantsMaterials ??= {};
     'En un acte de l’Onze de Setembre coincideixen una bandera, un himne i textos en diverses llengües. Què explica cada element sobre Catalunya?', {
       descripcio: 'Situa la senyera, Els segadors, la Diada i les llengües oficials a Catalunya.',
       curriculum: [['passat', 'simbols', 'Relaciona símbols públics, memòria històrica i vida cultural.']],
-      fonts: [diada, ['Generalitat · Política lingüística', 'https://web.gencat.cat/ca/generalitat/com-ens-organitzem/departaments/recerca-universitats/plans-estrategics/politica-linguistica']],
+      fonts: [diada, ['Generalitat · Política lingüística', 'https://web.gencat.cat/ca/generalitat/com-ens-organitzem/departaments/recerca-universitats/plans-estrategics/politica-linguistica'], ["BOE · Estatut d’autonomia, articles 6 i 8","https://www.boe.es/eli/es/lo/2006/07/19/6/con"], ["Generalitat · Aprenem aranès des del català, p. 35","https://llengua.gencat.cat/web/.content/documents/publicacions/publicacions_en_linia/arxius/aprenemaranesdesdecatala.pdf#page=35"]],
+      coverFigure: 'tres-simbols-i-tres-contextos-dus',
+      figures: [
+        {
+          id: 'usos-i-drets-linguistics-en-un-entorn-quotidia', section: 'llengues', name: "Usos i drets lingüístics en un entorn quotidià", ratio: 2280 / 1320,
+          width: 100, position: 'center', wrap: false, anchor: 'lead',
+          src: 'illustracions/m080/usos-i-drets-linguistics-en-un-entorn-quotidia.png', thumbnail: 'illustracions/m080/miniatures/usos-i-drets-linguistics-en-un-entorn-quotidia.jpg',
+          alt: "Tres exemples ficticis de llengües oficials en situacions quotidianes. En català, «Bon dia» a classe. En castellà, «Buenos días» a la biblioteca. En aranès, «Adishatz» com a comiat en un centre d’Aran.",
+          caption: "Relaciona cada literal amb la situació. En què s’assemblen i en què es diferencien les frases?",
+          credit: "Exemples didàctics basats en l’article 6 de l’Estatut i el material Aprenem aranès des del català.",
+        },
+        {
+          id: 'tres-simbols-i-tres-contextos-dus', section: 'simbols', name: "Tres símbols i tres contextos d’ús", ratio: 2280 / 1320,
+          width: 100, position: 'center', wrap: false, anchor: 'lead',
+          variants: {
+            pla: {
+              src: 'illustracions/m080/tres-simbols-i-tres-contextos-dus-pla.png', thumbnail: 'illustracions/m080/miniatures/tres-simbols-i-tres-contextos-dus-pla.jpg',
+              alt: "Tres targetes. La senyera té quatre barres vermelles en fons groc. Una nota identifica l’himne Els segadors. Un calendari indica l’Onze de Setembre, Diada Nacional.",
+              caption: "Digues quin símbol és un objecte, quin és una peça musical i quin es reconeix per la data.",
+              credit: "Dibuix didàctic original de Món a mà.",
+            },
+            atles: {
+              src: 'illustracions/m080/tres-simbols-i-tres-contextos-dus-atles.png', thumbnail: 'illustracions/m080/miniatures/tres-simbols-i-tres-contextos-dus-atles.jpg',
+              alt: "Escena fictícia en una plaça amb una senyera a la façana i un cor. Un programa d’exemple identifica l’11 de setembre i el cant d’Els segadors.",
+              caption: "Separa allò que pots veure a la plaça d’allò que saps perquè ho has llegit al programa.",
+              credit: "Escena recreada per a Món a mà amb una base generada i rètols editables.",
+            },
+          },
+        },
+      ],
+      figureStyles: [
+        { id: 'pla', label: 'Pla', description: "Compara les tres targetes i el context de cada símbol." },
+        { id: 'atles', label: 'Atles', description: "Distingeix els elements de la plaça i llegeix el programa de l’acte." },
+      ],
       apartats: [
         apartat('llengues', 'Les llengües de la vida pública',
           'El **català** és la llengua pròpia de Catalunya i hi és oficial, igual que el castellà. L’**aranès**, la varietat de l’occità pròpia d’Aran, també és oficial a Catalunya.',
@@ -677,6 +1685,57 @@ window.variantsMaterials ??= {};
       fonts: [
         ['UNESCO · Castells', 'https://ich.unesco.org/en/RL/human-towers-castells-00364'],
         ['Generalitat · Patrimoni Cultural', 'https://patrimoni.gencat.cat/ca'],
+      ],
+      coverFigure: 'com-es-coordina-una-colla',
+      figures: [
+        {
+          id: 'com-es-coordina-una-colla', section: 'colles', name: "Com es coordina una colla?", ratio: 2280 / 1320,
+          width: 100, position: 'center', wrap: false, anchor: 'lead',
+          variants: {
+            pla: {
+              src: 'illustracions/m081/com-es-coordina-una-colla-pla.png', thumbnail: 'illustracions/m081/miniatures/com-es-coordina-una-colla-pla.jpg',
+              alt: "Vistes zenitals d’una sardana en rotllana amb la cobla a banda i d’una pinya castellera amb persones molt juntes i una figura que coordina l’assaig.",
+              caption: "Busca com es reparteix l’espai en les dues activitats i assenyala una aportació que ajuda el grup.",
+              credit: "Dibuix didàctic original de Món a mà.",
+            },
+            atles: {
+              src: 'illustracions/m081/com-es-coordina-una-colla-atles.png', thumbnail: 'illustracions/m081/miniatures/com-es-coordina-una-colla-atles.jpg',
+              alt: "Dues recreacions. Infants i adults ballen agafats de les mans en una plaça. En un local, persones adultes es coordinen a peu pla per assajar una pinya.",
+              caption: "Mira com les persones s’ajuden en les dues escenes. Quin gest o posició et dona una pista sobre la coordinació?",
+              credit: "Escena recreada per a Món a mà amb una base generada i rètols editables.",
+            },
+          },
+        },
+        {
+          id: 'festes-que-reconeixem-al-calendari', section: 'calendari', name: "Festes que reconeixem al calendari", ratio: 2280 / 1320,
+          width: 100, position: 'center', wrap: false, anchor: 'lead',
+          src: 'illustracions/m081/festes-que-reconeixem-al-calendari.png', thumbnail: 'illustracions/m081/miniatures/festes-que-reconeixem-al-calendari.jpg',
+          alt: "Dues targetes de calendari situen Sant Jordi el 23 d’abril a la primavera i la revetlla de Sant Joan a la nit del 23 al 24 de juny a l’estiu. A sota hi ha activitats de dates locals.",
+          caption: "Dona un exemple d’una data habitual i un altre que hauries de buscar al calendari d’un municipi.",
+          credit: "Dibuix didàctic original de Món a mà.",
+        },
+        {
+          id: 'com-es-pot-sumar-algu-a-la-festa', section: 'participar', name: "Com es pot sumar algú a la festa?", ratio: 2280 / 1320,
+          width: 100, position: 'center', wrap: false, anchor: 'lead',
+          variants: {
+            pla: {
+              src: 'illustracions/m081/com-es-pot-sumar-algu-a-la-festa-pla.png', thumbnail: 'illustracions/m081/miniatures/com-es-pot-sumar-algu-a-la-festa-pla.jpg',
+              alt: "Planta esquemàtica d’una parada de Sant Jordi amb llibres, una rosa, persones que preparen i visiten la parada i un pas ample sense graons.",
+              caption: "Ressegueix el pas d’accés i identifica una feina de suport durant la festa.",
+              credit: "Dibuix didàctic original de Món a mà.",
+            },
+            atles: {
+              src: 'illustracions/m081/com-es-pot-sumar-algu-a-la-festa-atles.png', thumbnail: 'illustracions/m081/miniatures/com-es-pot-sumar-algu-a-la-festa-atles.jpg',
+              alt: "Vista d’una parada de Sant Jordi abans d’obrir. Unes persones preparen els llibres, una altra posa roses a taula i queda un pas ample al davant.",
+              caption: "Quina tasca es podria fer abans que arribi el públic? Localitza on hi ha espai per acostar-se a la parada.",
+              credit: "Escena recreada per a Món a mà amb una base generada i rètols editables.",
+            },
+          },
+        },
+      ],
+      figureStyles: [
+        { id: 'pla', label: 'Pla', description: "Llegeix la rotllana, la pinya i els llocs de participació des de dalt." },
+        { id: 'atles', label: 'Atles', description: "Observa les mans, els gestos i les feines de suport en escenes quotidianes." },
       ],
       apartats: [
         apartat('colles', 'Ballar, assajar i fer pinya',
@@ -704,7 +1763,40 @@ window.variantsMaterials ??= {};
         ['cartografia', 'mapa', 'Interpreta en un mapa polític diversos nivells territorials.'],
         ['reptes', 'autonomia', 'Reconeix l’organització territorial i el repartiment de competències.'],
       ],
-      fonts: [constitucio],
+      fonts: [constitucio, ["Eurostat/GISCO · NUTS 2024, 1:3.000.000","https://gisco-services.ec.europa.eu/distribution/v2/nuts/nuts-2024-files.html"], ["ICGC · Divisions administratives de Catalunya","https://www.icgc.cat/ca/Geoinformacio-i-mapes/Dades-i-productes/Geoinformacio-cartografica/Divisions-administratives"], ["Generalitat · Suport regional a les biblioteques públiques","https://biblioteques.gencat.cat/ca/biblioteques/estructura_organitzacio/serveis_suport_bp/regionals/"], ["Institut Català de la Salut · Centres i serveis","https://ics.gencat.cat/ca/Ciutadania/centres-i-serveis/"]],
+      coverFigure: 'tres-escales-del-mateix-indret',
+      figures: [
+        {
+          id: 'tres-escales-del-mateix-indret', section: 'mapa', name: "Tres escales del mateix indret", ratio: 2280 / 1320,
+          width: 100, position: 'center', wrap: false, anchor: 'lead',
+          src: 'illustracions/m082/tres-escales-del-mateix-indret.png', thumbnail: 'illustracions/m082/miniatures/tres-escales-del-mateix-indret.jpg',
+          alt: "Tres mapes mostren Espanya amb Catalunya destacada, Catalunya amb la província de Girona tramada i el contorn del municipi de Girona. El punt oficial del cap municipal es manté als tres enquadraments.",
+          caption: "Troba el punt de Girona als tres mapes. Què delimita el contorn que l’envolta en cadascun?",
+          credit: "Eurostat/GISCO, NUTS 2024. © EuroGeographics per als límits administratius. ICGC, divisions administratives i cap municipal, consulta del 28 de novembre de 2026.",
+        },
+        {
+          id: 'un-servei-i-lambit-de-gestio', section: 'serveis', name: "Un servei i l’àmbit de gestió", ratio: 2280 / 1320,
+          width: 100, position: 'center', wrap: false, anchor: 'lead',
+          variants: {
+            pla: {
+              src: 'illustracions/m082/un-servei-i-lambit-de-gestio-pla.png', thumbnail: 'illustracions/m082/miniatures/un-servei-i-lambit-de-gestio-pla.jpg',
+              alt: "Dues targetes relacionen la biblioteca municipal amb l’ajuntament i el CAP públic amb CatSalut. Una franja explica el possible suport de la Diputació a una biblioteca.",
+              caption: "Argumenta qui s’encarrega de cada exemple i què vol dir que hi pugui col·laborar més d’una administració.",
+              credit: "Dibuix didàctic original de Món a mà.",
+            },
+            atles: {
+              src: 'illustracions/m082/un-servei-i-lambit-de-gestio-atles.png', thumbnail: 'illustracions/m082/miniatures/un-servei-i-lambit-de-gestio-atles.jpg',
+              alt: "En un carrer fictici hi ha una biblioteca amb prestatges de llibres i, al costat, un centre d’atenció primària. Dos indicadors identifiquen els serveis i les administracions corresponents.",
+              caption: "Assenyala on és cada servei i explica el criteri per saber de quin àmbit depèn.",
+              credit: "Escena recreada per a Món a mà amb una base generada i rètols editables.",
+            },
+          },
+        },
+      ],
+      figureStyles: [
+        { id: 'pla', label: 'Pla', description: "Relaciona els serveis amb una administració i amb possibles col·laboracions." },
+        { id: 'atles', label: 'Atles', description: "Identifica la biblioteca i el CAP al carrer i llegeix qui organitza el servei." },
+      ],
       apartats: [
         apartat('mapa', 'Municipis i províncies',
           'Un **municipi** és un territori governat per un ajuntament. Una **província** agrupa municipis.',
@@ -725,6 +1817,25 @@ window.variantsMaterials ??= {};
       descripcio: 'Explica eleccions, investidura, legislatura i el paper constitucional de la Corona.',
       curriculum: [['civica', 'investidura', 'Distingeix elecció de representants, investidura i funcions constitucionals.']],
       fonts: [constitucio, ['Congrés dels Diputats · Funcions', 'https://www.congreso.es/es/cem/func']],
+      coverFigure: 'situar-la-corona-dins-el-sistema',
+      figures: [
+        {
+          id: 'situar-la-corona-dins-el-sistema', section: 'sistema', name: "Situar la Corona dins el sistema", ratio: 2280 / 1230,
+          width: 100, position: 'center', wrap: false, anchor: 'lead',
+          src: 'illustracions/m083/situar-la-corona-dins-el-sistema.png', thumbnail: 'illustracions/m083/miniatures/situar-la-corona-dins-el-sistema.jpg',
+          alt: "Tres targetes distingeixen la Corona, el Parlament i el Govern. Una fletxa porta el vot ciutadà al Parlament.",
+          caption: "La ciutadania elegeix el Congrés i la majoria del Senat a les eleccions generals.",
+          credit: "Món a mà · Constitució espanyola, articles 56, 66, 68, 69 i 97.",
+        },
+        {
+          id: 'de-les-eleccions-a-un-govern', section: 'investidura', name: "De les eleccions a un govern", ratio: 2280 / 1110,
+          width: 100, position: 'center', wrap: false, anchor: 'lead',
+          src: 'illustracions/m083/de-les-eleccions-a-un-govern.png', thumbnail: 'illustracions/m083/miniatures/de-les-eleccions-a-un-govern.jpg',
+          alt: "Quatre passos mostren les eleccions, la proposta del rei, el vot de confiança al Congrés i el nomenament si hi ha confiança.",
+          caption: "Segueix per separat el vot ciutadà i el vot d’investidura. El nomenament arriba quan el Congrés dona la confiança.",
+          credit: "Món a mà · Constitució espanyola, articles 68 i 99.",
+        },
+      ],
       apartats: [
         apartat('sistema', 'La Constitució reparteix funcions',
           'Espanya és una **monarquia parlamentària**. El rei és el cap de l’Estat i exerceix les funcions que li atribueix la Constitució. El Govern dirigeix la política.',
@@ -742,7 +1853,40 @@ window.variantsMaterials ??= {};
     'Una proposta per regular els residus arriba a les Corts Generals. Seguirem què hi pot passar abans que es publiqui la llei.', {
       descripcio: 'Compara les dues cambres de les Corts i segueix una tramitació legislativa simplificada.',
       curriculum: [['civica', 'proces', 'Segueix la funció de les Corts Generals i el recorregut d’una proposta de llei.']],
-      fonts: [constitucio, ['Congrés dels Diputats · Funció legislativa', 'https://www.congreso.es/es/cem/fleg']],
+      fonts: [constitucio, ['Congrés dels Diputats · Funció legislativa', 'https://www.congreso.es/es/cem/fleg'], ["Congrés dels Diputats · L’hemicicle","https://blog.congreso.es/hemiciclo-espacio-debate/"], ["Senat · L’hemicicle actual","https://senadocultural.senado.es/web/senadocultural/hemiciclo1"]],
+      coverFigure: 'dues-cambres-una-mateixa-proposta',
+      figures: [
+        {
+          id: 'dues-cambres-una-mateixa-proposta', section: 'cambres', name: "Dues cambres, una mateixa proposta", ratio: 2280 / 1320,
+          width: 100, position: 'center', wrap: false, anchor: 'lead',
+          variants: {
+            pla: {
+              src: 'illustracions/m084/dues-cambres-una-mateixa-proposta-pla.png', thumbnail: 'illustracions/m084/miniatures/dues-cambres-una-mateixa-proposta-pla.jpg',
+              alt: "Plantes simplificades del Congrés i el Senat amb la tribuna, els escons i dues còpies de la mateixa targeta de proposta.",
+              caption: "Les plantes esquemàtiques situen els escons i la tribuna. Segueix la targeta de la proposta del Congrés al Senat.",
+              credit: "Món a mà · Plantes esquemàtiques a partir de les referències oficials de les dues cambres.",
+            },
+            atles: {
+              src: 'illustracions/m084/dues-cambres-una-mateixa-proposta-atles.png', thumbnail: 'illustracions/m084/miniatures/dues-cambres-una-mateixa-proposta-atles.jpg',
+              alt: "Dues sessions reconstruïdes, al Congrés amb escons vermells i al Senat en un hemicicle de fusta. Hi passa la mateixa targeta.",
+              caption: "Reconstrucció didàctica de dues sessions. La targeta dels contenidors representa la mateixa proposta quan arriba al Senat.",
+              credit: "Món a mà · Il·lustració generada i retolada en edició. Referències visuals oficials del Congrés i del Senat.",
+            },
+          },
+        },
+        {
+          id: 'quan-el-text-torna-amb-canvis', section: 'proces', name: "Quan el text torna amb canvis", ratio: 2280 / 1320,
+          width: 100, position: 'center', wrap: false, anchor: 'lead',
+          src: 'illustracions/m084/quan-el-text-torna-amb-canvis.png', thumbnail: 'illustracions/m084/miniatures/quan-el-text-torna-amb-canvis.jpg',
+          alt: "El Congrés aprova un text inicial. El Senat el revisa i, si hi afegeix esmenes, el text torna al Congrés.",
+          caption: "Exemple inventat. El Senat proposa un termini de sis mesos i el Congrés decideix si l’incorpora al text.",
+          credit: "Món a mà · Constitució espanyola, article 90, i Congrés dels Diputats.",
+        },
+      ],
+      figureStyles: [
+        { id: 'pla', label: 'Pla', description: "Dues plantes ajuden a situar els escons i la tribuna i a seguir una mateixa proposta." },
+        { id: 'atles', label: 'Atles', description: "Dues sessions reconstruïdes mostren la paraula i la feina des de dins de les cambres." },
+      ],
       apartats: [
         apartat('cambres', 'Dues cambres i diverses funcions',
           'Les **Corts Generals** estan formades pel **Congrés dels Diputats** i el **Senat**. Aproven lleis i pressupostos i controlen l’acció del Govern.',
@@ -766,7 +1910,26 @@ window.variantsMaterials ??= {};
     'En un mapa físic, Europa i Àsia apareixen unides per terra. En molts planisferis, en canvi, s’hi dibuixen com a continents diferents. Com es tria el límit?', {
       descripcio: 'Situa Europa entre els continents i interpreta els límits i les convencions dels planisferis.',
       curriculum: [['cartografia', 'limits', 'Situa Europa al planisferi i interpreta una convenció cartogràfica.']],
-      fonts: [['ICGC · El món en català', 'https://www.icgc.cat/ca/Eines-i-visors/Visors/Didactics-i-ludics/El-Mon-en-catala']],
+      fonts: [['ICGC · El món en català', 'https://www.icgc.cat/ca/Eines-i-visors/Visors/Didactics-i-ludics/El-Mon-en-catala'], ["Natural Earth · Cartografia de domini públic","https://www.naturalearthdata.com/about/terms-of-use/"], ["Oficina de Publicacions de la UE · Europa, geografia i pertinença política","https://publications.europa.eu/resource/cellar/85452815-51f6-4d84-926c-8230d55385d6.0001.02/DOC_1"]],
+      coverFigure: 'europa-en-dos-mapamundis',
+      figures: [
+        {
+          id: 'europa-en-dos-mapamundis', section: 'continents', name: "Europa en dos mapamundis", ratio: 2280 / 1030,
+          width: 100, position: 'center', wrap: false, anchor: 'lead',
+          src: 'illustracions/m085/europa-en-dos-mapamundis.png', thumbnail: 'illustracions/m085/miniatures/europa-en-dos-mapamundis.jpg',
+          alt: "Dos planisferis amb els meridians centrals a 0 graus i 140 graus est. Una marca identifica Europa en tots dos.",
+          caption: "Tots dos mapes tenen la mateixa projecció i destaquen Europa amb el mateix contorn. El meridià central canvia.",
+          credit: "Món a mà · Cartografia adaptada de Natural Earth (domini públic).",
+        },
+        {
+          id: 'els-limits-entre-europa-i-asia', section: 'limits', name: "Els límits entre Europa i Àsia", ratio: 2280 / 1320,
+          width: 100, position: 'center', wrap: false, anchor: 'lead',
+          src: 'illustracions/m085/els-limits-entre-europa-i-asia.png', thumbnail: 'illustracions/m085/miniatures/els-limits-entre-europa-i-asia.jpg',
+          alt: "Mapa físic d’Euràsia amb Europa tramada i el límit discontinu pels Urals, el riu Ural, la mar Càspia i el Caucas.",
+          caption: "El traç discontinu mostra una convenció geogràfica. Al Caucas segueix aproximadament la divisòria principal.",
+          credit: "Món a mà · Cartografia adaptada de Natural Earth (domini públic). Convenció de l’Oficina de Publicacions de la UE i de l’IPCC.",
+        },
+      ],
       apartats: [
         apartat('continents', 'Grans divisions del món',
           'En una convenció habitual a l’escola distingim sis **continents**: Àfrica, Amèrica, Antàrtida, Àsia, Europa i Oceania.',
@@ -786,7 +1949,25 @@ window.variantsMaterials ??= {};
       curriculum: [['cartografia', 'paisos', 'Situa països europeus amb ajuda de capitals, illes i fronteres terrestres.']],
       fonts: [
         ['Unió Europea · Perfils dels estats membres', 'https://european-union.europa.eu/principles-countries-history/eu-countries_en'],
-        ['ICGC · El món en català', 'https://www.icgc.cat/ca/Eines-i-visors/Visors/Didactics-i-ludics/El-Mon-en-catala'],
+        ['ICGC · El món en català', 'https://www.icgc.cat/ca/Eines-i-visors/Visors/Didactics-i-ludics/El-Mon-en-catala'], ["Natural Earth · Cartografia de domini públic","https://www.naturalearthdata.com/about/terms-of-use/"]],
+      coverFigure: 'nou-paisos-i-nou-punts-de-capital',
+      figures: [
+        {
+          id: 'nou-paisos-i-nou-punts-de-capital', section: 'paisos', name: "Nou països i nou punts de capital", ratio: 2280 / 1370,
+          width: 100, position: 'center', wrap: false, anchor: 'lead',
+          src: 'illustracions/m086/nou-paisos-i-nou-punts-de-capital.png', thumbnail: 'illustracions/m086/miniatures/nou-paisos-i-nou-punts-de-capital.jpg',
+          alt: "Mapa europeu amb nou capitals marcades amb punts. Els números remeten a la clau de països i capitals.",
+          caption: "Cada punt marca una capital. Llegeix el número de la crida per relacionar-lo amb el país i la ciutat.",
+          credit: "Món a mà · Cartografia adaptada de Natural Earth (domini públic).",
+        },
+        {
+          id: 'un-mateix-territori-en-dos-criteris', section: 'pertinenca', name: "Un mateix territori en dos criteris", ratio: 2280 / 1300,
+          width: 100, position: 'center', wrap: false, anchor: 'lead',
+          src: 'illustracions/m086/un-mateix-territori-en-dos-criteris.png', thumbnail: 'illustracions/m086/miniatures/un-mateix-territori-en-dos-criteris.jpg',
+          alt: "Dos mapes amb el mateix retall comparen Europa geogràfica i els membres de la UE. Es marquen el Regne Unit, Suïssa i Andorra.",
+          caption: "La trama mostra el criteri de cada llegenda. Les tres crides situen el Regne Unit, Suïssa i Andorra als dos mapes.",
+          credit: "Món a mà · Cartografia adaptada de Natural Earth (domini públic). Membres segons la Unió Europea, consulta del 28 de novembre de 2026.",
+        },
       ],
       apartats: [
         apartat('paisos', 'Localitza les capitals i comprova la posició',
@@ -815,7 +1996,40 @@ window.variantsMaterials ??= {};
     'Quan diversos estats acorden unes regles comunes, necessiten dir què volen fer junts i qui podrà prendre les decisions. Això s’escriu en tractats.', {
       descripcio: 'Segueix els tractats de Maastricht i Lisboa i relaciona els símbols amb la cooperació europea.',
       curriculum: [['civica', 'tractats', 'Relaciona la creació i les reformes de la UE amb els tractats.']],
-      fonts: [tractats, ['Unió Europea · Símbols', 'https://european-union.europa.eu/principles-countries-history/symbols_en']],
+      fonts: [tractats, ['Unió Europea · Símbols', 'https://european-union.europa.eu/principles-countries-history/symbols_en'], ["EUR-Lex · Construcció gràfica de l’emblema, annex II","https://eur-lex.europa.eu/eli/reg_impl/2022/129/2024-01-29/eng"]],
+      coverFigure: 'de-maastricht-a-lisboa',
+      figures: [
+        {
+          id: 'de-maastricht-a-lisboa', section: 'tractats', name: "De Maastricht a Lisboa", ratio: 2280 / 1320,
+          width: 100, position: 'center', wrap: false, anchor: 'lead',
+          src: 'illustracions/m087/de-maastricht-a-lisboa.png', thumbnail: 'illustracions/m087/miniatures/de-maastricht-a-lisboa.jpg',
+          alt: "Eix proporcional amb cercles per a les signatures i rombes per a les entrades en vigor de Maastricht i Lisboa.",
+          caption: "Cada tractat marca dues dates, la signatura i l’entrada en vigor. Les targetes n’expliquen un efecte.",
+          credit: "Món a mà · Dates i efectes segons la Unió Europea.",
+        },
+        {
+          id: 'un-simbol-en-una-cooperacio-concreta', section: 'simbols', name: "Un símbol en una cooperació concreta", ratio: 2280 / 1320,
+          width: 100, position: 'center', wrap: false, anchor: 'lead',
+          variants: {
+            pla: {
+              src: 'illustracions/m087/un-simbol-en-una-cooperacio-concreta-pla.png', thumbnail: 'illustracions/m087/miniatures/un-simbol-en-una-cooperacio-concreta-pla.jpg',
+              alt: "Esquema de dues escoles del riu Miño o Minho que comparen observacions en un quadern amb la bandera europea.",
+              caption: "Projecte imaginari d’una escola de Galícia i una del nord de Portugal. Els dos grups comparteixen què observen a l’aigua del riu.",
+              credit: "Món a mà · Emblema dibuixat segons les especificacions de la Unió Europea.",
+            },
+            atles: {
+              src: 'illustracions/m087/un-simbol-en-una-cooperacio-concreta-atles.png', thumbnail: 'illustracions/m087/miniatures/un-simbol-en-una-cooperacio-concreta-atles.jpg',
+              alt: "Infants de dues escoles estudien una mostra del Miño o Minho i la comparen amb el quadern. La bandera és a la targeta lateral.",
+              caption: "Reconstrucció d’un projecte imaginari. L’alumnat observa una mostra d’aigua i n’anota els resultats en equip.",
+              credit: "Món a mà · Il·lustració generada i retolada en edició. Emblema afegit en edició segons l’especificació oficial.",
+            },
+          },
+        },
+      ],
+      figureStyles: [
+        { id: 'pla', label: 'Pla', description: "Seguiu què aporta cada escola i com comparteixen el quadern." },
+        { id: 'atles', label: 'Atles', description: "Observeu els infants, la mostra d’aigua i les anotacions conjuntes." },
+      ],
       apartats: [
         apartat('tractats', 'De la cooperació a la Unió Europea',
           'Un **tractat** és un acord formal entre estats. El tractat de **Maastricht**, en vigor des de 1993, va crear la Unió Europea.',
