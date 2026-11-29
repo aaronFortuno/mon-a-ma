@@ -1,5 +1,10 @@
 # Historial de versions
 
+## 0.1.110 · 29 de novembre de 2026
+
+- Revisa la cobertura visual de les cinc fitxes publicades de cicle mitjà.
+- Afegeix referències a figures existents en quatre apartats, tant en pantalla com en paper.
+
 ## 0.1.109 · 29 de novembre de 2026
 
 - Completa la revisió dels 71 apartats de cicle superior amb les vuit làmines complementàries restants.

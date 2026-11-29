@@ -8,10 +8,11 @@ window.variantsMaterials ??= {};
   const taula = (headers, rows, rowHeadingWidth) => ({ type: 'table', headers, rows, rowHeadingWidth });
   const sabers = ['XTEC · Sabers de Medi de 3r i 4t', 'https://xtec.gencat.cat/web/.content/curriculum/primaria/curriculum-175-2022/Coneixement-del-Medi-Natural-Social-i-Cultural.pdf#page=18'];
 
-  function apartat(id, title, essencial, lectura, suport = []) {
+  function apartat(id, title, essencial, lectura, suport = [], relatedFigureIds = []) {
     return {
       id, title, suport,
       blocks: [{ ...p(essencial), core: true }, ...lectura],
+      ...(relatedFigureIds.length ? { relatedFigureIds } : {}),
     };
   }
 
@@ -94,7 +95,8 @@ window.variantsMaterials ??= {};
       apartat('comptar', 'Com ho comptarem?',
         'Fem servir **dos quadrats iguals**, cadascun d’un metre de costat. Comptem només les fulles seques senceres que hi ha dins de cada quadrat.',
         [p('Marquem A a prop de l’arbre i B al costat del porxo. Fem els dos recomptes el mateix matí i apuntem cada nombre abans de canviar de lloc. Si trobem un tros de fulla, apliquem a tots dos llocs la mateixa regla i el deixem fora del recompte.')],
-        [passos('Localitza A i B.', 'Assenyala els dos quadrats de la mateixa mida.', 'Decideix si un tros de fulla entra al recompte.')]),
+        [passos('Localitza A i B.', 'Assenyala els dos quadrats de la mateixa mida.', 'Decideix si un tros de fulla entra al recompte.')],
+        [{ id: 'dos-espais-del-mateix-pati', style: 'Atles' }]),
       apartat('registre', 'Què ens diu el recompte?',
         'El **registre** guarda allò que hem observat. En aquest exemple imaginat han comptat **7 fulles** a prop de l’arbre i **3 fulles** al costat del porxo.',
         [taula(['Espai', 'Fulles senceres'], [['A · Arbre', '7'], ['B · Porxo', '3']], 40),
@@ -169,7 +171,8 @@ window.variantsMaterials ??= {};
       apartat('elements', 'Què hi ha, a més dels éssers vius?',
         'En un **ecosistema** hi ha éssers vius i elements del lloc, com l’aigua, l’aire, el fang i la llum. Els éssers vius es relacionen entre si i amb aquests elements.',
         [p('La llum ajuda les plantes a créixer. A prop de la vora, el fang humit subjecta les arrels de la boga. A la mateixa bassa, alguns llocs reben més sol i uns altres tenen ombra durant part del dia.')],
-        [p('Tria què té arrels: la boga, l’aigua o el fang.')]),
+        [p('Tria què té arrels: la boga, l’aigua o el fang.')],
+        [{ id: 'una-bassa-en-tres-espais', style: 'Atles' }]),
       apartat('relacions', 'Què necessita cada ésser viu?',
         'Podem fer servir el lloc on veiem un ésser viu com a **pista**. El capgròs es mou dins de l’aigua. La libèl·lula adulta fa servir les ales per volar per l’aire.',
         [repte('Relaciona organisme i lloc', 'Relaciona boga, libèl·lula adulta i capgròs amb fang humit, aire i aigua. Tria una parella i explica quina observació sosté la teva tria.')],
@@ -310,7 +313,8 @@ window.variantsMaterials ??= {};
       apartat('vista', 'Imaginem que ho mirem des de dalt',
         'Un **plànol** representa un lloc vist des de dalt. Hi dibuixem on és cada espai i com es pot passar d’un lloc a l’altre.',
         [p('A l’escola del nostre exemple, al full dibuixem l’aula a dalt a l’esquerra i la biblioteca a dalt a la dreta. El passadís queda a sota de les dues sales. A baix a l’esquerra hi ha la porta d’entrada. El jardí queda fora de l’edifici, a la dreta.')],
-        [passos('Dibuixa dos rectangles de costat. Escriu «aula» a l’esquerra i «biblioteca» a la dreta.', 'Dibuixa el passadís a sota de les dues sales i el jardí a la dreta.')]),
+        [passos('Dibuixa dos rectangles de costat. Escriu «aula» a l’esquerra i «biblioteca» a la dreta.', 'Dibuixa el passadís a sota de les dues sales i el jardí a la dreta.')],
+        [{ id: 'la-mateixa-escola-des-de-dalt' }]),
       apartat('llegenda', 'Què vol dir cada símbol?',
         'La **llegenda** explica els símbols del plànol. Una obertura a la línia de la paret pot indicar una porta. Una línia amb fletxes pot marcar un recorregut.',
         [p('L’aula i la biblioteca tenen una porta que dona al mateix passadís. En el plànol també podem indicar el jardí amb un patró de punts i incloure’l a la llegenda.')],
@@ -387,7 +391,8 @@ window.variantsMaterials ??= {};
       apartat('preguntes', 'Quina pista aporta cada font?',
         'Primer **descrivim què ens diu cada font**. L’objecte ens permet veure el material i la forma. El document ens dona una data. El record ens parla d’una experiència.',
         [p('El 2025 és l’any en què es va recollir el testimoni. La persona recordava quan anava a escola, però el testimoni no diu quin any hi anava. El document del 1978 diu que a l’hort hi havia una regadora, però no la descriu.')],
-        [p('Digues quina font esmenta l’hort i porta la data 1978: A, B o C.')]),
+        [p('Digues quina font esmenta l’hort i porta la data 1978: A, B o C.')],
+        [{ id: 'les-tres-pistes-de-la-regadora' }]),
       apartat('contrast', 'Què sabem i què falta comprovar?',
         'Per saber si dues fonts parlen del **mateix objecte**, busquem un detall que permeti reconèixer-lo en totes dues.',
         [repte('Dues afirmacions, dues proves', 'Comprova «L’hort de l’escola tenia una regadora el 1978» i «La regadora A és la mateixa que surt al document de 1978». Indica quina afirmació pots justificar, amb quina font i quina pista et faltaria per comprovar l’altra.')],
