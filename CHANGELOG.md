@@ -1,5 +1,10 @@
 # Historial de versions
 
+## 0.1.118 · 29 de novembre de 2026
+
+- Publica M150–M152 en esborrany, sobre la classificació d’animals, la separació de mescles i els canvis en el paisatge d’un riu.
+- Ofereix les tres fitxes en Suport, Base i Ampliació i les vincula al mapa de cicle mitjà.
+
 ## 0.1.117 · 29 de novembre de 2026
 
 - Publica M148 i M149 en esborrany, sobre la distribució de la població i el camí escolar.

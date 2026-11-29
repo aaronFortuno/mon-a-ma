@@ -808,4 +808,81 @@ window.variantsMaterials ??= {};
     ],
     ampliacio: repte('Una millora al camí escolar', 'Tria un punt d’un dels dos camins que es pugui millorar. Dibuixa com és ara i proposa un canvi. Explica a qui ajudaria i quin detall observaries per saber si és més fàcil arribar a l’escola a peu.'),
   });
+
+  fitxa({
+    code: 'M150', id: 'agrupar-animals-de-prop', title: 'Com podem agrupar els animals que trobem a prop?', theme: 'Classificació d’animals',
+    description: 'Observa quatre animals i comprova com canvien els grups quan tries un altre criteri.',
+    intro: 'A prop de l’escola, un colom camina per la vorera, una sargantana passa pel mur, una formiga obrera creua el terra i un cargol avança al costat d’una fulla.',
+    curriculum: [['vida', 'agrupar', 'Classifica animals de l’entorn a partir de trets observables, explicita el criteri i relaciona alguns trets amb el moviment.']],
+    sources: [['Museu de Ciències Naturals de Barcelona · Activitats educatives. La classificació dels animals vertebrats', 'https://edunat.museuciencies.cat/activitats/']],
+    apartats: [
+      apartat('observar', 'Què podem observar del seu cos?',
+        'Un **tret observable** és una característica que podem descriure fent servir allò que veiem. Podem comptar potes o fixar-nos en les ales, les plomes o la closca.',
+        [taula(['Animal', 'Potes', 'Altres trets que veiem'], [['Colom', '2', 'Ales i plomes.'], ['Sargantana', '4', 'Escates i cua llarga.'], ['Formiga obrera', '6', 'Antenes.'], ['Cargol', '0', 'Closca i peu ample.']], 36),
+          p('Podem observar els animals de lluny o amb fotografies. El cargol llisca sobre un peu musculós, que té sota el cos.')],
+        [passos('El colom té dues potes.', 'La sargantana en té quatre i la formiga obrera en té sis.', 'El cargol es mou amb un peu ample.')]),
+      apartat('agrupar', 'Quin criteri farem servir per agrupar-los?',
+        'Un **criteri** és la regla que fem servir per agrupar. Si canviem de criteri, els grups poden canviar.',
+        [p('Si el criteri és el nombre de potes, fem quatre grups. Si mirem si hi veiem ales, obtenim un grup amb el colom i un altre amb els altres tres animals d’aquesta observació.'),
+          repte('Agrupa de dues maneres', 'Dibuixa quatre targetes, una per animal. Agrupa-les primer pel nombre de potes i després per la presència d’ales visibles. Quins tres animals queden junts quan fas servir el segon criteri?')],
+        [passos('Tria dos grups: amb ales visibles i sense ales visibles.', 'Posa el colom al grup que li toca.', 'Digues on posaries la formiga obrera que hem observat.')]),
+      apartat('moure-animals', 'Què ens ajuda a entendre el moviment?',
+        'Els trets del cos donen pistes de **com es mou** cada animal. Un mateix animal es pot moure de més d’una manera.',
+        [p('El colom pot caminar amb les potes i volar amb les ales. La sargantana i la formiga es desplacen amb les potes. El cargol llisca sobre el peu i porta la closca a sobre del cos.')],
+        [p('El colom camina i vola. Quin tret fa servir per caminar? Quin fa servir per volar?')]),
+    ],
+    ampliacio: repte('Hi arriba una abella', 'Una abella adulta té sis potes i ales. Afegeix-la als dos agrupaments. Amb quin criteri va amb la formiga obrera? Amb quin va amb el colom? Justifica-ho amb un tret en cada cas.'),
+  });
+
+  fitxa({
+    code: 'M151', id: 'separar-una-mescla', title: 'Podem tornar a separar una mescla?', theme: 'Mescles i separació',
+    description: 'Tria entre filtració, decantació i evaporació segons què hi ha a la mescla.',
+    intro: 'En Biel té tres gots. Un conté aigua i sorra, el segon aigua i oli, i el tercer aigua amb sal dissolta. Vol recuperar un material de cada got.',
+    curriculum: [['materia', 'metodes', 'Distingeix mescles homogènies i heterogènies i tria una tècnica de separació segons la mida dels grans, la formació de capes o l’evaporació.']],
+    sources: [['Royal Society of Chemistry · Separació de sorra i sal per filtració i evaporació', 'https://edu.rsc.org/experiments/separating-sand-and-salt-by-filtering-and-evaporation/386.article']],
+    apartats: [
+      apartat('mescles', 'Què veiem quan barregem materials?',
+        'En una **mescla heterogènia** podem distingir parts diferents. Una **mescla homogènia** té el mateix aspecte i la mateixa composició a tot arreu.',
+        [p('Amb aigua i sorra podem veure grans o sorra dipositada al fons. L’aigua i l’oli, en repòs, formen dues capes. Quan tota la sal s’ha dissolt en l’aigua, deixa de veure’s en forma de grans i la mescla és homogènia.')],
+        [passos('Busca el got en què es veuen dues capes.', 'Digues en quin got ja no veiem els grans que hi hem posat.')]),
+      apartat('metodes', 'Què ens ajuda a separar cada mescla?',
+        'Per separar una mescla, aprofitem una diferència entre els seus components. Triem un mètode segons el material que volem recuperar.',
+        [taula(['Mescla', 'Mètode', 'Què recuperem?'], [['Aigua i sorra', 'Filtració', 'La sorra queda al filtre.'], ['Aigua i oli', 'Decantació', 'Apartem una de les capes.'], ['Aigua i sal dissolta', 'Evaporació', 'La sal queda al plat.']], 36),
+          p('En la **filtració** l’aigua travessa el paper i els grans de sorra hi queden. En la **decantació**, deixem reposar les capes i aboquem amb cura una part de la capa de dalt en un altre got.')],
+        [passos('Tria el filtre per retenir la sorra.', 'Deixa reposar l’aigua i l’oli per veure les dues capes.', 'Tria l’evaporació per recuperar la sal.')]),
+      apartat('sal', 'On ha anat a parar la sal?',
+        'La **sal dissolta** passa amb l’aigua a través del filtre. Si posem una mica d’aigua salada en un plat i deixem que l’aigua s’evapori a temperatura ambient, hi queda sal.',
+        [p('L’aigua passa a l’aire com a vapor. Quan s’ha evaporat, podem observar la sal que ha quedat al plat.'),
+          repte('Tria què faries amb cada got', 'Quin mètode faries servir per recuperar la sorra, l’oli i la sal? Tria un got i explica quina propietat dels materials aprofita el mètode.')],
+        [passos('Abans d’evaporar-se, el plat conté aigua i sal.', 'Digues quin material quedarà al plat.')]),
+    ],
+    ampliacio: repte('Dos passos per separar sorra i sal', 'Tens sorra i sal barrejades. Si hi afegeixes aigua, la sal es dissol i la sorra queda en grans. Escriu en quin ordre faries servir el filtre i l’evaporació. Indica què recuperes en cada pas.'),
+  });
+
+  fitxa({
+    code: 'M152', id: 'com-canvia-el-paisatge-dun-riu', title: 'Com es transforma el paisatge d’un riu?', theme: 'El riu i el relleu',
+    description: 'Segueix els sediments pel riu i compara què fa l’aigua quan el sòl té vegetació.',
+    intro: 'La classe compara tres punts d’un mateix riu imaginat després de la pluja. En un punt es veu una arrel que abans era tapada. Més avall hi ha una acumulació de sorra que abans era més petita.',
+    curriculum: [['terra', 'recorregut-sediments', 'Interpreta indicis d’erosió, transport i sedimentació i planteja una prova per observar l’efecte de la vegetació sobre el sòl.']],
+    sources: [
+      ['U.S. Geological Survey · Sediments transportats per l’aigua', 'https://www.usgs.gov/water-science-school/science/sediment-and-suspended-sediment'],
+      ['U.S. Geological Survey · Erosió dels marges i vegetació', 'https://pubs.usgs.gov/sir/2021/5025/sir20215025.pdf'],
+    ],
+    apartats: [
+      apartat('marge', 'Com pot canviar el marge?',
+        'En un riu hi ha **erosió** quan l’aigua arrenca materials d’un lloc. Després de la pluja, el corrent es pot endur part de la terra d’un marge.',
+        [p('Al punt A es veu una arrel i un tros de marge ha perdut terra. Si comparem dues vistes fetes des del mateix lloc, podem buscar quina part del marge ha canviat.')],
+        [passos('Troba l’arrel que ara es veu.', 'Digues què ha passat amb la terra que la cobria.')]),
+      apartat('recorregut-sediments', 'Com es mouen i on es dipositen els materials?',
+        'El **transport** es produeix quan el corrent s’endú materials. La **sedimentació** es produeix quan part d’aquests materials es dipositen.',
+        [taula(['Punt del riu', 'Pista que hi trobem'], [['A · Marge de dalt', 'Una arrel que abans era tapada.'], ['B · Tram del mig', 'Aigua tèrbola amb partícules en moviment.'], ['C · Vora de baix', 'Més sorra allà on l’aigua va més a poc a poc.']], 39),
+          repte('Quin procés explica cada pista?', 'Relaciona cada punt amb erosió, transport o sedimentació. Explica quina pista has fet servir per decidir en un dels tres casos.')],
+        [passos('El punt A ha perdut terra.', 'Al punt B l’aigua arrossega partícules.', 'Al punt C hi ha més sorra acumulada. Digues on s’han dipositat materials.')]),
+      apartat('safates', 'Què pot canviar si hi ha plantes al marge?',
+        'Les **arrels** poden subjectar el sòl. Per estudiar-ho, podem comparar dos models amb la mateixa inclinació, un amb plantes i un altre amb el sòl descobert.',
+        [p('Prepara dues safates amb el mateix tipus de terra. Aboca-hi la mateixa quantitat d’aigua de la mateixa manera. Recull l’aigua que surt de cada safata en gots iguals i deixa reposar tots dos gots el mateix temps. Compara el gruix del sediment que s’hi diposita.')],
+        [passos('Prepara una safata amb plantes i una amb el sòl descobert.', 'Aboca la mateixa quantitat d’aigua a cadascuna.', 'Compara quin got té una capa més gruixuda al fons.')]),
+    ],
+    ampliacio: repte('Comparem la inclinació', 'Vols saber què passa si canvies la inclinació de la safata. Dissenya una prova amb dues safates. Digues què mantindràs igual, quina serà la diferència i quina dada apuntaràs per comparar el sediment recollit.'),
+  });
 }
