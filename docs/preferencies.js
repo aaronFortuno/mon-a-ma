@@ -1,3 +1,5 @@
+import { defaultPrintMargin } from './ortografi-base/print-controls.js?v=0.16.0';
+
 (() => {
   // Keep the original key so existing topic layouts remain available.
   const layoutKey = 'quadern-obert:layout:v1';
@@ -10,7 +12,7 @@
     [type.iconField, type.icons[0]], [type.sideField, 'left'], [type.colorField, type.color],
   ]));
   const defaults = {
-    scope: 'chapter', font: 'georgia', fontSize: 12, leading: 1.8, margin: 20, textAlignment: 'left', blockSpacing: 100,
+    scope: 'chapter', font: 'georgia', fontSize: 12, leading: 1.8, margin: defaultPrintMargin, textAlignment: 'left', blockSpacing: 100,
     showPageFooter: true, pageNumbers: true, showMaterialCode: true, showTopicTitle: true, showFigures: true, markCore: true,
     noteWidth: 90, showNoteIcons: true, ...noteDefaults,
     headerLogo: true, headerBrand: true, headerName: true, headerDate: true, headerLogoImage: '',
@@ -104,7 +106,7 @@
     const templateId = data.templates.some(item => item.id === saved.templateId) || saved.templateId === '' ? saved.templateId : null;
     // Earlier versions stored a full snapshot. Keep the changes from the original defaults.
     const changes = saved.values ?? Object.fromEntries(Object.keys(legacyDefaults)
-      .filter(key => Object.hasOwn(saved, key) && saved[key] !== legacyDefaults[key]).map(key => [key, saved[key]]));
+      .filter(key => Object.hasOwn(saved, key) && (key === 'margin' || saved[key] !== legacyDefaults[key])).map(key => [key, saved[key]]));
     return {
       ...getBase(templateId, collection, data),
       ...normalizeNoteOptions(changes),

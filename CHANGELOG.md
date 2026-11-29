@@ -1,5 +1,9 @@
 # Historial de versions
 
+## Pendent de publicar
+
+- El maquetador adopta el marge A4 comú de 15 mm i el selector de tipografia compartit. Es conserven els marges desats a les fitxes i plantilles.
+
 ## 0.1.97 · 29 de novembre de 2026
 
 - Incorpora 108 figures noves i 155 làmines a 45 fitxes de l’M043 a l’M087.

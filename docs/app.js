@@ -1,3 +1,6 @@
+import './incidencies.js?v=0.1.97-a4';
+import { clampPrintMargin, defaultPrintMargin, printMarginReset, setPrintMargin, uniformPrintMarginField } from './ortografi-base/print-controls.js?v=0.16.0';
+
 (() => {
   const locale = document.documentElement.lang;
   const cycleById = new Map(window.curriculum.cycles.map(cycle => [cycle.id, cycle]));
@@ -12,6 +15,14 @@
     { id: 'ampliacio', label: 'Ampliació' },
   ];
   const byId = id => document.getElementById(id);
+  const printMargins = byId('print-margins');
+  printMargins.innerHTML = uniformPrintMarginField() + printMarginReset();
+  const marginInput = printMargins.querySelector('input');
+  printMargins.querySelector('button').addEventListener('click', () => {
+    settings.margin = defaultPrintMargin;
+    syncMeasurements();
+    applyOptions();
+  });
   const topicById = new Map(topics.map(topic => [topic.id, topic]));
   const topicByCode = new Map(topics.map(topic => [topic.code, topic]));
   const codeInput = byId('material-code');
@@ -1092,7 +1103,7 @@
   function syncMeasurements() {
     byId('font-size-value').value = layoutNumber.format(settings.fontSize) + ' pt';
     byId('leading-value').value = layoutNumber.format(settings.leading);
-    byId('margin-value').value = layoutNumber.format(settings.margin) + ' mm';
+    setPrintMargin(marginInput, settings.margin, layoutNumber);
     byId('block-spacing-value').value = layoutNumber.format(settings.blockSpacing) + ' %';
     byId('note-width-value').value = layoutNumber.format(settings.noteWidth) + ' %';
   }
@@ -1752,7 +1763,7 @@
       }
     } else {
       if (!(input.name in defaults)) return;
-      settings[input.name] = value;
+      settings[input.name] = input === marginInput ? clampPrintMargin(value) : value;
       if (['fontSize', 'leading', 'margin', 'blockSpacing', 'noteWidth'].includes(input.name)) syncMeasurements();
       if (input.name === 'showFigures') {
         figureOptions.hidden = !value;

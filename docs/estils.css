@@ -81,6 +81,15 @@
   --on-button: #12251e;
   --shadow: #0004;
 }
+:root {
+  --of-text: var(--ink);
+  --of-border: var(--line);
+  --of-surface: var(--surface);
+  --of-accent: var(--green);
+  --of-muted: var(--muted);
+  --of-ui-font: var(--sans);
+  --of-motion: 220ms;
+}
 * { box-sizing: border-box; }
 html { overflow: hidden; overscroll-behavior: none; }
 body {

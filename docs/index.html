@@ -8,16 +8,15 @@
   <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon.png?v=0.1.4">
   <link rel="apple-touch-icon" href="assets/mon-a-ma.png?v=0.1.4">
   <link rel="stylesheet" href="estils.css?v=0.1.97">
+  <link rel="stylesheet" href="ortografi-base/print-studio.css?v=0.16.0">
   <script src="interficie.js?v=0.1.97" defer></script>
   <script src="continguts/terra-i-mapes.js?v=0.1.97" defer></script>
   <script src="continguts/variants-terra-i-mapes.js?v=0.1.97" defer></script>
   <script src="continguts/temes-3r-cicle-2.js?v=0.1.97" defer></script>
   <script src="imprimible.js?v=0.1.97" defer></script>
-  <script src="preferencies.js?v=0.1.97" defer></script>
   <script src="continguts/curriculum.js?v=0.1.97" defer></script>
   <script src="mapa-curricular.js?v=0.1.97" defer></script>
-  <script src="incidencies.js?v=0.1.97" defer></script>
-  <script src="app.js?v=0.1.97" defer></script>
+  <script src="app.js?v=0.1.97-a4" type="module"></script>
 </head>
 <body>
   <a class="skip" href="#main">Ves al contingut</a>
@@ -227,7 +226,7 @@
                     <label id="print-scope" class="full-width">Imprimeix
                       <select name="scope"><option value="chapter">Capítol actual</option><option value="topic">Tema complet</option></select>
                     </label>
-                    <label>Tipografia
+                    <label class="of-print-field of-print-font"><span>Tipografia</span>
                       <select name="font">
                         <optgroup label="Amb serifa"><option value="georgia">Georgia</option><option value="lora">Lora</option><option value="times">Times New Roman</option></optgroup>
                         <optgroup label="Sense serifa"><option value="arial">Arial</option><option value="lexend">Lexend</option><option value="verdana">Verdana</option></optgroup>
@@ -235,7 +234,7 @@
                     </label>
                     <label class="slider">Cos <output id="font-size-value"></output><input type="range" name="fontSize" min="10" max="16" step="0.5" aria-label="Cos de lletra"></label>
                     <label class="slider">Interlineat <output id="leading-value"></output><input type="range" name="leading" min="1.1" max="2" step="0.05" aria-label="Interlineat"></label>
-                    <label class="slider">Marges <output id="margin-value"></output><input type="range" name="margin" min="8" max="28" step="1" aria-label="Marges en mil·límetres"></label>
+                    <div id="print-margins" class="of-print-controls full-width"></div>
                     <label class="slider full-width">Espai entre blocs <output id="block-spacing-value"></output><input type="range" name="blockSpacing" min="40" max="180" step="10" aria-label="Espai entre paràgrafs i apartats"></label>
                     <fieldset class="text-alignment full-width">
                       <legend>Alineació del text</legend>

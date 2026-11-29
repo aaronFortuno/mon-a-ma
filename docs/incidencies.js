@@ -1,3 +1,5 @@
+import './preferencies.js?v=0.1.97-a4';
+
 (() => {
   const { node } = window.imprimible;
   const { loadIncidencies, saveIncidencies } = window.preferencies;
