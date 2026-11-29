@@ -1,5 +1,10 @@
 # Historial de versions
 
+## 0.1.108 · 29 de novembre de 2026
+
+- Afegeix les primeres làmines complementàries dels apartats revisats de cicle superior, amb textos alternatius i peus.
+- Incorpora les làmines de les fitxes M060, M065, M107, M108 i M111.
+
 ## 0.1.107 · 29 de novembre de 2026
 
 - Retira els requadres automàtics als 71 apartats revisats de les fitxes amb il·lustracions de cicle superior.
