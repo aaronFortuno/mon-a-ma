@@ -195,6 +195,20 @@ window.imprimible = (() => {
     return anchor === 'lead' ? 0 : /^paragraph-\d+$/.test(anchor) ? Number(anchor.slice(10)) : null;
   }
 
+  function referenceParagraph(references) {
+    const paragraph = node('p', 'figure-reference');
+    paragraph.append(references.length === 1 ? 'Figura de consulta. ' : 'Figures de consulta. ');
+    references.forEach((reference, index) => {
+      if (index > 0) paragraph.append(' · ');
+      const label = '«' + reference.name + '»' + (reference.style ? ' (' + reference.style + ')' : '');
+      const link = node('a', '', label);
+      link.href = reference.href;
+      paragraph.append(link, ' a «' + reference.section + '»');
+    });
+    paragraph.append('.');
+    return paragraph;
+  }
+
   function sectionUnits(section, figures, options) {
     const units = [];
     const before = figures.filter(item => item.anchor === 'before');
@@ -213,6 +227,7 @@ window.imprimible = (() => {
       }
       if (anchored[0]) unit.append(figure(anchored[0]));
       unit.append(block(section.blocks[index], options));
+      if (index === 0 && section.figureReferences?.length) unit.append(referenceParagraph(section.figureReferences));
       const nextHasFigure = figures.some(item => paragraphAnchor(item.anchor) === index + 1);
       if (anchored[0]?.wrap && !nextHasFigure && section.blocks[index + 1]?.type === 'paragraph') {
         unit.append(block(section.blocks[++index], options));

@@ -292,8 +292,26 @@
 
   function arrangeChapter(chapter) {
     const removed = removedIds(chapter);
-    const sections = preferences.orderedSections(chapter, settings.sectionOrder[chapter.id]);
-    return { ...chapter, sections: sections.filter(section => !removed.has(section.id)) };
+    const sections = preferences.orderedSections(chapter, settings.sectionOrder[chapter.id])
+      .filter(section => !removed.has(section.id));
+    if (!settings.showFigures || !sections.some(section => section.relatedFigureIds?.length)) return {...chapter, sections};
+    const visibleSections = new Map(sections.map(section => [section.id, section]));
+    const figures = new Map((chapter.figures ?? []).map(figure => [figure.id, figure]));
+    return {
+      ...chapter,
+      sections: sections.map(section => {
+        if (!section.relatedFigureIds) return section;
+        const figureReferences = section.relatedFigureIds.flatMap(({id, style}) => {
+          const figure = figures.get(id);
+          const saved = settings.figures[id];
+          if (!figure || saved?.visible === false) return [];
+          const target = visibleSections.get(saved?.section ?? figure.section);
+          if (!target || target.id === section.id) return [];
+          return [{name:figure.name, style, section:target.title, href:address(route.topic,chapter,target.id)}];
+        });
+        return {...section, figureReferences};
+      }),
+    };
   }
 
   function reservedFigures(chapter, uploads) {

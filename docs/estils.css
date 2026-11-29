@@ -489,6 +489,8 @@ summary { color: var(--green); font-weight: 650; }
 .illustration figcaption { font: .82em/1.38 var(--sans); color: #394d47; padding-block: .38em 0; overflow-wrap: anywhere; }
 .figure-caption, .figure-credit { display: block; }
 .figure-credit { font-size: .89em; }
+.figure-reference { font: .86em/1.4 var(--sans); color: #394d47; }
+.figure-reference a { color: inherit; text-decoration: underline; text-underline-offset: .12em; }
 .illustration[data-position="center"] { margin-inline: auto; }
 .illustration[data-position="right"] { margin-inline-start: auto; }
 .illustration.is-wrap[data-position="right"] { float: right; margin-inline: .9em 0; }
