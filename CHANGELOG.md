@@ -1,5 +1,10 @@
 # Historial de versions
 
+## 0.1.120 · 29 de novembre de 2026
+
+- Publica M155–M157 en esborrany, sobre proves justes, documents compartits i escales de mapes.
+- Les fitxes tenen Suport, Base i Ampliació i estan vinculades al mapa de cicle mitjà.
+
 ## 0.1.119 · 29 de novembre de 2026
 
 - Publica M153 i M154 en esborrany, sobre els primers poblats pagesos i la prevenció de residus a l’aula.
