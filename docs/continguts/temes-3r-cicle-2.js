@@ -2286,6 +2286,47 @@ window.variantsMaterials ??= {};
         ['Micro:bit Educational Foundation · Primeres lliçons amb MakeCode', 'https://www.microbit.org/teach/lessons/first-lessons-with-makecode-and-the-microbit/'],
         ['Micro:bit Educational Foundation · Projecte de semàfor intel·ligent', 'https://www.microbit.org/about/impact/do-your-bit/projects/2024/smart-traffic-light/'],
       ],
+      coverFigure: 'un-boto-canvia-el-cami-del-model',
+      figures: [
+        {
+          id: 'que-passa-a-cada-pas-del-semafor', section: 'sequencia', name: "Què passa a cada pas del semàfor?", ratio: 2280 / 1320,
+          width: 100, position: 'center', wrap: false, anchor: 'lead',
+          src: 'illustracions/m098/que-passa-a-cada-pas-del-semafor.png', thumbnail: 'illustracions/m098/miniatures/que-passa-a-cada-pas-del-semafor.jpg',
+          alt: "Cinc columnes amb els estats dels dos senyals, amb un cercle per al verd, un triangle per al groc i un quadrat per al vermell.",
+          caption: "Seqüència de la maqueta. Segueix el cicle després de prémer el botó al pas 1. La fletxa discontínua torna a l’espera.",
+          credit: "Dibuix didàctic original de Món a mà.",
+        },
+        {
+          id: 'un-boto-canvia-el-cami-del-model', section: 'condicio', name: "Un botó canvia el camí del model", ratio: 2280 / 1320,
+          width: 100, position: 'center', wrap: false, anchor: 'lead',
+          variants: {
+            pla: {
+              src: 'illustracions/m098/un-boto-canvia-el-cami-del-model-pla.png', thumbnail: 'illustracions/m098/miniatures/un-boto-canvia-el-cami-del-model-pla.jpg',
+              alt: "La pregunta sobre el botó obre dues sortides. Sense prémer-lo es continua al pas 1. En prémer-lo es fan els passos 2, 3, 4 i 5 i es torna al pas 1.",
+              caption: "Sigueu al pas 1. Seguiu les dues sortides possibles i simuleu una segona pulsació durant el pas 4.",
+              credit: "Món a mà · Regles i senyals del model escolar de la fitxa.",
+            },
+            atles: {
+              src: 'illustracions/m098/un-boto-canvia-el-cami-del-model-atles.png', thumbnail: 'illustracions/m098/miniatures/un-boto-canvia-el-cami-del-model-atles.jpg',
+              alt: "La mateixa maqueta mostra en espera els vehicles en verd i els vianants en vermell. Al pas 4 mostra els vehicles en vermell i els vianants en verd.",
+              caption: "Reconstrucció del pas 1 i del pas 4, després dels dos passos intermedis. Busca el botó, el senyal dels vehicles i el dels vianants.",
+              credit: "Món a mà · Reconstrucció tridimensional i rètols editables.",
+            },
+          },
+        },
+        {
+          id: 'el-model-fa-allo-que-esperavem', section: 'comprovacio', name: "El model fa allò que esperàvem?", ratio: 2280 / 1320,
+          width: 100, position: 'center', wrap: false, anchor: 'lead',
+          src: 'illustracions/m098/el-model-fa-allo-que-esperavem.png', thumbnail: 'illustracions/m098/miniatures/el-model-fa-allo-que-esperavem.jpg',
+          alt: "Quatre files comparen els passos 2 a 5. El pas 2 observat mostra dos verds i és l’únic que difereix.",
+          caption: "Cas simulat. Assenyala la primera discrepància i anota a la darrera columna què pot haver passat.",
+          credit: "Dibuix didàctic original de Món a mà.",
+        },
+      ],
+      figureStyles: [
+        { id: 'pla', label: 'Pla', description: "Segueix les dues sortides de la condició i anticipa quin estat ve després." },
+        { id: 'atles', label: 'Atles', description: "Reconeix el botó i compara quines llums estan enceses a la mateixa maqueta." },
+      ],
       apartats: [
         apartat('descomposar', 'Dividim el repte en tres feines',
           'Per **descompondre** el repte, separem tres feines: rebre una petició, canviar els senyals en ordre i tornar al començament.',
@@ -2330,6 +2371,47 @@ window.variantsMaterials ??= {};
         ['NASA JPL · Construcció i prova d’un planador de paper', 'https://www.jpl.nasa.gov/edu/resources/project/make-a-paper-glider/'],
         ['NASA Glenn · Forces que actuen sobre un planador', 'https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/three-forces-on-a-glider/'],
       ],
+      coverFigure: 'una-prova-justa-amb-dos-planadors',
+      figures: [
+        {
+          id: 'quines-fletxes-descriuen-el-vol', section: 'forces', name: "Quines fletxes descriuen el vol?", ratio: 2280 / 1320,
+          width: 100, position: 'center', wrap: false, anchor: 'lead',
+          src: 'illustracions/m099/quines-fletxes-descriuen-el-vol.png', thumbnail: 'illustracions/m099/miniatures/quines-fletxes-descriuen-el-vol.jpg',
+          alt: "Planador de perfil amb quatre fletxes. La sustentació apunta cap amunt, la resistència cap enrere, el pes cap a terra i el moviment cap endavant i avall.",
+          caption: "Les fletxes contínues indiquen la direcció de les forces. La discontínua indica la direcció de moviment. Les longituds són esquemàtiques.",
+          credit: "Món a mà · Esquema de forces a partir de NASA Glenn.",
+        },
+        {
+          id: 'una-prova-justa-amb-dos-planadors', section: 'control', name: "Una prova justa amb dos planadors", ratio: 2280 / 1310,
+          width: 100, position: 'center', wrap: false, anchor: 'lead',
+          variants: {
+            pla: {
+              src: 'illustracions/m099/una-prova-justa-amb-dos-planadors-pla.png', thumbnail: 'illustracions/m099/miniatures/una-prova-justa-amb-dos-planadors-pla.jpg',
+              alt: "Dues vistes laterals amb igual altura de llançament i distàncies des de la línia fins al primer contacte. Els talls comparen ales planes i puntes amunt.",
+              caption: "Trajectòries il·lustratives. Canvia només el plec d’1 cm a cada punta. Mantén la mateixa persona, paper, línia, altura i tipus de llançament.",
+              credit: "Món a mà · Condicions de prova de la fitxa i referència de NASA JPL.",
+            },
+            atles: {
+              src: 'illustracions/m099/una-prova-justa-amb-dos-planadors-atles.png', thumbnail: 'illustracions/m099/miniatures/una-prova-justa-amb-dos-planadors-atles.jpg',
+              alt: "Vista del terra des de darrere de la línia. Dos planadors de paper mostren les puntes planes i les puntes plegades. La cinta va de la línia a una marca de primer contacte.",
+              caption: "Reconstrucció de la prova. Compara les puntes dels dos models i troba el zero i la marca del primer contacte. Els vols es fan per separat.",
+              credit: "Món a mà · Reconstrucció tridimensional i rètols editables.",
+            },
+          },
+        },
+        {
+          id: 'un-salt-de-prova-a-un-resultat', section: 'mesures', name: "Un salt de prova a un resultat", ratio: 2280 / 1280,
+          width: 100, position: 'center', wrap: false, anchor: 'lead',
+          src: 'illustracions/m099/un-salt-de-prova-a-un-resultat.png', thumbnail: 'illustracions/m099/miniatures/un-salt-de-prova-a-un-resultat.jpg',
+          alt: "Vista superior de la cinta des de la línia fins a un primer contacte a 3 metres. Sis mesures en metres completen la taula de dos models.",
+          caption: "S’hi representa el primer vol d’A. Aplica el mateix criteri als sis vols d’exemple i compara les mesures.",
+          credit: "Dibuix didàctic original de Món a mà.",
+        },
+      ],
+      figureStyles: [
+        { id: 'pla', label: 'Pla', description: "Identifica què es manté igual i on comença i acaba la distància mesurada." },
+        { id: 'atles', label: 'Atles', description: "Mira la forma de les puntes i segueix la cinta des de darrere de la línia." },
+      ],
       apartats: [
         apartat('forces', 'Què passa un cop el deixem anar?',
           'Quan el **planador** avança, l’aire exerceix forces sobre les ales. La **sustentació** ajuda a mantenir-lo a l’aire i la **resistència** en frena l’avanç. El pes l’estira cap avall.',
@@ -2364,6 +2446,39 @@ window.variantsMaterials ??= {};
         sabersCicleSuperior,
         ['XTEC · Sabers de matemàtiques a primària', 'https://projectes.xtec.cat/nou-curriculum/wp-content/uploads/usu2072/2024/04/Ed.Primaria_Matematiques_sabers.pdf'],
       ],
+      coverFigure: 'que-comptem-a-la-mateixa-estona',
+      figures: [
+        {
+          id: 'que-comptem-a-la-mateixa-estona', section: 'registre', name: "Què comptem a la mateixa estona?", ratio: 2280 / 1270,
+          width: 100, position: 'center', wrap: false, anchor: 'lead',
+          variants: {
+            pla: {
+              src: 'illustracions/m100/que-comptem-a-la-mateixa-estona-pla.png', thumbnail: 'illustracions/m100/miniatures/que-comptem-a-la-mateixa-estona-pla.jpg',
+              alt: "Planta esquemàtica de quatre camps de 3 metres per 3 i registre de l’Entrada, el Porxo, la Pista i l’Hort amb els recomptes 4, 7, 2 i 0.",
+              caption: "Es compten els trossos visibles durant cinc minuts després de l’esbarjo. Tots els camps fan 3 m × 3 m.",
+              credit: "Món a mà · Dades d’exemple i protocol de la fitxa.",
+            },
+            atles: {
+              src: 'illustracions/m100/que-comptem-a-la-mateixa-estona-atles.png', thumbnail: 'illustracions/m100/miniatures/que-comptem-a-la-mateixa-estona-atles.jpg',
+              alt: "Pati de mostra vist des de dalt, amb quatre camps marcats. Hi ha quatre papers a l’entrada, set al porxo, dos a la pista i cap a l’hort.",
+              caption: "Reconstrucció d’un pati fictici, amb els camps i els papers afegits en edició. El paper assenyalat queda fora del camp de la pista.",
+              credit: "Món a mà · Escena fictícia generada i retolada en edició.",
+            },
+          },
+        },
+        {
+          id: 'cada-barra-recull-un-recompte', section: 'grafic', name: "Cada barra recull un recompte", ratio: 2280 / 1290,
+          width: 100, position: 'center', wrap: false, anchor: 'lead',
+          src: 'illustracions/m100/cada-barra-recull-un-recompte.png', thumbnail: 'illustracions/m100/miniatures/cada-barra-recull-un-recompte.jpg',
+          alt: "Gràfic de barres des de zero amb 4 a l’Entrada, 7 al Porxo, 2 a la Pista i 0 a l’Hort. Una guia uneix la fila del Porxo amb la barra de set.",
+          caption: "Dades d’exemple. L’hort s’ha observat i el recompte és zero. Llegeix la diferència entre el Porxo i l’Entrada.",
+          credit: "Dibuix didàctic original de Món a mà.",
+        },
+      ],
+      figureStyles: [
+        { id: 'pla', label: 'Pla', description: "Relaciona els quatre camps iguals amb la fila corresponent del registre." },
+        { id: 'atles', label: 'Atles', description: "Busca els papers dins dels marcs del pati i troba el que es queda fora." },
+      ],
       apartats: [
         apartat('observacio', 'Preparem un recompte que es pugui comparar',
           'Observa zones de la **mateixa superfície** a la mateixa hora. Decideix què comptaràs i segueix el mateix criteri a cada zona.',
@@ -2396,6 +2511,47 @@ window.variantsMaterials ??= {};
         sabersCicleSuperior,
         ['APDCAT · Difusió d’imatges de menors i joves als centres educatius', 'https://apdcat.gencat.cat/web/.content/04-actualitat/noticies/documents/DifusioImatgesMenors.pdf'],
       ],
+      coverFigure: 'quines-pistes-queden-dins-la-foto',
+      figures: [
+        {
+          id: 'quines-pistes-queden-dins-la-foto', section: 'pistes', name: "Quines pistes queden dins la foto?", ratio: 2280 / 1340,
+          width: 100, position: 'center', wrap: false, anchor: 'lead',
+          variants: {
+            pla: {
+              src: 'illustracions/m101/quines-pistes-queden-dins-la-foto-pla.png', thumbnail: 'illustracions/m101/miniatures/quines-pistes-queden-dins-la-foto-pla.jpg',
+              alt: "Targeta de publicació fictícia amb una maqueta al mig. Tres contorns indiquen l’horari, l’etiqueta d’una carpeta i una cara.",
+              caption: "Persones i detalls inventats. Digues quines pistes es veuen a banda de la feina que es vol compartir.",
+              credit: "Món a mà · Escena fictícia generada i retolada en edició. Interfície didàctica original.",
+            },
+            atles: {
+              src: 'illustracions/m101/quines-pistes-queden-dins-la-foto-atles.png', thumbnail: 'illustracions/m101/miniatures/quines-pistes-queden-dins-la-foto-atles.jpg',
+              alt: "El marc inicial de l’aula i un retall de la mateixa escena. El nou marc conserva mans i maqueta i deixa fora les cares, l’horari i la carpeta.",
+              caption: "Mateixa escena fictícia abans i després. El marc discontinu indica l’àrea que s’ha conservat.",
+              credit: "Món a mà · Escena fictícia generada i retolada en edició.",
+            },
+          },
+        },
+        {
+          id: 'una-copia-pot-seguir-un-cami-diferent', section: 'petjada', name: "Una còpia pot seguir un camí diferent", ratio: 2280 / 1270,
+          width: 100, position: 'center', wrap: false, anchor: 'lead',
+          src: 'illustracions/m101/una-copia-pot-seguir-un-cami-diferent.png', thumbnail: 'illustracions/m101/miniatures/una-copia-pot-seguir-un-cami-diferent.jpg',
+          alt: "D’una publicació fictícia en surten una captura guardada en un dispositiu i un reenviament a un altre grup. La publicació original s’esborra.",
+          caption: "Segueix les dues còpies de l’exemple. Esborrar el missatge inicial no desfà les altres accions.",
+          credit: "Dibuix didàctic original de Món a mà.",
+        },
+        {
+          id: 'una-decisio-abans-de-compartir', section: 'tria', name: "Una decisió abans de compartir", ratio: 2280 / 1305,
+          width: 100, position: 'center', wrap: false, anchor: 'lead',
+          src: 'illustracions/m101/una-decisio-abans-de-compartir.png', thumbnail: 'illustracions/m101/miniatures/una-decisio-abans-de-compartir.jpg',
+          alt: "Tres targetes amb exemples inventats indiquen amb qui parlar, qui necessita accés i quines pistes queden visibles.",
+          caption: "Exemple fictici. Explica amb qui parlaríeu i com mostraries el projecte respectant la decisió de la persona que hi surt.",
+          credit: "Dibuix didàctic original de Món a mà.",
+        },
+      ],
+      figureStyles: [
+        { id: 'pla', label: 'Pla', description: "Localitza les pistes que queden dins del marc de publicació." },
+        { id: 'atles', label: 'Atles', description: "Compara la mateixa escena amb un retall que conserva la feina i el gest." },
+      ],
       apartats: [
         apartat('pistes', 'Una imatge pot dir més del que pensem',
           'Una **dada personal** és informació que identifica algú directament o amb altres pistes. Un nom, una cara o un horari amb noms en poden ser exemples.',
@@ -2425,6 +2581,39 @@ window.variantsMaterials ??= {};
       fonts: [
         sabersCicleSuperior,
         ['Generalitat · Què és la contaminació lumínica?', 'https://mediambient.gencat.cat/ca/05_ambits_dactuacio/atmosfera/contaminacio_luminica/que-es-la-contaminacio-luminica/'],
+      ],
+      coverFigure: 'la-llum-que-arriba-al-terra-i-la-que-puja',
+      figures: [
+        {
+          id: 'la-llum-que-arriba-al-terra-i-la-que-puja', section: 'resplendor', name: "La llum que arriba al terra i la que puja", ratio: 2280 / 1300,
+          width: 100, position: 'center', wrap: false, anchor: 'lead',
+          variants: {
+            pla: {
+              src: 'illustracions/m102/la-llum-que-arriba-al-terra-i-la-que-puja-pla.png', thumbnail: 'illustracions/m102/miniatures/la-llum-que-arriba-al-terra-i-la-que-puja-pla.jpg',
+              alt: "Dos talls del mateix carrer. A tots dos hi ha llum cap al paviment; al fanal sense pantalla també es dibuixen raigs cap al cel.",
+              caption: "La mateixa secció i escala en les dues vistes. Les fletxes contínues van al terra i les discontínues marquen la llum que puja.",
+              credit: "Món a mà · Secció esquemàtica segons la referència de la Generalitat.",
+            },
+            atles: {
+              src: 'illustracions/m102/la-llum-que-arriba-al-terra-i-la-que-puja-atles.png', thumbnail: 'illustracions/m102/miniatures/la-llum-que-arriba-al-terra-i-la-que-puja-atles.jpg',
+              alt: "Dues perspectives nocturnes del mateix carrer. Els dos fanals il·luminen el paviment i el cel és més fosc a la vista amb pantalla.",
+              caption: "Reconstrucció nocturna amb la mateixa càmera i una zona útil de paviment il·luminada en tots dos casos.",
+              credit: "Món a mà · Reconstrucció vectorial original.",
+            },
+          },
+        },
+        {
+          id: 'el-mateix-sector-de-cel-dos-recomptes', section: 'recompte', name: "El mateix sector de cel, dos recomptes", ratio: 2280 / 1320,
+          width: 100, position: 'center', wrap: false, anchor: 'lead',
+          src: 'illustracions/m102/el-mateix-sector-de-cel-dos-recomptes.png', thumbnail: 'illustracions/m102/miniatures/el-mateix-sector-de-cel-dos-recomptes.jpg',
+          alt: "Dos marcs de cel d’igual mida mostren sis estrelles a la plaça i setze al camí fosc. Les sis mantenen posició al segon marc.",
+          caption: "Dades d’exemple. El marc, el grup de referència, l’hora i l’orientació es mantenen. Compta un cop cada estrella visible dins el marc.",
+          credit: "Dibuix didàctic original de Món a mà.",
+        },
+      ],
+      figureStyles: [
+        { id: 'pla', label: 'Pla', description: "Compara les direccions de la llum i la funció de la pantalla." },
+        { id: 'atles', label: 'Atles', description: "Observa el mateix carrer i compara la llum sobre el terra i la claredat del cel." },
       ],
       apartats: [
         apartat('resplendor', 'Quan el cel del fons es fa més clar',
