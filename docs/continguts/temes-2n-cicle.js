@@ -415,4 +415,77 @@ window.variantsMaterials ??= {};
     ],
     ampliacio: repte('Apareix una fotografia', 'Trobeu una fotografia del 1978 amb dues regadores de metall difuminades al costat de l’hort. Què aporta a la recerca? Quin detall hauria de mostrar la fotografia perquè poguéssiu comparar una de les regadores amb la peça A?'),
   });
+
+  fitxa({
+    code: 'M135', id: 'palanca-rampa-i-politja', title: 'Com ens ajuden una palanca, una rampa i una politja?', theme: 'Màquines simples',
+    description: 'Compara com aixequen una càrrega i tria la màquina més adient per a cada cas.',
+    intro: 'A la classe volen posar una capsa de fusta en una plataforma baixa. Fan servir una capsa lleugera per provar maneres diferents d’aixecar-la.',
+    curriculum: [['materia', 'palanca', 'Compara l’esforç amb una palanca i explica com una rampa i una politja fixa modifiquen la manera d’aplicar una força.']],
+    apartats: [
+      apartat('palanca', 'On convé fer força amb la palanca?',
+        'Una **palanca** és una barra que gira al voltant d’un punt de suport. Si deixem el suport i la càrrega on són, podem fer menys força empenyent més lluny del suport.',
+        [p('Posem el suport sota la barra i la capsa a prop del suport, a l’altra banda d’on empenyem. Quan premem la barra cap avall, l’extrem de la capsa puja. Al punt més allunyat, la mà ha de baixar més per aixecar la capsa fins a la mateixa alçada.')],
+        [passos('Assenyala on és el suport.', 'Tria el punt més allunyat del suport.', 'Digues què fa la capsa quan prems cap avall.')]),
+      apartat('rampa', 'Què guanyem amb una rampa més llarga?',
+        'Una **rampa** ens permet pujar una càrrega per un camí inclinat. Si dues rampes arriben a la mateixa alçada, la més llarga té menys pendent.',
+        [p('En una prova amb el mateix carretó, la mateixa càrrega i rampes de superfície semblant, la rampa menys inclinada demana menys força per pujar a poc a poc. A canvi, el carretó ha de recórrer més distància.')],
+        [p('Les dues rampes arriben a dalt. Per la més llarga, el camí és menys dret. Digues amb quina et caldria empènyer durant més tros.')]),
+      apartat('politja', 'En quin sentit hem de tibar?',
+        'Una **politja fixa** és una roda amb una corda que hi passa per sobre. Si estirem un cap de la corda cap avall, la càrrega lligada a l’altre cap puja.',
+        [p('La roda queda al mateix lloc. En una politja fixa senzilla, l’avantatge és que pots tibar en una direcció còmoda. Si el fregament és molt petit, la força necessària és aproximadament igual que quan aixeques la càrrega directament.'),
+          repte('Tria una màquina i justifica-ho', 'Vols pujar una capsa amb rodes a una plataforma baixa. Vols aixecar un cubell lleuger tibant cap avall. Quina màquina triaries per a cada cas? Explica què et facilita cadascuna.')],
+        [passos('Mou el dit cap avall per un cap de la corda i cap amunt per l’altre.', 'Tria una rampa o una politja per fer pujar un carretó amb rodes.')]),
+    ],
+    ampliacio: repte('Dues proves amb la mateixa barra', 'La Júlia fa la prova amb la mateixa càrrega i el suport al mateix lloc. Primer empeny la barra a 10 cm del suport. Després ho fa a 20 cm. Prediu en quin cas farà menys força i com canviarà el recorregut de la mà. Explica què cal mantenir igual per poder comparar els resultats.'),
+  });
+
+  fitxa({
+    code: 'M136', id: 'on-ho-has-trobat', title: 'On ho has trobat?', theme: 'Cerca digital',
+    description: 'Fes una cerca guiada i compara dues fonts per comprovar on es farà un mercat.',
+    intro: 'La Júlia vol anar al mercat del poble el dissabte 14 de novembre. Una pàgina parla de la plaça Major i una altra, de la plaça de l’Estació. El poble, el mercat i les fonts d’aquest cas són inventats.',
+    curriculum: [['digital', 'comparar', 'Formula una cerca amb paraules concretes, compara l’autoria, la data i la pertinència de dues fonts, i diferencia una afirmació comprovable d’una opinió.']],
+    apartats: [
+      apartat('cerca', 'Quines paraules posarem al cercador?',
+        'Per cercar informació, tria **paraules clau** que diguin què necessites saber. Pots posar l’activitat, el lloc i la data.',
+        [p('En una cerca guiada podríem escriure **mercat 14 novembre ajuntament** i afegir el nom del poble. El títol d’un resultat dona una pista. Obre la pàgina i mira si parla del mercat i del dia que busques.')],
+        [passos('Digues què vols trobar.', 'Subratlla «mercat» i «14 novembre».', 'Indica quin nom de lloc hi afegiries.')]),
+      apartat('comparar', 'Què diu cadascuna de les fonts?',
+        'Comprova **qui** ho publica, **quan** ho ha escrit i **de quin dia** parla. Una font que descriu el lloc habitual pot ser certa i deixar fora un canvi puntual.',
+        [p('**A · Avís de l’organització · Publicat el 12 de novembre.** «Dissabte 14 de novembre el mercat es farà a la plaça de l’Estació per obres a la plaça Major.»'),
+          p('**B · Blog de barri · Publicat el 9 de novembre.** «Normalment, les parades són a la plaça Major. És el mercat més divertit del barri!»')],
+        [passos('A és un avís i parla del dia 14.', 'B parla del que passa normalment.', 'Digues quina plaça indica l’avís per al dia 14.')]),
+      apartat('comprovar', 'Què podem comprovar i què és una opinió?',
+        'Podem comprovar on s’han posat les parades. Dir que el mercat és «el més divertit» expressa una **opinió**.',
+        [p('Per preparar la visita d’aquell dissabte, l’avís de l’organització és més útil perquè indica el lloc del dia 14 i explica el trasllat. Si dubtes si l’avís encara és vigent, busca si n’hi ha un de posterior per al mateix dia.'),
+          repte('Explica com ho saps', 'Escriu a quina plaça aniries el dia 14. Indica la font i la data de publicació. Copia una frase del blog que expressi una opinió.')],
+        [passos('Tria l’avís A o el blog B per saber on anar dissabte.', 'Troba les paraules que ens diuen si a algú li agrada aquest mercat.')]),
+    ],
+    ampliacio: repte('Arriba un avís nou', 'El dia 13, l’organització publica un altre avís sobre dissabte 14. Diu que el mercat es farà dins del pavelló si plou i que confirmarà el lloc dissabte a les 8 h. Explica què podem saber divendres i quina informació caldria consultar dissabte al matí.'),
+  });
+
+  fitxa({
+    code: 'M137', id: 'ombres-al-llarg-del-dia', title: 'Per què canvia l’ombra al llarg del dia?', theme: 'La Terra i el Sol',
+    description: 'Compara tres ombres i fes servir un model per explicar el dia i la nit.',
+    intro: 'Un dia de primavera, en Biel marca l’ombra d’una vareta al pati. A la tarda la vareta continua al mateix lloc, però l’ombra ja no tapa la marca del matí.',
+    curriculum: [['terra', 'model', 'Relaciona el canvi de les ombres i l’alternança del dia i la nit amb la rotació terrestre, i compara la durada de la claror en dues estacions.']],
+    apartats: [
+      apartat('ombres', 'Què podem observar al pati?',
+        'L’**ombra** es forma al costat contrari d’on arriba la llum. Al llarg del dia, una mateixa vareta pot fer ombres de llargada i direcció diferents.',
+        [p('Deixem dreta una vareta de **20 cm** al mateix punt i marquem amb guix la punta de l’ombra. Apuntem l’hora i mesurem de la base de la vareta fins a la punta. Observem les ombres a terra, sense mirar directament el Sol.'),
+          taula(['Hora', 'Llargada de l’ombra'], [['9 h', '48 cm'], ['13.30 h', '11 cm'], ['17 h', '20 cm']], 36),
+          p('Les tres mesures són d’un mateix dia imaginat. En aquest cas, la més curta de les tres és la de les 13.30 h.')],
+        [p('La vareta sempre fa 20 cm. L’ombra fa 48 cm a les 9 h, 11 cm a les 13.30 h i 20 cm a les 17 h.'),
+          passos('Marca la punta de l’ombra.', 'Mesura des de la base fins a la punta.', 'Troba l’ombra més curta de les tres.')]),
+      apartat('model', 'Com s’alternen el dia i la nit?',
+        'La Terra **gira sobre si mateixa**. Al lloc on som és de dia quan rep llum del Sol i és de nit quan queda a la part sense llum directa del Sol.',
+        [p('Deixa una llanterna quieta per representar el Sol. Marca el nostre lloc en una pilota que representi la Terra i gira-la. Busca quan la marca entra a la part il·luminada i quan en surt. Des de terra, la rotació fa que ens sembli que el Sol canvia de posició al cel al llarg del dia.')],
+        [passos('Marca un punt a la pilota.', 'Gira la pilota amb la llanterna quieta.', 'Digues quan és de dia al punt marcat.')]),
+      apartat('claror', 'Hi ha les mateixes hores de claror tot l’any?',
+        'Per comparar les **hores de claror** comptem des de la sortida fins a la posta del Sol. A Catalunya passen més hores entre la sortida i la posta a començament d’estiu que a començament d’hivern.',
+        [taula(['Exemple', 'Sortida del Sol', 'Posta del Sol'], [['Començament d’estiu', '6.20 h', '21.25 h'], ['Començament d’hivern', '8.15 h', '17.20 h']], 47),
+          repte('Compara dos dies', 'Quin dia el Sol surt més aviat? Quin dia es pon més tard? Marca amb dos colors les hores de claror d’aquests exemples en dues línies de les 0 a les 24 h.')],
+        [passos('A l’estiu de l’exemple, el Sol surt a les 6.20 h. A l’hivern, a les 8.15 h. Digues quin surt abans.', 'Compara les postes de les 21.25 h i les 17.20 h.')]),
+    ],
+    ampliacio: repte('Tornem al pati en una altra estació', 'Compara la llargada de l’ombra a les 13.30 h un dia de primavera i un dia d’hivern. Explica com marcaries el punt on poses la vareta, què mesuraries i què anotaries. Si el cel està molt tapat, decideix què faràs per poder comparar ombres visibles.'),
+  });
 }

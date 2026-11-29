@@ -1,5 +1,10 @@
 # Historial de versions
 
+## 0.1.112 · 29 de novembre de 2026
+
+- Publica M135–M137 en esborrany, sobre les màquines simples, la cerca digital i les ombres al llarg del dia.
+- Vincula les noves fitxes als sabers de cicle mitjà i les ofereix en Suport, Base i Ampliació.
+
 ## 0.1.111 · 29 de novembre de 2026
 
 - Afegeix a M132 una làmina per comprovar si dues persones poden llegir i girar les pàgines amb el mateix faristol.
