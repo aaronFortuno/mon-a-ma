@@ -184,6 +184,54 @@ window.variantsMaterials ??= {};
     intro: 'Una parella comparteix un llibre. Quan el deixa pla damunt la taula, costa mirar-lo mentre escriuen. L’equip vol construir un suport que els vagi bé a tots dos.',
     curriculum: [['disseny', 'prova', 'Defineix una necessitat, fa un prototip amb materials adients i el millora a partir d’una prova i de l’opinió de qui el fa servir.']],
     sources: [['XTEC · Competències i criteris de l’àrea de Medi', 'https://projectes.xtec.cat/nou-curriculum/wp-content/uploads/usu2072/2024/05/Coneixement-del-medi-natural-i-social_C.Esp_.-CA.pdf#page=4']],
+    coverFigure: "dos-faristols-per-al-mateix-llibre",
+    figureStyles: [
+      {"id":"pla","label":"Pla","description":"Compara la forma de la base i la posició del topall."},
+      {"id":"atles","label":"Atles","description":"Mira com recolza el mateix llibre als dos faristols."},
+    ],
+    figures: [
+      {
+        "id": "dos-faristols-per-al-mateix-llibre",
+        "section": "prototip",
+        "name": "Dos faristols per al mateix llibre",
+        "width": 100,
+        "position": "center",
+        "wrap": false,
+        "anchor": "lead",
+        "variants": {
+          "pla": {
+            "src": "illustracions/m132/dos-faristols-per-al-mateix-llibre-pla.png",
+            "thumbnail": "illustracions/m132/miniatures/dos-faristols-per-al-mateix-llibre-pla.jpg",
+            "alt": "Dos faristols de cartró vistos de costat. A té la base estreta i cap topall. B té la base més ampla i un topall baix. Tots dos sostenen el mateix llibre i el suport té la mateixa inclinació.",
+            "caption": "Compara les bases i busca en quin prototip es pot aturar la vora del llibre.",
+            "credit": "Món a mà · Seccions originals a partir de la geometria comuna dels dos models."
+          },
+          "atles": {
+            "src": "illustracions/m132/dos-faristols-per-al-mateix-llibre-atles.png",
+            "thumbnail": "illustracions/m132/miniatures/dos-faristols-per-al-mateix-llibre-atles.jpg",
+            "alt": "Vistes obliqües de dos faristols amb el mateix llibre obert. Un detall de B mostra el contacte entre la vora del llibre i el topall baix de cartró.",
+            "caption": "Fixa’t en el punt de contacte de B i observa quin espai queda lliure per girar les pàgines.",
+            "credit": "Món a mà · Models tridimensionals originals i detall ampliat de B."
+          }
+        },
+        "ratio": 2280 / 1490
+      },
+      {
+        "id": "una-prova-amb-el-mateix-llibre",
+        "section": "prova",
+        "name": "Una prova amb el mateix llibre",
+        "width": 100,
+        "position": "center",
+        "wrap": false,
+        "anchor": "lead",
+        "src": "illustracions/m132/una-prova-amb-el-mateix-llibre.png",
+        "thumbnail": "illustracions/m132/miniatures/una-prova-amb-el-mateix-llibre.jpg",
+        "alt": "Prova fictícia de 10 segons amb el mateix llibre i la mateixa taula. A llisca i B es manté al lloc. A baix es proposa mantenir la base igual per provar només el topall.",
+        "caption": "Assenyala els dos canvis entre A i B. Prepara una segona prova en què canviï només el topall.",
+        "credit": "Món a mà · Registre fictici d’un equip escolar.",
+        "ratio": 2280 / 1380
+      },
+    ],
     apartats: [
       apartat('necessitat', 'Què ha de permetre el suport?',
         'Comencem per **escoltar** qui farà servir el suport. Li preguntem què li costa ara i li demanem que ens ho ensenyi amb el llibre.',
@@ -210,6 +258,54 @@ window.variantsMaterials ??= {};
     intro: 'Una visitant entra a l’escola i vol anar a la biblioteca. Li volem deixar un dibuix perquè hi arribi des de l’entrada.',
     curriculum: [['cartografia', 'recorregut', 'Construeix una representació en planta i usa la llegenda i les referències espacials per seguir un itinerari.']],
     sources: [['ICGC · Didàctica de la cartografia', 'https://www.icgc.cat/ca/Ambits-tematics/Divulgacio/Publicacions/Diccionaris/Didactica-de-la-cartografia']],
+    coverFigure: "la-mateixa-escola-des-de-dalt",
+    figureStyles: [
+      {"id":"pla","label":"Pla","description":"Segueix els símbols de la planta de l’escola."},
+      {"id":"atles","label":"Atles","description":"Relaciona les sales i les portes del plànol amb les de l’edifici."},
+    ],
+    figures: [
+      {
+        "id": "la-mateixa-escola-des-de-dalt",
+        "section": "llegenda",
+        "name": "La mateixa escola des de dalt",
+        "width": 100,
+        "position": "center",
+        "wrap": false,
+        "anchor": "lead",
+        "variants": {
+          "pla": {
+            "src": "illustracions/m133/la-mateixa-escola-des-de-dalt-pla.png",
+            "thumbnail": "illustracions/m133/miniatures/la-mateixa-escola-des-de-dalt-pla.jpg",
+            "alt": "Plànol rectangular amb l’aula a dalt a l’esquerra, la biblioteca a dalt a la dreta, el passadís a sota, l’entrada a baix a l’esquerra i el jardí a fora, a la dreta. Les tres portes són obertures del mur.",
+            "caption": "Fes servir la llegenda i explica quines dues portes donen al passadís.",
+            "credit": "Món a mà · Planta original d’una escola fictícia."
+          },
+          "atles": {
+            "src": "illustracions/m133/la-mateixa-escola-des-de-dalt-atles.png",
+            "thumbnail": "illustracions/m133/miniatures/la-mateixa-escola-des-de-dalt-atles.jpg",
+            "alt": "Vista en volum de la mateixa escola amb les parets retallades. L’aula, la biblioteca i el passadís es veuen amb les dues portes numerades. Un plànol petit conserva la distribució i la numeració.",
+            "caption": "Troba les portes 1 i 2 a la vista en volum i al plànol petit i comprova a quina sala dona cada una.",
+            "credit": "Món a mà · Axonometria original de l’escola fictícia, construïda amb la mateixa planta."
+          }
+        },
+        "ratio": 2280 / 1400
+      },
+      {
+        "id": "de-lentrada-a-la-biblioteca",
+        "section": "recorregut",
+        "name": "De l’entrada a la biblioteca",
+        "width": 100,
+        "position": "center",
+        "wrap": false,
+        "anchor": "lead",
+        "src": "illustracions/m133/de-lentrada-a-la-biblioteca.png",
+        "thumbnail": "illustracions/m133/miniatures/de-lentrada-a-la-biblioteca.jpg",
+        "alt": "El plànol de la mateixa escola marca l’inici davant de l’entrada i un cercle buit a la porta de la biblioteca. El camí queda en blanc.",
+        "caption": "Traça un recorregut des de l’inici fins al cercle buit. Passa per l’entrada i el passadís i fes servir una porta per arribar-hi.",
+        "credit": "Món a mà · Activitat sobre el mateix plànol original.",
+        "ratio": 2280 / 1380
+      },
+    ],
     apartats: [
       apartat('vista', 'Imaginem que ho mirem des de dalt',
         'Un **plànol** representa un lloc vist des de dalt. Hi dibuixem on és cada espai i com es pot passar d’un lloc a l’altre.',
@@ -239,7 +335,7 @@ window.variantsMaterials ??= {};
         [p('**A · Objecte.** Regadora de metall amb ansa i un capçal amb forats. Desconeixem la data de la peça.'),
           p('**B · Document del 1978.** «Hem posat una regadora a l’hort de l’escola.»'),
           p('**C · Testimoni recollit el 2025.** «Quan anava a l’escola, regàvem l’hort amb una regadora de metall. No recordo de quin color era.»')],
-        [passos('A és una regadora que pots observar.', 'B és un full del 1978 que parla de l’hort.', 'C és el record d’una persona que hi havia anat a escola.')]),
+        [passos('A és una regadora que pots observar.', 'B és un full del 1978. Diu que han posat una regadora a l’hort.', 'C és el record d’una persona que regava l’hort amb una regadora de metall.')]),
       apartat('preguntes', 'Quina pista aporta cada font?',
         'Primer **descrivim què ens diu cada font**. L’objecte ens permet veure el material i la forma. El document ens dona una data. El record ens parla d’una experiència.',
         [p('El 2025 és l’any en què es va recollir el testimoni. La persona recordava quan anava a escola, però el testimoni no diu quin any hi anava. El document del 1978 diu que a l’hort hi havia una regadora, però no la descriu.')],
