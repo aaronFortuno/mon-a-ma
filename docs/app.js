@@ -308,9 +308,11 @@
         ...original,
       };
       const additions = extra.concat(uploads.filter(figure => figure.section === section.id));
-      const taken = new Set([first, ...additions].map(figure => paragraphAnchor(settings.figures[figure.id]?.anchor ?? figure.anchor)));
+      const hasReservation = original || chapter.reserveUnillustratedFigures !== false || settings.figures[first.id];
+      const opening = hasReservation ? [first] : [];
+      const taken = new Set([...opening, ...additions].map(figure => paragraphAnchor(settings.figures[figure.id]?.anchor ?? figure.anchor)));
       const paragraphSlots = section.blocks.flatMap((block, number) => block.type === 'paragraph' && !taken.has(number) ? [number] : []);
-      return [first, ...additions.map((figure, i) => {
+      return [...opening, ...additions.map((figure, i) => {
         const paragraph = figure.anchor || settings.figures[figure.id]?.anchor ? undefined : paragraphSlots.shift();
         return {
           name: figure.alt || 'Imatge complementària',

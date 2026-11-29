@@ -23,7 +23,7 @@ window.variantsMaterials ??= {};
       curriculum: curriculum.map(([row, section, note]) => ({ row: 'medi:' + row, section, note })),
       sources: [sabers, ...sources],
       ...(figureStyles ? { figureStyles } : {}),
-      chapters: [{ id, title, intro, sections, ...(figures ? { coverFigure, figures } : {}) }],
+      chapters: [{ id, title, intro, sections, reserveUnillustratedFigures: false, ...(figures ? { coverFigure, figures } : {}) }],
     });
     window.variantsMaterials[code] = {
       [id]: {
@@ -109,7 +109,58 @@ window.variantsMaterials ??= {};
     description: 'Relaciona tres éssers vius amb l’aigua, l’aire i el fang humit d’una mateixa bassa.',
     intro: 'Ens aturem a la vora d’una bassa. A primer cop d’ull, veiem plantes al marge. Quan mirem més a poc a poc, descobrim moviment damunt de l’aigua i a sota.',
     curriculum: [['vida', 'relacions', 'Relaciona organismes d’una bassa amb els elements del medi que necessiten.']],
-    sources: [['AMB · La bassa com a ecosistema i recurs educatiu', 'https://www.amb.cat/ca/web/territori/projectes-oberts/detall/-/projecteobert/la-bassa--un-ecosistema-al-jardi-de-papallones/7064283/11656']],
+    sources: [
+      ['AMB · La bassa com a ecosistema i recurs educatiu', 'https://www.amb.cat/ca/web/territori/projectes-oberts/detall/-/projecteobert/la-bassa--un-ecosistema-al-jardi-de-papallones/7064283/11656'],
+      ['Natural History Museum · Vida i hàbitats a la bassa', 'https://www.nhm.ac.uk/discover/pond-life-facts-about-habitats-plants-animals.html'],
+    ],
+    coverFigure: "una-bassa-en-tres-espais",
+    figureStyles: [
+      {"id":"pla","label":"Pla","description":"Llegeix el tall per situar tres éssers vius."},
+      {"id":"atles","label":"Atles","description":"Examina els detalls de la bassa per reconèixer els tres éssers vius."},
+    ],
+    figures: [
+      {
+        "id": "una-bassa-en-tres-espais",
+        "section": "espais",
+        "name": "Una bassa en tres espais",
+        "width": 100,
+        "position": "center",
+        "wrap": false,
+        "anchor": "lead",
+        "variants": {
+          "pla": {
+            "src": "illustracions/m131/una-bassa-en-tres-espais-pla.png",
+            "thumbnail": "illustracions/m131/miniatures/una-bassa-en-tres-espais-pla.jpg",
+            "alt": "Tall de la mateixa bassa. A és la boga arrelada a la vora amb fang, B és una libèl·lula volant i C és un capgròs sota l’aigua.",
+            "caption": "Situa A, B i C. Quina lletra correspon a la vora, quina a l’aire i quina a dins de l’aigua?",
+            "credit": "Món a mà · Tall didàctic amb la mateixa riba i les mateixes ubicacions de la reconstrucció."
+          },
+          "atles": {
+            "src": "illustracions/m131/una-bassa-en-tres-espais-atles.png",
+            "thumbnail": "illustracions/m131/miniatures/una-bassa-en-tres-espais-atles.jpg",
+            "alt": "Vista contínua d’una bassa fictícia amb una finestra subaquàtica clara. A marca la boga de la vora, B una libèl·lula sobre l’aigua i C un capgròs. Tres marcs n’amplien els detalls.",
+            "caption": "Busca les tres lletres a la bassa. Fes servir els detalls ampliats per reconèixer l’arrel, les ales i la cua.",
+            "credit": "Món a mà · Fons naturalista generat i reconstrucció d’una bassa fictícia. Animals, detalls i rètols afegits en edició. Referència d’hàbitat del Natural History Museum."
+          }
+        },
+        "ratio": 2280 / 1370
+      },
+      {
+        "id": "de-que-serveix-cada-element-de-la-bassa",
+        "section": "relacions",
+        "name": "De què serveix cada element de la bassa?",
+        "width": 100,
+        "position": "center",
+        "wrap": false,
+        "anchor": "lead",
+        "src": "illustracions/m131/de-que-serveix-cada-element-de-la-bassa.png",
+        "thumbnail": "illustracions/m131/miniatures/de-que-serveix-cada-element-de-la-bassa.jpg",
+        "alt": "Tres observacions mostren la boga, la libèl·lula i el capgròs davant de tres cartells per unir. Els cartells són aigua, fang humit i aire. A baix hi ha una pregunta sobre l’ombra.",
+        "caption": "Uneix cada observació amb l’element del lloc i explica quina pista visual t’ha ajudat.",
+        "credit": "Món a mà · Dibuixos didàctics originals.",
+        "ratio": 2280 / 1280
+      },
+    ],
     apartats: [
       apartat('espais', 'On el veus?',
         'A la **vora**, una boga creix amb les arrels al fang humit. Una libèl·lula vola **damunt de l’aigua**. Un capgròs es mou **sota l’aigua**.',

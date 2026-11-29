@@ -1,5 +1,11 @@
 # Historial de versions
 
+## 0.1.104 · 29 de novembre de 2026
+
+- Incorpora 2 figures i 3 làmines de M131, amb variants Pla i Atles.
+- Marca les il·lustracions de M131 com a pendents de validar al mapa de cicle mitjà.
+- Treu les reserves d’imatge automàtiques dels apartats de cicle mitjà que funcionen només amb text.
+
 ## 0.1.103 · 29 de novembre de 2026
 
 - Incorpora 2 figures i 3 làmines de M130, amb variants Pla i Atles.
