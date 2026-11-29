@@ -1,5 +1,10 @@
 # Historial de versions
 
+## 0.1.103 · 29 de novembre de 2026
+
+- Incorpora 2 figures i 3 làmines de M130, amb variants Pla i Atles.
+- Marca les il·lustracions de M130 com a pendents de validar al mapa de cicle mitjà.
+
 ## 0.1.102 · 29 de novembre de 2026
 
 - Publica M130–M134, els cinc primers esborranys de cicle mitjà, en Suport, Base i Ampliació.

@@ -15,14 +15,15 @@ window.variantsMaterials ??= {};
     };
   }
 
-  function fitxa({ code, id, title, theme, description, intro, curriculum, sources = [], apartats, ampliacio }) {
+  function fitxa({ code, id, title, theme, description, intro, curriculum, sources = [], apartats, ampliacio, coverFigure, figures, figureStyles }) {
     const sections = apartats.map(({ suport, ...section }) => section);
     window.quaderns.push({
       code, id, title, theme, description, lang: 'ca', subject: 'Medi', cycle: 'p2',
       status: 'en-desenvolupament', difficulty: 'Intermèdia',
       curriculum: curriculum.map(([row, section, note]) => ({ row: 'medi:' + row, section, note })),
       sources: [sabers, ...sources],
-      chapters: [{ id, title, intro, sections }],
+      ...(figureStyles ? { figureStyles } : {}),
+      chapters: [{ id, title, intro, sections, ...(figures ? { coverFigure, figures } : {}) }],
     });
     window.variantsMaterials[code] = {
       [id]: {
@@ -37,6 +38,54 @@ window.variantsMaterials ??= {};
     description: 'Fes una pregunta que es pugui comprovar i compara dos recomptes fets al pati.',
     intro: 'L’Ona i en Nil veuen fulles seques a terra. Volen saber en quin de dos llocs n’hi ha més: a prop de l’arbre o al costat del porxo.',
     curriculum: [['indagacio', 'registre', 'Formula una pregunta investigable, recull dades comparables i comunica què indiquen.']],
+    coverFigure: "dos-espais-del-mateix-pati",
+    figureStyles: [
+      {"id":"pla","label":"Pla","description":"Situa els dos quadrats del pati i els punts de referència."},
+      {"id":"atles","label":"Atles","description":"Compta les fulles a cadascun dels dos quadrats."},
+    ],
+    figures: [
+      {
+        "id": "dos-espais-del-mateix-pati",
+        "section": "pregunta",
+        "name": "Dos espais del mateix pati",
+        "width": 100,
+        "position": "center",
+        "wrap": false,
+        "anchor": "lead",
+        "variants": {
+          "pla": {
+            "src": "illustracions/m130/dos-espais-del-mateix-pati-pla.png",
+            "thumbnail": "illustracions/m130/miniatures/dos-espais-del-mateix-pati-pla.jpg",
+            "alt": "Plànol d’un pati fictici. El quadrat A és a prop de l’arbre i el quadrat B és davant del porxo. Tots dos fan un metre de costat.",
+            "caption": "Situa els quadrats A i B i digues quin punt de referència ajuda a trobar cadascun.",
+            "credit": "Món a mà · Planta didàctica a partir de la geometria de la maqueta."
+          },
+          "atles": {
+            "src": "illustracions/m130/dos-espais-del-mateix-pati-atles.png",
+            "thumbnail": "illustracions/m130/miniatures/dos-espais-del-mateix-pati-atles.jpg",
+            "alt": "Dues vistes del mateix pati des de l’altura dels infants. La corda A encercla set fulles senceres prop de l’arbre i la corda B n’encercla tres al costat del porxo.",
+            "caption": "Compta les fulles senceres que queden dins de cada corda i apunta els dos recomptes.",
+            "credit": "Món a mà · Reconstrucció tridimensional original d’un pati fictici."
+          }
+        },
+        "ratio": 2280 / 1390
+      },
+      {
+        "id": "del-recompte-a-la-conclusio",
+        "section": "registre",
+        "name": "Del recompte a la conclusió",
+        "width": 100,
+        "position": "center",
+        "wrap": false,
+        "anchor": "lead",
+        "src": "illustracions/m130/del-recompte-a-la-conclusio.png",
+        "thumbnail": "illustracions/m130/miniatures/del-recompte-a-la-conclusio.jpg",
+        "alt": "Registre del mateix matí. S’han comptat set fulles senceres a A, prop de l’arbre, i tres a B, al costat del porxo. Hi ha dues preguntes amb espai per escriure.",
+        "caption": "Escriu què indica el recompte d’aquell matí i què tornaries a observar un altre dia.",
+        "credit": "Món a mà · Dades d’una observació imaginada.",
+        "ratio": 2280 / 1330
+      },
+    ],
     apartats: [
       apartat('pregunta', 'Què volem saber?',
         'Una **pregunta investigable** es pot respondre amb observacions o mesures. Podem preguntar: «En quin dels dos quadrats del pati trobarem més fulles seques senceres aquest matí?»',
