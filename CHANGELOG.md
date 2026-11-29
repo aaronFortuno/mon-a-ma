@@ -1,5 +1,10 @@
 # Historial de versions
 
+## 0.1.101 · 29 de novembre de 2026
+
+- Incorpora 13 figures i 18 làmines de l’M108 a l’M112, amb lectures complementàries en les parelles Pla i Atles.
+- Marca les fitxes del lot al mapa curricular amb les il·lustracions pendents de validar.
+
 ## 0.1.100 · 29 de novembre de 2026
 
 - Incorpora 12 figures i 14 làmines de l’M088 a l’M092, amb lectures complementàries en les parelles Pla i Atles.
