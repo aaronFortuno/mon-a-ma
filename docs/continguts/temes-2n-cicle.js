@@ -676,4 +676,83 @@ window.variantsMaterials ??= {};
     ],
     ampliacio: repte('Apareix un os lluny del fogar', 'L’equip troba un altre os amb marques més lluny de les restes de carbó. Abans de dir que tots dos ossos són de la mateixa estada, proposa què compararies. Pensa en la capa de terra, la posició i les marques.'),
   });
+
+  fitxa({
+    code: 'M145', id: 'com-es-refreda-una-tassa', title: 'Què fa que una tassa es refredi més de pressa?', theme: 'Calor i materials',
+    description: 'Mesura la temperatura i compara com es refreda l’aigua amb una funda de roba i sense.',
+    intro: 'L’Aina vol saber si una funda de roba ajuda a mantenir l’aigua tèbia. La classe prepara dues tasses i apunta la temperatura en tres moments.',
+    curriculum: [['materia', 'registre-calor', 'Mesura temperatures i compara com un material aïllant modifica la transferència de calor en una prova amb condicions comparables.']],
+    apartats: [
+      apartat('calor', 'Què passa quan l’aigua es refreda?',
+        'Quan l’aigua és més calenta que l’aire de la classe, transfereix **calor** cap a l’entorn. La seva **temperatura** baixa i es va acostant a la de l’aire.',
+        [p('Podem mesurar la temperatura amb un termòmetre i expressar-la en graus Celsius (°C). Alguns materials transmeten la calor amb més facilitat que d’altres. Una funda de roba pot alentir el pas de calor a través de la paret de la tassa.')],
+        [passos('Digues si l’aigua tèbia està més calenta o més freda que l’aire de la classe.', 'Tria l’eina que mesura la temperatura: termòmetre o regle.')]),
+      apartat('tasses', 'Com fem una comparació justa?',
+        'Preparem dues tasses iguals amb la mateixa quantitat d’aigua tèbia i la mateixa temperatura inicial. A la **tassa B** hi posem una funda de roba. La **tassa A** queda tal com està.',
+        [p('Amb ajuda d’una persona adulta, deixem les dues tasses al mateix lloc i fem servir dos termòmetres del mateix tipus. Mesurem a l’inici, al cap de 5 minuts i al cap de 10 minuts.')],
+        [passos('Assenyala quina tassa porta la funda.', 'Digues què ha de ser igual a totes dues.', 'Prepara el registre dels minuts 0, 5 i 10.')]),
+      apartat('registre-calor', 'Quina tassa conserva millor l’escalfor?',
+        'Per saber quina tassa s’ha refredat més, comparem quant ha baixat la temperatura durant el **mateix temps**.',
+        [taula(['Temps', 'Tassa A', 'Tassa B'], [['0 min', '36 °C', '36 °C'], ['5 min', '31 °C', '33 °C'], ['10 min', '27 °C', '30 °C']], 34),
+          p('En aquest exemple amb dades imaginades, comparem quant ha baixat la temperatura des de 36 °C fins al valor dels 10 minuts.'),
+          repte('Compara les dues baixades', 'Calcula quant ha baixat la temperatura de l’aigua a cada tassa en 10 minuts. Quines dades et fan pensar que la funda ha ajudat a conservar l’escalfor?')],
+        [passos('A l’inici totes dues tasses són a 36 °C.', 'Al cap de 10 minuts, A és a 27 °C i B és a 30 °C.', 'Assenyala quina tassa continua més tèbia.')]),
+    ],
+    ampliacio: repte('Provem un altre material', 'Vols comparar una funda de roba amb una de cartró. Explica què mantindràs igual a més del temps de mesura. Quines dades recolliries per comprovar amb quin material baixa menys la temperatura?'),
+  });
+
+  fitxa({
+    code: 'M146', id: 'qui-pot-veure-el-que-comparteixo', title: 'Qui pot veure el que comparteixo?', theme: 'Privacitat digital',
+    description: 'Detecta quina informació revela una foto, tria qui la pot veure i protegeix el compte que fas servir.',
+    intro: 'La Nora vol mostrar al grup de classe una foto de la maqueta d’un pont. En un racó de la foto es veu la cara d’un company i un full amb el seu nom i cognom.',
+    curriculum: [['digital', 'public', 'Identifica dades personals en una imatge, limita l’accés segons el destinatari i aplica hàbits per protegir un compte.']],
+    sources: [
+      ['APDCAT · Difusió d’imatges de menors als centres educatius', 'https://apdcat.gencat.cat/web/.content/04-actualitat/noticies/documents/DifusioImatgesMenors.pdf'],
+      ['Agència de Ciberseguretat de Catalunya · Contrasenyes segures', 'https://ciberseguretat.gencat.cat/ca/ciutadania/privacitat-dades/contrasenyes-segures'],
+    ],
+    apartats: [
+      apartat('foto', 'Què es veu al voltant de la maqueta?',
+        'Una cara o un nom i cognom poden identificar una persona. Abans de compartir una imatge, **revisa el fons i els marges**.',
+        [p('La Nora pot fer una nova foto amb la maqueta sola i comprovar que al fons hi ha una paret buida. Si vol que hi surti algú, primer ho ha de parlar amb aquella persona i seguir les indicacions de l’escola.')],
+        [passos('Troba què permet identificar el company.', 'Decideix què ha de quedar dins de la nova foto.')]),
+      apartat('public', 'Qui necessita veure la foto?',
+        'Abans de compartir, tria **qui hi tindrà accés**. La Nora vol mostrar el pont al grup de classe.',
+        [taula(['Opció del cas', 'Qui pot obrir la foto?'], [['Només jo', 'La Nora.'], ['Grup de classe', 'Les persones amb accés al grup.'], ['Públic', 'Qualsevol persona que trobi la publicació.']], 38),
+          p('Comprova la llista de persones amb accés abans d’enviar un fitxer. Una persona que el rep en pot fer una còpia i compartir-la més endavant.'),
+          repte('Tria amb qui comparteixes', 'Quina foto enviaries i amb quin accés? Explica com les dues decisions permeten mostrar la maqueta i alhora protegir el company.')],
+        [passos('Tria la foto en què només es veu la maqueta.', 'Tria entre «Només jo», «Grup de classe» i «Públic» per enviar-la a la classe.')]),
+      apartat('compte', 'Com protegim el compte?',
+        'Tria una **contrasenya llarga i diferent** per a cada servei. Mantén-la en privat i tanca la sessió quan acabis en un dispositiu compartit.',
+        [p('Amb l’ajuda d’una persona adulta, revisa quines opcions de seguretat ofereix el compte. Si tens l’opció d’activar la verificació en dos passos, hauràs de confirmar l’entrada amb una segona comprovació.')],
+        [passos('Mantén la contrasenya en privat.', 'Troba l’opció de tancar la sessió a l’ordinador de classe.')]),
+    ],
+    ampliacio: repte('I si volem ensenyar-la a una altra classe?', 'La classe vol compartir la foto amb un altre grup de l’escola. Proposa com ampliar l’accés només a les persones que la necessiten. Explica què revisaríeu a la imatge i al fitxer compartit abans d’enviar-lo.'),
+  });
+
+  fitxa({
+    code: 'M147', id: 'per-que-canvia-la-lluna', title: 'Per què no veiem sempre igual la Lluna?', theme: 'Fases i eclipsis',
+    description: 'Fes servir un model del Sol, la Terra i la Lluna per explicar les fases i els eclipsis.',
+    intro: 'En Biel veu la Lluna com un cercle gairebé complet. Dies més tard, només en veu una part clara. Vol saber què ha canviat.',
+    curriculum: [['terra', 'fases', 'Relaciona les fases lunars amb les posicions del Sol, la Terra i la Lluna i distingeix les fases dels eclipsis.']],
+    sources: [
+      ['NASA · Les fases de la Lluna', 'https://science.nasa.gov/moon/moon-phases/'],
+      ['NASA · Com es produeixen els eclipsis', 'https://science.nasa.gov/eclipses/geometry/'],
+    ],
+    apartats: [
+      apartat('llum-lluna', 'D’on ve la llum de la Lluna?',
+        'La Lluna **reflecteix** llum del Sol. Habitualment, el Sol n’il·lumina una meitat. Des de la Terra veiem una part diferent d’aquesta meitat a mesura que la Lluna gira al nostre voltant.',
+        [p('En un model d’aula, una llanterna quieta fa de Sol i una pilota blanca fa de Lluna. Situa la pilota en llocs on li arribi la llum. Des del lloc de la Terra, observa quina part il·luminada veus en cada posició.')],
+        [passos('Identifica què fa de Sol i què fa de Lluna.', 'Canvia de lloc la pilota.', 'Digues quina part queda encarada a la llanterna.')]),
+      apartat('fases', 'Quina part il·luminada veiem des de la Terra?',
+        'Una **fase** és l’aspecte de la Lluna vist des de la Terra. La porció clara augmenta de la Lluna nova a la plena i, després, disminueix.',
+        [taula(['Fase', 'Què es veu des de la Terra?'], [['Quart minvant', 'En veiem il·luminada mitja cara i la porció clara disminueix.'], ['Lluna plena', 'En veiem il·luminada gairebé tota la cara.'], ['Lluna nova', 'Gairebé tota la cara visible és fosca.'], ['Quart creixent', 'En veiem il·luminada mitja cara i la porció clara augmenta.']], 35),
+          repte('Ordena les quatre fases', 'Comença per Lluna nova i ordena les quatre fases de la taula. Explica com distingiries els dos quarts mirant si la porció clara creix o minva els dies següents.')],
+        [passos('Troba la fase en què veiem gairebé tota la cara clara.', 'Digues si la porció clara creix o minva durant els dies després de la Lluna plena.')]),
+      apartat('eclipsis', 'Quan es produeix un eclipsi?',
+        'En un **eclipsi solar**, la Lluna passa entre la Terra i el Sol i la seva ombra cau sobre una part de la Terra. En un **eclipsi lunar**, la Lluna entra a l’ombra de la Terra.',
+        [p('L’òrbita de la Lluna està una mica inclinada. En moltes llunes plenes la Lluna passa per damunt o per davall de l’ombra terrestre. Per això podem veure una Lluna plena sense que hi hagi un eclipsi.')],
+        [passos('En un eclipsi lunar, digues quin cos fa l’ombra.', 'Amb les targetes Sol, Terra i Lluna, posa la Terra al mig per representar-lo.')]),
+    ],
+    ampliacio: repte('Dues llunes plenes diferents', 'En el model A, la Lluna plena entra a l’ombra de la Terra. En el model B, la Lluna plena passa per damunt de l’ombra. Dibuixa els dos casos. Indica on hi ha l’eclipsi i explica què canvia entre el model A i el B.'),
+  });
 }

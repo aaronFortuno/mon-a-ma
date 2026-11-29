@@ -1,5 +1,10 @@
 # Historial de versions
 
+## 0.1.116 · 29 de novembre de 2026
+
+- Publica M145–M147 en esborrany, sobre calor i materials, privacitat digital i fases de la Lluna.
+- Ofereix les tres fitxes en Suport, Base i Ampliació i les vincula al mapa de cicle mitjà.
+
 ## 0.1.115 · 29 de novembre de 2026
 
 - Publica M143 i M144 en esborrany, sobre l’orientació amb brúixola i la interpretació de restes del paleolític.
