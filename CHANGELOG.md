@@ -1,5 +1,10 @@
 # Historial de versions
 
+## 0.1.106 · 29 de novembre de 2026
+
+- Incorpora 2 figures i 3 làmines de M134, amb variants Pla i Atles.
+- Marca les il·lustracions de M134 com a pendents de validar al mapa de cicle mitjà.
+
 ## 0.1.105 · 29 de novembre de 2026
 
 - Incorpora 4 figures i 6 làmines de M132–M133, amb variants Pla i Atles.

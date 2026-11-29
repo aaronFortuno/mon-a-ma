@@ -329,6 +329,54 @@ window.variantsMaterials ??= {};
     intro: 'En un cas inventat, la classe troba una regadora de metall en un armari de l’escola. Es pregunten si és la mateixa que es feia servir a l’hort fa molts anys.',
     curriculum: [['passat', 'contrast', 'Classifica i contrasta fonts materials, escrites i orals per explicar un aspecte de la història propera.']],
     sources: [['Arxiu Nacional de Catalunya · Les fonts de la història', 'https://anc.gencat.cat/ca/aprendre/dossiers-didactics/les-fonts-de-la-historia']],
+    coverFigure: "les-tres-pistes-de-la-regadora",
+    figureStyles: [
+      {"id":"pla","label":"Pla","description":"Llegeix tres tipus de font del mateix cas."},
+      {"id":"atles","label":"Atles","description":"Observa de prop la regadora i contrasta les tres pistes."},
+    ],
+    figures: [
+      {
+        "id": "les-tres-pistes-de-la-regadora",
+        "section": "pistes",
+        "name": "Les tres pistes de la regadora",
+        "width": 100,
+        "position": "center",
+        "wrap": false,
+        "anchor": "lead",
+        "variants": {
+          "pla": {
+            "src": "illustracions/m134/les-tres-pistes-de-la-regadora-pla.png",
+            "thumbnail": "illustracions/m134/miniatures/les-tres-pistes-de-la-regadora-pla.jpg",
+            "alt": "Tres targetes de fonts d’un cas fictici. A mostra l’ansa i el capçal d’una regadora metàl·lica de data desconeguda. B reprodueix un document de 1978 sobre una regadora a l’hort de l’escola. C transcriu un record sobre una regadora de metall, recollit el 2025.",
+            "caption": "Què pots observar a la regadora A? Busca què explica el document B i què recorda el testimoni C.",
+            "credit": "Món a mà · Dibuix original i fonts creades per a aquest cas escolar fictici."
+          },
+          "atles": {
+            "src": "illustracions/m134/les-tres-pistes-de-la-regadora-atles.png",
+            "thumbnail": "illustracions/m134/miniatures/les-tres-pistes-de-la-regadora-atles.jpg",
+            "alt": "Vista realista en tres quarts de la regadora metàl·lica del cas fictici, amb un detall ampliat dels forats del capçal. Al costat hi ha el document de 1978 i la transcripció del testimoni recollit el 2025.",
+            "caption": "Observa el capçal de la regadora. Quines pistes de la peça pots relacionar amb el document i el testimoni?",
+            "credit": "Món a mà · Model tridimensional original. La peça, el document i el testimoni formen part del cas fictici."
+          }
+        },
+        "ratio": 2280 / 1460
+      },
+      {
+        "id": "el-que-sabem-i-el-que-falta",
+        "section": "contrast",
+        "name": "El que sabem i el que falta",
+        "width": 100,
+        "position": "center",
+        "wrap": false,
+        "anchor": "lead",
+        "src": "illustracions/m134/el-que-sabem-i-el-que-falta.png",
+        "thumbnail": "illustracions/m134/miniatures/el-que-sabem-i-el-que-falta.jpg",
+        "alt": "Activitat amb dues afirmacions. Per a la primera, sobre una regadora a l’hort el 1978, es pot marcar la font A, B o C. Per a la segona, sobre la identitat de la regadora A, hi ha una línia per indicar quina prova caldria trobar.",
+        "caption": "Marca la font que dona suport a la primera afirmació. Després, proposa una prova que ajudaria a comprovar si és la mateixa regadora.",
+        "credit": "Món a mà · Activitat original sobre les fonts del cas escolar fictici.",
+        "ratio": 2280 / 1410
+      },
+    ],
     apartats: [
       apartat('pistes', 'Tres fonts, tres maneres de saber',
         'Una **font històrica** ens pot donar informació sobre el passat. En aquest cas tenim un objecte (A), un document escrit (B) i un testimoni oral (C).',
