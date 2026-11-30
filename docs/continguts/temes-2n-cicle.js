@@ -1242,6 +1242,62 @@ window.variantsMaterials ??= {};
     description: 'Mesura la temperatura i compara com es refreda l’aigua amb una funda de roba i sense.',
     intro: 'L’Aina vol saber si una funda de roba ajuda a mantenir l’aigua tèbia. La classe prepara dues tasses i apunta la temperatura en tres moments.',
     curriculum: [['materia', 'registre-calor', 'Mesura temperatures i compara com un material aïllant modifica la transferència de calor en una prova amb condicions comparables.']],
+    coverFigure: "dues-tasses-mateixa-prova",
+    figureStyles: [
+      {
+        "id": "pla",
+        "label": "Pla",
+        "description": "Compara el nivell, la punta dels termòmetres i la funda."
+      },
+      {
+        "id": "atles",
+        "label": "Atles",
+        "description": "Relaciona la tassa B amb el detall de la roba i la lectura inicial."
+      }
+    ],
+    figures: [
+      {
+        "id": "dues-tasses-mateixa-prova",
+        "section": "tasses",
+        "name": "Dues tasses, la mateixa prova",
+        "width": 100,
+        "position": "center",
+        "wrap": false,
+        "anchor": "lead",
+        "ratio": 1.6285714285714286,
+        "variants": {
+          "pla": {
+            "src": "illustracions/m145/dues-tasses-mateixa-prova-pla.png",
+            "thumbnail": "illustracions/m145/miniatures/dues-tasses-mateixa-prova-pla.jpg",
+            "alt": "Tall lateral de dues tasses iguals amb la mateixa quantitat d’aigua. Els dos termòmetres tenen la punta submergida. Només B té una funda al lateral.",
+            "caption": "Assenyala què canvia entre A i B i localitza dues coses que es mantenen iguals.",
+            "credit": "Món a mà · Tall original de la prova d’aula."
+          },
+          "atles": {
+            "src": "illustracions/m145/dues-tasses-mateixa-prova-atles.png",
+            "thumbnail": "illustracions/m145/miniatures/dues-tasses-mateixa-prova-atles.jpg",
+            "alt": "Dues tasses obertes sobre la mateixa taula, A sense funda i B amb funda. El detall de B mostra la funda lateral, la boca lliure i la lectura inicial de 36 °C.",
+            "caption": "Localitza el retall a la taula i llegeix la temperatura inicial. Quina part de la tassa deixa lliure la funda?",
+            "credit": "Món a mà · Maqueta tridimensional original d’una prova amb aigua tèbia."
+          }
+        }
+      },
+      {
+        "id": "tres-mesures-de-temperatura",
+        "section": "registre-calor",
+        "name": "Tres mesures de temperatura",
+        "width": 100,
+        "position": "center",
+        "wrap": false,
+        "anchor": "lead",
+        "ratio": 1.6285714285714286,
+        "src": "illustracions/m145/tres-mesures-de-temperatura.png",
+        "thumbnail": "illustracions/m145/miniatures/tres-mesures-de-temperatura.jpg",
+        "alt": "Gràfic per a 0, 5 i 10 minuts. A registra 36, 31 i 27 °C. B registra 36, 33 i 30 °C. Les dues sèries comencen al mateix punt.",
+        "caption": "Segueix els cercles d’A i els quadrats de B. Calcula quant ha baixat la temperatura de cada tassa al cap de 10 minuts.",
+        "credit": "Món a mà · Gràfic original amb les dades imaginades de la fitxa."
+      }
+    ],
     apartats: [
       apartat('calor', 'Què passa quan l’aigua es refreda?',
         'Quan l’aigua és més calenta que l’aire de la classe, transfereix **calor** cap a l’entorn. La seva **temperatura** baixa i es va acostant a la de l’aire.',
@@ -1269,6 +1325,62 @@ window.variantsMaterials ??= {};
     sources: [
       ['APDCAT · Difusió d’imatges de menors als centres educatius', 'https://apdcat.gencat.cat/web/.content/04-actualitat/noticies/documents/DifusioImatgesMenors.pdf'],
       ['Agència de Ciberseguretat de Catalunya · Contrasenyes segures', 'https://ciberseguretat.gencat.cat/ca/ciutadania/privacitat-dades/contrasenyes-segures'],
+    ],
+    coverFigure: "quina-foto-del-pont",
+    figureStyles: [
+      {
+        "id": "pla",
+        "label": "Pla",
+        "description": "Comprova quins elements queden dins o fora dels dos requadres."
+      },
+      {
+        "id": "atles",
+        "label": "Atles",
+        "description": "Examina la foto i els retalls de la cara i el full."
+      }
+    ],
+    figures: [
+      {
+        "id": "quina-foto-del-pont",
+        "section": "foto",
+        "name": "Quina foto del pont?",
+        "width": 100,
+        "position": "center",
+        "wrap": false,
+        "anchor": "lead",
+        "ratio": 1.6285714285714286,
+        "variants": {
+          "pla": {
+            "src": "illustracions/m146/quina-foto-del-pont-pla.png",
+            "thumbnail": "illustracions/m146/miniatures/quina-foto-del-pont-pla.jpg",
+            "alt": "Dos enquadraments de la mateixa maqueta. El primer inclou una cara i un full retolat Nom i cognom. El segon deixa aquests elements fora.",
+            "caption": "Compara els requadres. Assenyala què et permetria reconèixer algú.",
+            "credit": "Món a mà · Esquema original d’una situació fictícia."
+          },
+          "atles": {
+            "src": "illustracions/m146/quina-foto-del-pont-atles.png",
+            "thumbnail": "illustracions/m146/miniatures/quina-foto-del-pont-atles.jpg",
+            "alt": "Dues vistes de la mateixa maqueta feta amb llistons. La foto A inclou una cara fictícia i un full. Les ampliacions mostren els dos marges d’A. La foto B mostra el pont amb una paret buida al fons.",
+            "caption": "Busca els dos retalls dins de la foto A. Tria quina foto faries servir per mostrar el pont amb menys dades personals.",
+            "credit": "Món a mà · Maqueta i personatge fictici originals. Orientació d’APDCAT."
+          }
+        }
+      },
+      {
+        "id": "qui-te-acces-a-la-foto",
+        "section": "public",
+        "name": "Qui té accés a la foto?",
+        "width": 100,
+        "position": "center",
+        "wrap": false,
+        "anchor": "lead",
+        "ratio": 1.6521739130434783,
+        "src": "illustracions/m146/qui-te-acces-a-la-foto.png",
+        "thumbnail": "illustracions/m146/miniatures/qui-te-acces-a-la-foto.jpg",
+        "alt": "La mateixa foto es comparteix amb una sola persona, un grup tancat de classe o el públic. Les formes obertes i tancades diferencien els tres casos.",
+        "caption": "Tria el nivell d’accés que permet mostrar el pont al grup de classe i explica per què.",
+        "credit": "Món a mà · Activitat original amb tres situacions fictícies."
+      }
     ],
     apartats: [
       apartat('foto', 'Què es veu al voltant de la maqueta?',
@@ -1298,6 +1410,62 @@ window.variantsMaterials ??= {};
       ['NASA · Les fases de la Lluna', 'https://science.nasa.gov/moon/moon-phases/'],
       ['NASA · Com es produeixen els eclipsis', 'https://science.nasa.gov/eclipses/geometry/'],
     ],
+    coverFigure: "quatre-posicions-quatre-fases",
+    figureStyles: [
+      {
+        "id": "pla",
+        "label": "Pla",
+        "description": "Segueix les posicions de l’òrbita i les lletres de les fases."
+      },
+      {
+        "id": "atles",
+        "label": "Atles",
+        "description": "Compara la meitat il·luminada de les esferes amb la vista des de la Terra."
+      }
+    ],
+    figures: [
+      {
+        "id": "quatre-posicions-quatre-fases",
+        "section": "fases",
+        "name": "Quatre posicions i quatre fases",
+        "width": 100,
+        "position": "center",
+        "wrap": false,
+        "anchor": "lead",
+        "ratio": 1.425,
+        "variants": {
+          "pla": {
+            "src": "illustracions/m147/quatre-posicions-quatre-fases-pla.png",
+            "thumbnail": "illustracions/m147/miniatures/quatre-posicions-quatre-fases-pla.jpg",
+            "alt": "Vista des de sobre del pol nord de la Terra, amb el Sol a l’esquerra. A és la lluna nova, B el quart creixent, C la lluna plena i D el quart minvant. Una franja separada mostra les quatre fases vistes des de la Terra.",
+            "caption": "Segueix les fletxes i emparella cada posició amb la lletra de la fase corresponent.",
+            "credit": "Món a mà · Diagrama original amb mides i distàncies simplificades. Referència de fases: NASA Science."
+          },
+          "atles": {
+            "src": "illustracions/m147/quatre-posicions-quatre-fases-atles.png",
+            "thumbnail": "illustracions/m147/miniatures/quatre-posicions-quatre-fases-atles.jpg",
+            "alt": "La Terra i quatre posicions de la Lluna es mostren com a esferes amb relleu i textura. En cada posició, la meitat encarada al Sol és la que rep llum. A sota hi ha els discos vistos des de la Terra.",
+            "caption": "Tria un quart i compara quin costat s’il·lumina a la planta i quin costat es veu clar des de la Terra.",
+            "credit": "Món a mà · Il·lustració original. Referència de fases: NASA Science."
+          }
+        }
+      },
+      {
+        "id": "quan-lombra-fa-un-eclipsi",
+        "section": "eclipsis",
+        "name": "Quan l’ombra fa un eclipsi",
+        "width": 100,
+        "position": "center",
+        "wrap": false,
+        "anchor": "lead",
+        "ratio": 1.52,
+        "src": "illustracions/m147/quan-lombra-fa-un-eclipsi.png",
+        "thumbnail": "illustracions/m147/miniatures/quan-lombra-fa-un-eclipsi.jpg",
+        "alt": "Tres vistes de costat: l’ombra de la Lluna arriba a la Terra en l’eclipsi de Sol, la Lluna entra a l’ombra terrestre en l’eclipsi de Lluna i la Lluna passa per damunt de l’ombra en una fase plena sense eclipsi.",
+        "caption": "Assenyala quin cos fa l’ombra en cada eclipsi. Explica per què la tercera Lluna plena queda fora de l’ombra.",
+        "credit": "Món a mà · Diagrama original amb la inclinació exagerada. Referència de geometria dels eclipsis: NASA Science."
+      }
+    ],
     apartats: [
       apartat('llum-lluna', 'D’on ve la llum de la Lluna?',
         'La Lluna **reflecteix** llum del Sol. Habitualment, el Sol n’il·lumina una meitat. Des de la Terra veiem una part diferent d’aquesta meitat a mesura que la Lluna gira al nostre voltant.',
@@ -1322,6 +1490,62 @@ window.variantsMaterials ??= {};
     intro: 'La classe compara tres viles amb la mateixa superfície. Una té estació de tren, una altra està envoltada de camps i la tercera s’estén per un pendent.',
     curriculum: [['reptes', 'comptar-poblacio', 'Compara la població de territoris amb la mateixa superfície, interpreta la densitat i explora relacions amb el relleu, els transports i els serveis.']],
     sources: [['Idescat · Indicadors demogràfics i de territori. Metodologia', 'https://idescat.cat/pub/?id=inddt&lang=es&m=m']],
+    coverFigure: "tres-viles-mateixa-superficie",
+    figureStyles: [
+      {
+        "id": "pla",
+        "label": "Pla",
+        "description": "Compara tres àrees de la mateixa superfície i localitza l’estació."
+      },
+      {
+        "id": "atles",
+        "label": "Atles",
+        "description": "Observa el relleu i segueix les vies i les carreteres."
+      }
+    ],
+    figures: [
+      {
+        "id": "tres-viles-mateixa-superficie",
+        "section": "comptar-poblacio",
+        "name": "Tres viles amb la mateixa superfície",
+        "width": 100,
+        "position": "center",
+        "wrap": false,
+        "anchor": "lead",
+        "ratio": 1.52,
+        "variants": {
+          "pla": {
+            "src": "illustracions/m148/tres-viles-mateixa-superficie-pla.png",
+            "thumbnail": "illustracions/m148/miniatures/tres-viles-mateixa-superficie-pla.jpg",
+            "alt": "Tres àrees iguals de 10 km². La Vila del Riu, amb estació i centre de salut, té 3.600 habitants. La Vila del Pla, amb carretera i camps, en té 1.600. La Vila de la Serra, amb pendent i carretera amb revolts, en té 400.",
+            "caption": "Fes servir l’escala i localitza l’estació. Què pots comparar si totes tres àrees fan 10 km²?",
+            "credit": "Món a mà · Cartografia original de tres llocs i poblacions inventats."
+          },
+          "atles": {
+            "src": "illustracions/m148/tres-viles-mateixa-superficie-atles.png",
+            "thumbnail": "illustracions/m148/miniatures/tres-viles-mateixa-superficie-atles.jpg",
+            "alt": "Les mateixes tres àrees en volum. A la primera es veuen el riu, les vies i l’estació. La segona mostra camps en terreny poc inclinat. A la tercera, la carretera gira per un vessant.",
+            "caption": "Segueix el traçat de les vies i el de la carretera amb revolts. Explica quines pistes donen el relleu i els serveis.",
+            "credit": "Món a mà · Il·lustració en relleu original a partir de la geometria del Pla."
+          }
+        }
+      },
+      {
+        "id": "cada-quadrat-quatre-cents-habitants",
+        "section": "factors",
+        "name": "Cada quadrat, quatre-cents habitants",
+        "width": 100,
+        "position": "center",
+        "wrap": false,
+        "anchor": "lead",
+        "ratio": 1.6285714285714286,
+        "src": "illustracions/m148/cada-quadrat-quatre-cents-habitants.png",
+        "thumbnail": "illustracions/m148/miniatures/cada-quadrat-quatre-cents-habitants.jpg",
+        "alt": "Files de nou, quatre i un quadrat per a la Vila del Riu, la Vila del Pla i la Vila de la Serra. Cada quadrat val 400 habitants i cada àrea fa 10 km².",
+        "caption": "Comprova el recompte de cada vila i explica per què caldria fixar-se en la superfície si les àrees fossin diferents.",
+        "credit": "Món a mà · Pictograma original amb dades fictícies. Referència de densitat de població: Idescat."
+      }
+    ],
     apartats: [
       apartat('comptar-poblacio', 'Quanta gent hi viu?',
         'Els **habitants** són les persones que viuen en un lloc. Si els territoris ocupen la mateixa superfície, podem comparar directament quants habitants hi ha en cadascun.',
@@ -1350,6 +1574,62 @@ window.variantsMaterials ??= {};
       ['ecosocial', 'impacte', 'Compara maneres de fer un trajecte curt i explica un efecte de substituir un viatge en cotxe de combustió per un desplaçament a peu.'],
     ],
     sources: [['Servei Català de Trànsit · Situacions d’aprenentatge sobre mobilitat', 'https://transit.gencat.cat/web/.content/Edums/Documents/recursos_didactics/formadors/situacions-aprenentatge/06-SituacionsAprenentatge.pdf']],
+    coverFigure: "dos-camins-fins-a-lescola",
+    figureStyles: [
+      {
+        "id": "pla",
+        "label": "Pla",
+        "description": "Segueix els dos camins i localitza els passos i les escales."
+      },
+      {
+        "id": "atles",
+        "label": "Atles",
+        "description": "Observa què cal comprovar abans de travessar a cada lloc."
+      }
+    ],
+    figures: [
+      {
+        "id": "dos-camins-fins-a-lescola",
+        "section": "camins",
+        "name": "Dos camins fins a l’escola",
+        "width": 100,
+        "position": "center",
+        "wrap": false,
+        "anchor": "lead",
+        "ratio": 1.6056338028169015,
+        "variants": {
+          "pla": {
+            "src": "illustracions/m149/dos-camins-fins-a-lescola-pla.png",
+            "thumbnail": "illustracions/m149/miniatures/dos-camins-fins-a-lescola-pla.jpg",
+            "alt": "Plànol fictici amb la plaça i l’escola com a punts comuns. El Camí A fa 650 m i té vorera contínua, cap graó i un pas amb semàfor. El Camí B fa 480 m i té escales i un pas sense semàfor.",
+            "caption": "Segueix tots dos camins i digues quin permet evitar les escales i què cal vigilar en travessar.",
+            "credit": "Món a mà · Plànol esquemàtic original d’un barri fictici."
+          },
+          "atles": {
+            "src": "illustracions/m149/dos-camins-fins-a-lescola-atles.png",
+            "thumbnail": "illustracions/m149/miniatures/dos-camins-fins-a-lescola-atles.jpg",
+            "alt": "El mateix plànol amb tres detalls numerats. A l’1, un adult i dos infants esperen a la vorera davant del pas amb semàfor. El 2 mostra un pas sense semàfor i el 3 un tram d’escales.",
+            "caption": "Vincula cadascun dels tres detalls amb el seu punt al mapa. Compara l’accessibilitat dels dos recorreguts.",
+            "credit": "Món a mà · Reconstrucció original d’encreuaments ficticis. Orientació del Servei Català de Trànsit."
+          }
+        }
+      },
+      {
+        "id": "canviar-un-trajecte-fins-a-lescola",
+        "section": "impacte",
+        "name": "Canviar un trajecte fins a l’escola",
+        "width": 100,
+        "position": "center",
+        "wrap": false,
+        "anchor": "lead",
+        "ratio": 1.6285714285714286,
+        "src": "illustracions/m149/canviar-un-trajecte-fins-a-lescola.png",
+        "thumbnail": "illustracions/m149/miniatures/canviar-un-trajecte-fins-a-lescola.jpg",
+        "alt": "Vuit trajectes ficticis, cinc a peu i tres amb cotxe de combustió. A la segona filera, una targeta passa del cotxe a l’opció a peu. Hi ha dos espais per als nous recomptes.",
+        "caption": "Recompta els trajectes i explica què comprovaries del Camí A abans de fer-lo en grup.",
+        "credit": "Món a mà · Activitat original amb trajectes inventats."
+      }
+    ],
     apartats: [
       apartat('camins', 'Què trobem a cada camí?',
         'Per triar un camí, mirem la **vorera**, els **punts per travessar** i els obstacles que poden dificultar el pas. També podem comparar la distància.',

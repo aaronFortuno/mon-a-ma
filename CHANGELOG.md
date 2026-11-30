@@ -1,5 +1,10 @@
 # Historial de versions
 
+## 0.1.125 · 30 de novembre de 2026
+
+- Incorpora 10 figures i 15 làmines de l’M145 a l’M149, amb variants Pla i Atles.
+- Marca les il·lustracions d’aquestes cinc fitxes com a pendents de validar al mapa de cicle mitjà.
+
 ## 0.1.124 · 30 de novembre de 2026
 
 - Publica M163 i M164 en esborrany, sobre els poblats ibers i els rols de gènere als anuncis.
