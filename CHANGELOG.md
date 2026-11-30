@@ -1,5 +1,10 @@
 # Historial de versions
 
+## 0.1.128 · 30 de novembre de 2026
+
+- Incorpora les il·lustracions de M093–M097, amb versions Pla i Atles i figures compartides.
+- El mapa de cicle superior mostra les cinc fitxes amb il·lustracions pendents de validar.
+
 ## 0.1.127 · 30 de novembre de 2026
 
 - Publica M168 i M169 en esborrany, sobre celebracions i observacions amb microscopi.

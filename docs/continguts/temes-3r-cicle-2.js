@@ -2294,7 +2294,26 @@ window.variantsMaterials ??= {};
     'Si separes la història en edats pots orientar-te millor, però una data escrita al llibre no transforma tots els llocs alhora.', {
       descripcio: 'Ordena les etapes històriques i interpreta què expliquen i què simplifiquen els seus límits.',
       curriculum: [['passat', 'convencions', 'Relaciona les edats amb processos històrics i reconeix els límits de la periodització.']],
-      fonts: [museuHistoria, fontsHistoriques],
+      fonts: [museuHistoria, fontsHistoriques, ["The Metropolitan Museum of Art · Primeres tauletes de Mesopotàmia meridional","https://www.metmuseum.org/art/collection/search/327385"], ["British Museum · Primers testimonis d’escriptura i ossos oraculars, p. 42–43","https://www.britishmuseum.org/sites/default/files/2020-11/British_Museum_Magazine_Autumn2020_reducedsize.pdf"]],
+      coverFigure: 'etapes-amb-limits-convencionals',
+      figures: [
+        {
+          id: 'etapes-amb-limits-convencionals', section: 'edats', name: "Etapes amb límits convencionals", ratio: 2280 / 1260,
+          width: 100, position: 'center', wrap: false, anchor: 'lead',
+          src: 'illustracions/m093/etapes-amb-limits-convencionals.png', thumbnail: 'illustracions/m093/miniatures/etapes-amb-limits-convencionals.jpg',
+          alt: "Dues vistes de la cronologia europea convencional. La primera situa la prehistòria i l’edat antiga. La segona amplia el tram de l’edat mitjana, moderna i contemporània.",
+          caption: "La fletxa de la prehistòria indica un tram obert. Compara les dues escales i localitza els límits tramats del 476, 1492 i 1789.",
+          credit: "Món a mà · Cronologia europea convencional. Testimonis primerencs d’escriptura segons The Metropolitan Museum of Art.",
+        },
+        {
+          id: 'una-transicio-en-dos-llocs', section: 'convencions', name: "Una transició en dos llocs", ratio: 2280 / 1280,
+          width: 100, position: 'center', wrap: false, anchor: 'lead',
+          src: 'illustracions/m093/una-transicio-en-dos-llocs.png', thumbnail: 'illustracions/m093/miniatures/una-transicio-en-dos-llocs.jpg',
+          alt: "Dos eixos amb la mateixa escala mostren tauletes protocuneïformes de Mesopotàmia cap al 3300 aC i ossos oraculars d’Anyang cap al 1200 aC.",
+          caption: "Les dues dates corresponen a testimonis conservats d’escriptura. Assenyala la diferència en un eix que manté intervals de 500 anys.",
+          credit: "Món a mà · The Metropolitan Museum of Art i British Museum.",
+        },
+      ],
       apartats: [
         apartat('edats', 'Cinc noms per orientar-nos',
           'La **periodització** agrupa el passat en etapes. En una convenció habitual a Europa fem servir prehistòria, edat antiga, edat mitjana, edat moderna i edat contemporània.',
@@ -2318,7 +2337,40 @@ window.variantsMaterials ??= {};
     'En un retrat de cort, el monarca ocupa el centre i l’envolten símbols de poder. Com comprovem si podia prendre decisions tot sol?', {
       descripcio: 'Introdueix l’absolutisme i investiga la diferència entre mostrar poder i exercir-lo.',
       curriculum: [['passat', 'poder', 'Interpreta l’absolutisme a partir de les institucions i de les fonts de representació.']],
-      fonts: [museuHistoria, ['Palau de Versalles · Lluís XIV', 'https://en.chateauversailles.fr/discover/history/great-characters/louis-xiv']],
+      fonts: [museuHistoria, ['Palau de Versalles · Lluís XIV', 'https://en.chateauversailles.fr/discover/history/great-characters/louis-xiv'], ["Museu del Louvre · Rigaud, retrat de Lluís XIV, INV 7492","https://collections.louvre.fr/ark:/53355/cl010066115"]],
+      coverFigure: 'com-es-representa-el-poder',
+      figures: [
+        {
+          id: 'una-decisio-i-els-seus-intermediaris', section: 'poder', name: "Una decisió i els seus intermediaris", ratio: 2280 / 1330,
+          width: 100, position: 'center', wrap: false, anchor: 'lead',
+          src: 'illustracions/m094/una-decisio-i-els-seus-intermediaris.png', thumbnail: 'illustracions/m094/miniatures/una-decisio-i-els-seus-intermediaris.jpg',
+          alt: "Una contribució passa del monarca al consell i els ministres, als oficials del territori i al registre local.",
+          caption: "Exemple esquemàtic. Segueix qui rep la decisió i escriu una condició, un acord o una exempció que en pugui afectar l’aplicació.",
+          credit: "Dibuix didàctic original de Món a mà.",
+        },
+        {
+          id: 'com-es-representa-el-poder', section: 'imatge', name: "Com es representa el poder?", ratio: 2280 / 1330,
+          width: 100, position: 'center', wrap: false, anchor: 'lead',
+          variants: {
+            pla: {
+              src: 'illustracions/m094/com-es-representa-el-poder-pla.png', thumbnail: 'illustracions/m094/miniatures/com-es-representa-el-poder-pla.jpg',
+              alt: "Dibuix simplificat del retrat de Lluís XIV amb números a la postura, el ceptre i el cortinatge.",
+              caption: "Dibuix a partir del retrat de Rigaud. Busca les tres pistes a la reproducció de l’obra.",
+              credit: "Món a mà · Adaptació gràfica del retrat de Hyacinthe Rigaud, 1701, Louvre INV 7492.",
+            },
+            atles: {
+              src: 'illustracions/m094/com-es-representa-el-poder-atles.png', thumbnail: 'illustracions/m094/miniatures/com-es-representa-el-poder-atles.jpg',
+              alt: "Retrat de Lluís XIV en vestit de coronació. Un quadre de línia discontínua situa el detall ampliat de la mà i el ceptre.",
+              caption: "Observa el ceptre al retrat i al detall ampliat. Els marcs, la fletxa i els rètols s’han afegit per a la lectura.",
+              credit: "Hyacinthe Rigaud, Lluís XIV en vestit de coronació, 1701, Museu del Louvre, INV 7492. Reproducció de domini públic via Wikimedia Commons. Retall i rètols de Món a mà.",
+            },
+          },
+        },
+      ],
+      figureStyles: [
+        { id: 'pla', label: 'Pla', description: "Localitza la postura, un atribut i el cortinatge en el dibuix simplificat." },
+        { id: 'atles', label: 'Atles', description: "Busca les mateixes pistes al retrat i mira de prop la mà amb el ceptre." },
+      ],
       apartats: [
         apartat('poder', 'Intentar concentrar les decisions',
           'L’**absolutisme** va ser una forma de govern en què el monarca intentava concentrar bona part del poder en la corona.',
@@ -2338,7 +2390,49 @@ window.variantsMaterials ??= {};
       curriculum: [['passat', 'treball', 'Relaciona els canvis industrials amb la feina, la ciutat i les condicions de vida.']],
       fonts: [
         ['Museu d’Història de Catalunya · Vapor i nació', 'https://www.mhcat.cat/exposicions/la_memoria_d_un_pais/vapor_i_nacio'],
-        ['Museu d’Història de Catalunya · Els anys elèctrics', 'https://www.mhcat.cat/exposicions/la_memoria_d_un_pais/esbossos/nova_expo_permanent_on_line/els_anys_electrics'],
+        ['Museu d’Història de Catalunya · Els anys elèctrics', 'https://www.mhcat.cat/exposicions/la_memoria_d_un_pais/esbossos/nova_expo_permanent_on_line/els_anys_electrics'], ["MNACTEC · El vapor i la transmissió de la màquina tèxtil","https://procestextil.mnactec.cat/el-vapor/"], ["MNACTEC · Les politges i la corretja","https://procestextil.mnactec.cat/les-politges-i-la-corretja/"], ["MNACTEC · Terrassa i el vapor Aymerich, Amat i Jover","https://procestextil.mnactec.cat/terrassa-i-el-vapor-aymerich-amat-i-jover/"]],
+      coverFigure: 'una-maquina-i-lenergia-que-la-fa-moure',
+      figures: [
+        {
+          id: 'una-maquina-i-lenergia-que-la-fa-moure', section: 'energia', name: "Una màquina i l’energia que la fa moure", ratio: 2280 / 1350,
+          width: 100, position: 'center', wrap: false, anchor: 'lead',
+          variants: {
+            pla: {
+              src: 'illustracions/m095/una-maquina-i-lenergia-que-la-fa-moure-pla.png', thumbnail: 'illustracions/m095/miniatures/una-maquina-i-lenergia-que-la-fa-moure-pla.jpg',
+              alt: "Tall d’una caldera on l’aigua es converteix en vapor. El vapor mou un pistó i la roda transmet el gir al teler mitjançant eixos i corretges.",
+              caption: "Segueix el vapor pel traç discontinu. Al pistó comença el moviment mecànic que arriba al teler.",
+              credit: "Món a mà · Exemple de transmissió d’un vapor tèxtil segons el MNACTEC.",
+            },
+            atles: {
+              src: 'illustracions/m095/una-maquina-i-lenergia-que-la-fa-moure-atles.png', thumbnail: 'illustracions/m095/miniatures/una-maquina-i-lenergia-que-la-fa-moure-atles.jpg',
+              alt: "Vista obliqua d’un teler mecànic. Tres marques identifiquen l’eix de dalt, la corretja i la politja que mou el teler.",
+              caption: "Reconstrucció de la nau. La màquina de vapor, en una altra sala, mou l’eix superior. Fixa’t com el gir arriba al teler.",
+              credit: "Món a mà · Reconstrucció fictícia generada i retolada en edició. Referència patrimonial del MNACTEC.",
+            },
+          },
+        },
+        {
+          id: 'taller-i-fabrica-vistos-des-de-la-feina', section: 'treball', name: "Taller i fàbrica vistos des de la feina", ratio: 2280 / 1290,
+          width: 100, position: 'center', wrap: false, anchor: 'lead',
+          variants: {
+            pla: {
+              src: 'illustracions/m095/taller-i-fabrica-vistos-des-de-la-feina-pla.png', thumbnail: 'illustracions/m095/miniatures/taller-i-fabrica-vistos-des-de-la-feina-pla.jpg',
+              alt: "Dues plantes comparen fil, teler manual i roba al taller amb fileres de telers i un passadís de materials a la nau.",
+              caption: "En tots dos espais s’hi teixeix. Busca on se situen els materials, quants llocs de treball hi ha i per on es passa.",
+              credit: "Món a mà · Plantes didàctiques segons el context del patrimoni tèxtil.",
+            },
+            atles: {
+              src: 'illustracions/m095/taller-i-fabrica-vistos-des-de-la-feina-atles.png', thumbnail: 'illustracions/m095/miniatures/taller-i-fabrica-vistos-des-de-la-feina-atles.jpg',
+              alt: "Dues reconstruccions. En un taller, el teixidor mou la llançadora. A la fàbrica, diverses persones atenen telers en fila i passen materials pel passadís.",
+              caption: "Compara la mateixa feina en dos espais imaginaris. Busca el teixit, les mans i el pas de materials.",
+              credit: "Món a mà · Reconstrucció fictícia generada i retolada en edició. Referència patrimonial del MNACTEC.",
+            },
+          },
+        },
+      ],
+      figureStyles: [
+        { id: 'pla', label: 'Pla', description: "Segueix la caldera, el gir de la roda i les corretges, o l’ordre de les feines a la planta." },
+        { id: 'atles', label: 'Atles', description: "Busca la politja que mou el teler i observa qui fa cada feina i com hi arriben els materials." },
       ],
       apartats: [
         apartat('energia', 'Aigua, vapor i electricitat',
@@ -2359,7 +2453,39 @@ window.variantsMaterials ??= {};
       curriculum: [['passat', 'comparacio', 'Compara canvis i continuïtats en les xarxes comercials i de comunicació.']],
       fonts: [
         museuHistoria,
-        ['Library of Congress · La invenció del telègraf', 'https://www.loc.gov/collections/samuel-morse-papers/articles-and-essays/invention-of-the-telegraph/'],
+        ['Library of Congress · La invenció del telègraf', 'https://www.loc.gov/collections/samuel-morse-papers/articles-and-essays/invention-of-the-telegraph/'], ["Smithsonian · Premses manuals de fusta","https://www.si.edu/spotlight/printing-presses/wooden-presses"], ["Smithsonian · Clau telegràfica Morse–Vail, CC0 1.0","https://www.si.edu/object/nmah_1096762"]],
+      coverFigure: 'impremta-i-telegraf-dues-accions-distintes',
+      figures: [
+        {
+          id: 'com-es-mou-un-objecte-i-com-es-mou-un-missatge', section: 'comerc', name: "Com es mou un objecte i com es mou un missatge?", ratio: 2280 / 1310,
+          width: 100, position: 'center', wrap: false, anchor: 'lead',
+          src: 'illustracions/m096/com-es-mou-un-objecte-i-com-es-mou-un-missatge.png', thumbnail: 'illustracions/m096/miniatures/com-es-mou-un-objecte-i-com-es-mou-un-missatge.jpg',
+          alt: "Entre les ciutats A i B, una ruta porta una caixa de diaris amb tren. Una altra envia l’avís pel telègraf.",
+          caption: "Segueix les dues rutes entre els mateixos llocs. A l’estació receptora, l’avís es pot escriure de nou a partir del senyal.",
+          credit: "Dibuix didàctic original de Món a mà.",
+        },
+        {
+          id: 'impremta-i-telegraf-dues-accions-distintes', section: 'missatges', name: "Impremta i telègraf, dues accions distintes", ratio: 2280 / 1290,
+          width: 100, position: 'center', wrap: false, anchor: 'lead',
+          variants: {
+            pla: {
+              src: 'illustracions/m096/impremta-i-telegraf-dues-accions-distintes-pla.png', thumbnail: 'illustracions/m096/miniatures/impremta-i-telegraf-dues-accions-distintes-pla.jpg',
+              alt: "Una premsa baixa sobre un full per repetir una impressió. Una clau telegràfica envia polsos pel cable fins al receptor.",
+              caption: "La premsa repeteix la impressió amb fulls nous. El telègraf envia el senyal entre dos punts connectats.",
+              credit: "Món a mà · Esquemes segons les col·leccions del Smithsonian i la Library of Congress.",
+            },
+            atles: {
+              src: 'illustracions/m096/impremta-i-telegraf-dues-accions-distintes-atles.png', thumbnail: 'illustracions/m096/miniatures/impremta-i-telegraf-dues-accions-distintes-atles.jpg',
+              alt: "Fotografies de detall d’una premsa amb el plat que pressiona i d’una clau telegràfica amb polsador.",
+              caption: "Detall d’una rèplica de premsa i d’una clau Morse–Vail conservada. Els rètols identifiquen què permet fer cada peça.",
+              credit: "International Printing Museum, fotografia de rèplica (CC0 1.0). National Museum of American History, Smithsonian, clau Morse–Vail, nmah_1096762 (CC0 1.0). Retalls i rètols de Món a mà.",
+            },
+          },
+        },
+      ],
+      figureStyles: [
+        { id: 'pla', label: 'Pla', description: "Distingeix el pas que produeix còpies del pas que envia un senyal." },
+        { id: 'atles', label: 'Atles', description: "Identifica el plat que pressiona el full i el polsador d’una clau telegràfica conservada." },
       ],
       apartats: [
         apartat('comerc', 'Com circulen els productes?',
@@ -2387,6 +2513,39 @@ window.variantsMaterials ??= {};
         ['indagacio', 'proves', 'Comprova prediccions amb casos de control i ajusta una regla a partir dels resultats.'],
       ],
       fonts: [sabersCicleSuperior, ['Microsoft MakeCode · Sensor d’humitat del sòl amb micro:bit', 'https://makecode.microbit.org/projects/soil-moisture']],
+      coverFigure: 'que-detecta-un-sensor-i-que-fa-el-reg',
+      figures: [
+        {
+          id: 'que-detecta-un-sensor-i-que-fa-el-reg', section: 'prototip', name: "Què detecta un sensor i què fa el reg?", ratio: 2280 / 1300,
+          width: 100, position: 'center', wrap: false, anchor: 'lead',
+          variants: {
+            pla: {
+              src: 'illustracions/m097/que-detecta-un-sensor-i-que-fa-el-reg-pla.png', thumbnail: 'illustracions/m097/miniatures/que-detecta-un-sensor-i-que-fa-el-reg-pla.jpg',
+              alt: "Tall d’un test amb un sensor al sòl. Una lectura inferior a 40 encén el senyal Rega. A partir de 40 el senyal Atura és apagat.",
+              caption: "Segueix la dada del sòl. La lectura ha de ser inferior a 40 perquè s’encengui el senyal de reg de la maqueta.",
+              credit: "Món a mà · Esquema funcional segons la regla i l’escala inventades de la fitxa.",
+            },
+            atles: {
+              src: 'illustracions/m097/que-detecta-un-sensor-i-que-fa-el-reg-atles.png', thumbnail: 'illustracions/m097/miniatures/que-detecta-un-sensor-i-que-fa-el-reg-atles.jpg',
+              alt: "Maqueta sobre una taula amb una sonda al test, una targeta de regla, un llum i una regadora manual. La lectura de 39 encén el senyal.",
+              caption: "Reconstrucció amb una lectura d’exemple de 39. La llum representa l’ordre de reg. La regadora es fa servir a mà.",
+              credit: "Món a mà · Model tridimensional de la maqueta i rètols afegits.",
+            },
+          },
+        },
+        {
+          id: 'la-mateixa-regla-en-dos-estats-de-la-terra', section: 'proves', name: "La mateixa regla en dos estats de la terra", ratio: 2280 / 1340,
+          width: 100, position: 'center', wrap: false, anchor: 'lead',
+          src: 'illustracions/m097/la-mateixa-regla-en-dos-estats-de-la-terra.png', thumbnail: 'illustracions/m097/miniatures/la-mateixa-regla-en-dos-estats-de-la-terra.jpg',
+          alt: "Dos testos donen les lectures 20 i 58, amb espai per anotar predicció i observació. La sèrie inferior mostra Rega amb 39 i Atura amb 40 i 41.",
+          caption: "Anota la predicció i el senyal observat amb 20 i 58. Comprova quan canvia amb 39, 40 i 41.",
+          credit: "Món a mà · Valors inventats i regla de la fitxa.",
+        },
+      ],
+      figureStyles: [
+        { id: 'pla', label: 'Pla', description: "Segueix el camí de la lectura i decideix quin senyal correspon a cada valor." },
+        { id: 'atles', label: 'Atles', description: "Localitza la sonda, la targeta de regla i el llum de sortida a la maqueta sobretaula." },
+      ],
       apartats: [
         apartat('necessitat', 'Què necessita el planter?',
           'Comença per definir la **necessitat** i dos criteris d’èxit. El model ha d’avisar per regar amb terra seca i ha d’aturar el reg quan la humitat és suficient.',
