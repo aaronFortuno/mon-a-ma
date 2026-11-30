@@ -1,5 +1,10 @@
 # Historial de versions
 
+## 0.1.124 · 30 de novembre de 2026
+
+- Publica M163 i M164 en esborrany, sobre els poblats ibers i els rols de gènere als anuncis.
+- Vincula les fitxes al mapa de cicle mitjà i incorpora al repositori els cinc encàrrecs d’il·lustració de M160–M164.
+
 ## 0.1.123 · 30 de novembre de 2026
 
 - Publica M160–M162 en esborrany, sobre seqüències, nutrició de les plantes i el cicle urbà de l’aigua.

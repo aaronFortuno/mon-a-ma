@@ -1704,4 +1704,57 @@ window.variantsMaterials ??= {};
     ],
     ampliacio: repte('Canvia un lloc de captació', 'Un altre municipi capta aigua d’un pou i també la tracta abans de distribuir-la. Dibuixa els dos camins fins a l’aixeta i explica què tenen en comú i on comença cadascun.'),
   });
+
+  fitxa({
+    code: 'M163', id: 'un-poblat-iber-i-els-seus-intercanvis', title: 'Qui vivia als poblats ibers i amb qui comerciava?', theme: 'Ibers, poblats i comerç',
+    description: 'Llegeix restes d’Ullastret i segueix la pista d’un fragment de ceràmica grega trobat al jaciment.',
+    intro: 'Fa més de dos mil anys, el Puig de Sant Andreu d’Ullastret formava part d’una ciutat dels indigets, un poble iber. Les restes permeten investigar com hi vivien i quins objectes els arribaven de fora.',
+    curriculum: [['passat', 'intercanvi', 'Interpreta restes d’un poblat iber, relaciona els espais amb activitats quotidianes i distingeix troballa, origen i recorregut d’un objecte d’intercanvi.']],
+    sources: [
+      ['Museu d’Arqueologia de Catalunya · Jaciment d’Ullastret', 'https://www.mac.cat/ca/Visita-ns-Portada/Ullastret-Portada-Seu/jaciment-ullastret'],
+      ['Patrimoni Cultural · Ullastret 3D', 'https://patrimoni.gencat.cat/ca/histories/ullastret-3d-caminar-una-ciutat-iberica-de-fa-2000-anys'],
+      ['Iberia Graeca · Registre CIG 6355', 'https://bd.iberiagraeca.net/fichas/6355'],
+    ],
+    apartats: [
+      apartat('poblat', 'Com s’organitzava la ciutat?',
+        'A Ullastret hi havia una **muralla** amb portes, carrers a l’interior i espais on es feien feines diferents. Les restes ajuden a situar-los.',
+        [taula(['Lloc', 'Què hi podien fer?'], [['A · Porta principal', 'Entrar i sortir de la ciutat.'], ['B · Carrer interior', 'Circular entre els edificis.'], ['C · Sitja', 'Guardar cereal en un dipòsit excavat a terra.']], 43),
+          p('Les sitges servien per conservar part del cereal que es collia. El gra es podia desar com a reserva o destinar a l’intercanvi.')],
+        [passos('Assenyala on entraria algú que ve de fora.', 'Digues per on es desplaçaria entre les cases.', 'Troba on es podia guardar cereal.')]),
+      apartat('copa', 'Què se sap d’aquest tros de copa?',
+        'Al Puig de Sant Andreu s’ha trobat un fragment de la **vora d’una copa grega**. La fitxa arqueològica situa la fabricació a l’**Àtica**, la regió d’Atenes.',
+        [p('El registre CIG 6355 data el fragment aproximadament entre el 400 i el 375 aC. Podem distingir el lloc on es va fabricar, a l’Àtica, i el lloc on s’ha trobat, a Ullastret.')],
+        [passos('La copa es va fabricar a l’Àtica.', 'El fragment s’ha trobat a Ullastret.', 'Digues quin dels dos llocs indica on es va fer la copa.')]),
+      apartat('intercanvi', 'Quina pista tenim del comerç?',
+        'En aquella època, **Empúries** era una ciutat grega de la costa propera. Els contactes amb el món grec permetien que arribessin objectes a la ciutat ibèrica.',
+        [p('El fragment de copa és una pista del moviment d’objectes entre territoris. Per saber per quins llocs o per quines mans va passar aquesta copa caldrien altres proves.'),
+          repte('De la troballa a l’intercanvi', 'Anota on es va fabricar la copa i on se n’ha trobat el fragment. Compara els dos llocs i explica què ens diu la troballa sobre els objectes que arribaven a Ullastret.')],
+        [passos('Busca els dos llocs relacionats amb la copa.', 'Digues què et fa pensar que l’objecte es va moure d’un lloc a l’altre.')]),
+    ],
+    ampliacio: repte('Dues peces, dues procedències', 'Imagina que trobem una gerra feta en un taller de la zona i una copa grega arribada de fora. Explica què indica cada peça sobre els llocs on es fabricaven els objectes. Quina prova buscaries per saber qui va portar la copa fins a Ullastret?'),
+  });
+
+  fitxa({
+    code: 'M164', id: 'qui-fa-que-als-anuncis', title: 'Qui surt fent què als anuncis?', theme: 'Publicitat i rols de gènere',
+    description: 'Compara qui fa cada acció en dos anuncis i crea una versió que convidi tothom a jugar.',
+    intro: 'Dos anuncis inventats mostren el mateix joc de construir ponts. Hi surten l’Aina i la Nora, que són nenes, i en Biel i en Nil, que són nens. En cada anunci fan accions diferents.',
+    curriculum: [['reptes', 'comparar-anuncis', 'Identifica rols i estereotips de gènere en missatges publicitaris, compara accions observables i proposa un anunci amb un altre repartiment.']],
+    sources: [['Consell de l’Audiovisual de Catalunya · EduCAC i gènere als mitjans', 'https://www.cac.cat/educac']],
+    apartats: [
+      apartat('anunci-a', 'Qui fa cada acció a l’anunci A?',
+        'Quan mirem un anunci, ens podem fixar en **què fa cada personatge**. Primer descrivim les accions que hi veiem.',
+        [p('A l’anunci A, en Biel i en Nil construeixen el pont. L’Aina i la Nora miren com el construeixen.')],
+        [passos('Digues qui construeix el pont.', 'Digues qui mira.')]),
+      apartat('comparar-anuncis', 'Què canvia a l’anunci B?',
+        'Un **estereotip de gènere** és una idea que es repeteix sobre quines coses se suposa que ha de fer una persona pel seu gènere. En un anunci podem mirar com s’han repartit les tasques.',
+        [taula(['Personatge', 'Anunci A', 'Anunci B'], [['Aina', 'Mira.', 'Encaixa peces.'], ['Nora', 'Mira.', 'Prova el pont amb una figureta.'], ['Biel', 'Construeix el pont.', 'Passa una peça.'], ['Nil', 'Construeix el pont.', 'Sosté la base.']], 33),
+          p('A l’anunci A, les nenes fan només de públic. Si aquesta escena es repetís sovint, podria fer pensar que construir toca sempre als nens. A l’anunci B, totes les criatures participen en la construcció o en la prova.')],
+        [passos('A l’anunci A, l’Aina mira. A l’anunci B, encaixa peces.', 'Digues quina acció fa la Nora a l’anunci B.')]),
+      apartat('canviar-rols', 'Com podríem fer un altre anunci?',
+        'Podem repartir les tasques de moltes maneres. Quan fem el nostre anunci, podem mostrar que qualsevol criatura pot aprendre a construir i participar en el joc.',
+        [repte('Redibuixa l’anunci', 'Fes un altre cartell per al joc de construir ponts. Reparteix les quatre accions d’encaixar, provar, passar una peça i sostenir. Dibuixa un gest que permeti reconèixer cada acció i escriu una frase que convidi tothom a jugar.')],
+        [passos('Tria qui encaixa les peces i qui prova el pont.', 'Dibuixa què fan les altres dues criatures.', 'Escriu una frase per convidar a jugar.')]),
+    ],
+    ampliacio: repte('Canvia l’activitat, conserva el criteri', 'Imagina un anunci d’un joc per fer experiments. Dibuixa dues accions que voldries mostrar i tria qui les fa. Demana a una parella que t’expliqui com ha identificat cada acció a la teva imatge.'),
+  });
 }
