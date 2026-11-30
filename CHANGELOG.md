@@ -1,5 +1,10 @@
 # Historial de versions
 
+## 0.1.123 · 30 de novembre de 2026
+
+- Publica M160–M162 en esborrany, sobre seqüències, nutrició de les plantes i el cicle urbà de l’aigua.
+- Ofereix les tres fitxes en Suport, Base i Ampliació i les vincula al mapa de cicle mitjà.
+
 ## 0.1.122 · 29 de novembre de 2026
 
 - Publica M158 i M159 en esborrany, sobre el recorregut dels aliments i els acords de pati.
