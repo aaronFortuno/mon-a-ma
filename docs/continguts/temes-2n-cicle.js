@@ -1655,6 +1655,62 @@ window.variantsMaterials ??= {};
     intro: 'A prop de l’escola, un colom camina per la vorera, una sargantana passa pel mur, una formiga obrera creua el terra i un cargol avança al costat d’una fulla.',
     curriculum: [['vida', 'agrupar', 'Classifica animals de l’entorn a partir de trets observables, explicita el criteri i relaciona alguns trets amb el moviment.']],
     sources: [['Museu de Ciències Naturals de Barcelona · Criteris de classificació dels vertebrats', 'https://edunat.museuciencies.cat/activitat/ens-mirem-la-barreja/']],
+    coverFigure: "quatre-animals-en-detall",
+    figureStyles: [
+      {
+        "id": "pla",
+        "label": "Pla",
+        "description": "Compara quatre perfils i els trets que permeten agrupar-los."
+      },
+      {
+        "id": "atles",
+        "label": "Atles",
+        "description": "Identifica al conjunt les potes de la formiga i el peu del cargol."
+      }
+    ],
+    figures: [
+      {
+        "id": "quatre-animals-en-detall",
+        "section": "observar",
+        "name": "Quatre animals en detall",
+        "width": 100,
+        "position": "center",
+        "wrap": false,
+        "anchor": "lead",
+        "ratio": 1.52,
+        "variants": {
+          "pla": {
+            "src": "illustracions/m150/quatre-animals-en-detall-pla.png",
+            "thumbnail": "illustracions/m150/miniatures/quatre-animals-en-detall-pla.jpg",
+            "alt": "Quatre animals identificats amb A, B, C i D. El colom té dues potes; la sargantana, quatre; la formiga obrera, sis. Del cargol es veuen la closca i el peu ample.",
+            "caption": "Assenyala dos trets visibles de cada animal i compara el nombre de potes.",
+            "credit": "Món a mà · Perfils didàctics originals."
+          },
+          "atles": {
+            "src": "illustracions/m150/quatre-animals-en-detall-atles.png",
+            "thumbnail": "illustracions/m150/miniatures/quatre-animals-en-detall-atles.jpg",
+            "alt": "Il·lustracions naturalistes a escales diferents del colom, la sargantana, la formiga obrera i el cargol. Dos retalls mostren les potes que surten del tòrax de la formiga i el peu del cargol.",
+            "caption": "Busca al dibuix de conjunt cada retall. Compta les potes que surten del tòrax de la formiga i ressegueix el peu del cargol.",
+            "credit": "Món a mà · Dibuixos originals d’observació, amb ampliacions."
+          }
+        }
+      },
+      {
+        "id": "dos-criteris-quatre-targetes",
+        "section": "agrupar",
+        "name": "Dos criteris, quatre targetes",
+        "width": 100,
+        "position": "center",
+        "wrap": false,
+        "anchor": "lead",
+        "ratio": 1.4615384615384615,
+        "src": "illustracions/m150/dos-criteris-quatre-targetes.png",
+        "thumbnail": "illustracions/m150/miniatures/dos-criteris-quatre-targetes.jpg",
+        "alt": "Quatre targetes del colom, la sargantana, la formiga obrera i el cargol. A sota hi ha quatre espais per al nombre de potes i dos per agrupar per ales visibles.",
+        "caption": "Retalla les quatre targetes i fes les dues agrupacions. Explica quan una targeta canvia de grup.",
+        "credit": "Món a mà · Activitat retallable original."
+      }
+    ],
     apartats: [
       apartat('observar', 'Què podem observar del seu cos?',
         'Un **tret observable** és una característica que podem descriure fent servir allò que veiem. Podem comptar potes o fixar-nos en les ales, les plomes o la closca.',
@@ -1680,6 +1736,62 @@ window.variantsMaterials ??= {};
     intro: 'En Biel té tres gots. Un conté aigua i sorra, el segon aigua i oli, i el tercer aigua amb sal dissolta. Vol recuperar un material de cada got.',
     curriculum: [['materia', 'metodes', 'Distingeix mescles homogènies i heterogènies i tria una tècnica de separació segons la mida dels grans, la formació de capes o l’evaporació.']],
     sources: [['Royal Society of Chemistry · Separació de sorra i sal per filtració i evaporació', 'https://edu.rsc.org/experiments/separating-sand-and-salt-by-filtering-and-evaporation/386.article']],
+    coverFigure: "tres-gots-tres-mescles",
+    figureStyles: [
+      {
+        "id": "pla",
+        "label": "Pla",
+        "description": "Compara els tres talls dels gots."
+      },
+      {
+        "id": "atles",
+        "label": "Atles",
+        "description": "Examina de prop el sediment, la frontera entre capes i la dissolució."
+      }
+    ],
+    figures: [
+      {
+        "id": "tres-gots-tres-mescles",
+        "section": "mescles",
+        "name": "Tres gots, tres mescles",
+        "width": 100,
+        "position": "center",
+        "wrap": false,
+        "anchor": "lead",
+        "ratio": 1.6402877697841727,
+        "variants": {
+          "pla": {
+            "src": "illustracions/m151/tres-gots-tres-mescles-pla.png",
+            "thumbnail": "illustracions/m151/miniatures/tres-gots-tres-mescles-pla.jpg",
+            "alt": "Tres talls dels gots. Al got A la sorra queda al fons. Al B l’oli forma una capa damunt de l’aigua. Al C la sal està dissolta i l’aspecte és uniforme.",
+            "caption": "Relaciona A, B i C amb el sediment, les dues capes i la dissolució.",
+            "credit": "Món a mà · Talls i rètols originals."
+          },
+          "atles": {
+            "src": "illustracions/m151/tres-gots-tres-mescles-atles.png",
+            "thumbnail": "illustracions/m151/miniatures/tres-gots-tres-mescles-atles.jpg",
+            "alt": "Tres gots transparents sobre la mateixa taula. Tres retalls mostren la sorra al fons d’A, la frontera entre l’oli i l’aigua de B i la dissolució transparent de C.",
+            "caption": "Troba l’origen de cada retall al got i digues quins components pots distingir a simple vista.",
+            "credit": "Món a mà · Maqueta tridimensional original."
+          }
+        }
+      },
+      {
+        "id": "tres-maneres-de-separar-mescles",
+        "section": "metodes",
+        "name": "Tres maneres de separar mescles",
+        "width": 100,
+        "position": "center",
+        "wrap": false,
+        "anchor": "lead",
+        "ratio": 1.6285714285714286,
+        "src": "illustracions/m151/tres-maneres-de-separar-mescles.png",
+        "thumbnail": "illustracions/m151/miniatures/tres-maneres-de-separar-mescles.jpg",
+        "alt": "La filtració reté la sorra al paper i deixa passar aigua. La decantació traspassa part de la capa d’oli i deixa aigua al primer got. Amb l’evaporació, el mateix plat acaba amb cristalls de sal.",
+        "caption": "Segueix els recipients i identifica quin material es recupera en cada cas.",
+        "credit": "Món a mà · Esquemes originals. Referència de filtració i evaporació: Royal Society of Chemistry."
+      }
+    ],
     apartats: [
       apartat('mescles', 'Què veiem quan barregem materials?',
         'En una **mescla heterogènia** podem distingir parts diferents. Una **mescla homogènia** té el mateix aspecte i la mateixa composició a tot arreu.',
@@ -1707,6 +1819,62 @@ window.variantsMaterials ??= {};
     sources: [
       ['U.S. Geological Survey · Sediments transportats per l’aigua', 'https://www.usgs.gov/water-science-school/science/sediment-and-suspended-sediment'],
       ['U.S. Geological Survey · Erosió dels marges i vegetació', 'https://pubs.usgs.gov/sir/2021/5025/sir20215025.pdf'],
+    ],
+    coverFigure: "del-marge-a-la-vora",
+    figureStyles: [
+      {
+        "id": "pla",
+        "label": "Pla",
+        "description": "Segueix el corrent i localitza els tres punts del riu."
+      },
+      {
+        "id": "atles",
+        "label": "Atles",
+        "description": "Compara l’arrel i el banc de sorra en el mateix enquadrament abans i després."
+      }
+    ],
+    figures: [
+      {
+        "id": "del-marge-a-la-vora",
+        "section": "recorregut-sediments",
+        "name": "Del marge a la vora",
+        "width": 100,
+        "position": "center",
+        "wrap": false,
+        "anchor": "lead",
+        "ratio": 1.5724137931034483,
+        "variants": {
+          "pla": {
+            "src": "illustracions/m152/del-marge-a-la-vora-pla.png",
+            "thumbnail": "illustracions/m152/miniatures/del-marge-a-la-vora-pla.jpg",
+            "alt": "Riu fictici amb fletxes de corrent i tres punts. A marca un marge amb terra despresa i una arrel visible. B marca un tram amb aigua tèrbola i partícules. C indica una acumulació de sorra a la vora.",
+            "caption": "Segueix el corrent i descriu què li passa al sediment en cadascun dels tres punts.",
+            "credit": "Món a mà · Plànol original d’un riu fictici. Referència de sediments: USGS."
+          },
+          "atles": {
+            "src": "illustracions/m152/del-marge-a-la-vora-atles.png",
+            "thumbnail": "illustracions/m152/miniatures/del-marge-a-la-vora-atles.jpg",
+            "alt": "El mateix riu i els punts A, B i C. Hi ha vistes abans i després del marge amb l’arbre i l’arrel, i de la vora amb joncs on creix l’acumulació de sorra.",
+            "caption": "Troba les referències fixes als quatre detalls i digues quina diferència observes abans i després.",
+            "credit": "Món a mà · Il·lustració original d’un paisatge inventat."
+          }
+        }
+      },
+      {
+        "id": "dues-safates-amb-la-mateixa-pluja",
+        "section": "safates",
+        "name": "Dues safates amb la mateixa pluja",
+        "width": 100,
+        "position": "center",
+        "wrap": false,
+        "anchor": "lead",
+        "ratio": 1.5833333333333333,
+        "src": "illustracions/m152/dues-safates-amb-la-mateixa-pluja.png",
+        "thumbnail": "illustracions/m152/miniatures/dues-safates-amb-la-mateixa-pluja.jpg",
+        "alt": "Dos talls de safates de la mateixa mida, amb el mateix pendent, aigua i terra. A té vegetació amb arrels i B presenta sòl descobert. Els gots són iguals i hi ha espai per anotar el sediment de cadascun.",
+        "caption": "Assenyala la condició que canvia. Mesura el sediment als dos gots després del mateix temps de repòs.",
+        "credit": "Món a mà · Esquema original de la prova d’aula. Referència: USGS."
+      }
     ],
     apartats: [
       apartat('marge', 'Com pot canviar el marge?',
@@ -1736,6 +1904,62 @@ window.variantsMaterials ??= {};
       ['Museu Arqueològic de Banyoles · Restes recuperades en l’excavació', 'https://www.museusdebanyoles.cat/arqueologic/el-museu/el-museu/Peca-destacada/ID/1153'],
       ['Museu d’Arqueologia de Catalunya · Eines de pedra i primers metalls', 'https://www.mac.cat/ca/Descobreix-Portada/Arqueoblog-Portada/Llistat-Arqueoblog/museu-endins/2022_04_06_grans-lamines'],
     ],
+    coverFigure: "tres-troballes-de-la-draga",
+    figureStyles: [
+      {
+        "id": "pla",
+        "label": "Pla",
+        "description": "Identifica els grans, la fusta i els fragments d’os."
+      },
+      {
+        "id": "atles",
+        "label": "Atles",
+        "description": "Examina la textura i la forma als retalls de les recreacions."
+      }
+    ],
+    figures: [
+      {
+        "id": "tres-troballes-de-la-draga",
+        "section": "proves-draga",
+        "name": "Tres troballes de la Draga",
+        "width": 100,
+        "position": "center",
+        "wrap": false,
+        "anchor": "lead",
+        "ratio": 1.6056338028169015,
+        "variants": {
+          "pla": {
+            "src": "illustracions/m153/tres-troballes-de-la-draga-pla.png",
+            "thumbnail": "illustracions/m153/miniatures/tres-troballes-de-la-draga-pla.jpg",
+            "alt": "Tres tipus de resta de la Draga, a Banyoles. A mostra grans de blat i ordi; B, pilars i fusta treballada; C, ossos d’ovelles i cabres.",
+            "caption": "Relaciona cada targeta amb conrear, construir o la presència d’animals.",
+            "credit": "Món a mà · Dibuixos originals de tipus de troballa. Museu Arqueològic de Banyoles."
+          },
+          "atles": {
+            "src": "illustracions/m153/tres-troballes-de-la-draga-atles.png",
+            "thumbnail": "illustracions/m153/miniatures/tres-troballes-de-la-draga-atles.jpg",
+            "alt": "Tres recreacions de tipus de restes. Els retalls mostren el solc dels grans, les fibres de la fusta i el perfil dels fragments d’os. Les lletres situen cada ampliació dins la imatge sencera.",
+            "caption": "Relaciona cada retall amb el conjunt i descriu una forma o textura que s’hi pugui observar.",
+            "credit": "Món a mà · Maquetes originals de tipus de troballa documentats. Museu Arqueològic de Banyoles."
+          }
+        }
+      },
+      {
+        "id": "viure-prop-dels-camps",
+        "section": "canvis-poblat",
+        "name": "Viure prop dels camps",
+        "width": 100,
+        "position": "center",
+        "wrap": false,
+        "anchor": "lead",
+        "ratio": 1.6170212765957446,
+        "src": "illustracions/m153/viure-prop-dels-camps.png",
+        "thumbnail": "illustracions/m153/miniatures/viure-prop-dels-camps.jpg",
+        "alt": "Reconstrucció possible d’un poblat amb cabanes de fusta a la vora de l’estany. Tres marques situen la sembra, la cura i la collita al mateix camp en moments diferents. Una quarta marca indica on es pot desar gra o llavor.",
+        "caption": "Ressegueix les quatre accions i explica per què es podia desar una part del gra de la collita.",
+        "credit": "Món a mà · Reconstrucció original possible d’un poblat neolític a la vora de l’estany."
+      }
+    ],
     apartats: [
       apartat('camp', 'Què vol dir conrear i criar animals?',
         'Conrear és sembrar i cuidar plantes per obtenir-ne aliments o altres materials. La **ramaderia** consisteix a criar i cuidar animals domèstics.',
@@ -1764,6 +1988,62 @@ window.variantsMaterials ??= {};
     sources: [
       ['Agència de Residus de Catalunya · Prevenció de residus', 'https://residus.gencat.cat/ca/ambits_dactuacio/prevencio/'],
       ['Agència de Residus de Catalunya · Recollida de paper i cartró', 'https://residus.gencat.cat/ca/ambits_dactuacio/recollida_selectiva/residus_municipals/paper_i_cartro/que_es_pot_lliurar_en_la_recollida_selectiva_de_paper_i_cartro/'],
+    ],
+    coverFigure: "el-que-ja-tenim-a-larmari",
+    figureStyles: [
+      {
+        "id": "pla",
+        "label": "Pla",
+        "description": "Compta els tipus de carpeta i de full."
+      },
+      {
+        "id": "atles",
+        "label": "Atles",
+        "description": "Localitza la goma trencada i gira el mateix full per veure’n les dues cares."
+      }
+    ],
+    figures: [
+      {
+        "id": "el-que-ja-tenim-a-larmari",
+        "section": "inventari",
+        "name": "El que ja tenim a l’armari",
+        "width": 100,
+        "position": "center",
+        "wrap": false,
+        "anchor": "lead",
+        "ratio": 1.6056338028169015,
+        "variants": {
+          "pla": {
+            "src": "illustracions/m154/el-que-ja-tenim-a-larmari-pla.png",
+            "thumbnail": "illustracions/m154/miniatures/el-que-ja-tenim-a-larmari-pla.jpg",
+            "alt": "Sis carpetes, quatre en bon estat i dues amb la goma trencada. Vuit fulls nets, cinc escrits per una cara i tres per les dues cares. Cada objecte té un identificador.",
+            "caption": "Compta les peces de cada grup i tria quines es poden reparar o tornar a fer servir.",
+            "credit": "Món a mà · Inventari de classe fictici. Referència: Agència de Residus de Catalunya."
+          },
+          "atles": {
+            "src": "illustracions/m154/el-que-ja-tenim-a-larmari-atles.png",
+            "thumbnail": "illustracions/m154/miniatures/el-que-ja-tenim-a-larmari-atles.jpg",
+            "alt": "Les mateixes sis carpetes i els mateixos vuit fulls sobre la taula. Dos retalls mostren la goma trencada de F5 i el davant i el darrere del full P6.",
+            "caption": "Troba F5 i P6 en el conjunt. Explica què veus que et permet decidir què en faries.",
+            "credit": "Món a mà · Recreació original d’un inventari de classe fictici."
+          }
+        }
+      },
+      {
+        "id": "comptem-els-fulls-nous",
+        "section": "seguiment",
+        "name": "Comptem els fulls nous",
+        "width": 100,
+        "position": "center",
+        "wrap": false,
+        "anchor": "lead",
+        "ratio": 1.52,
+        "src": "illustracions/m154/comptem-els-fulls-nous.png",
+        "thumbnail": "illustracions/m154/miniatures/comptem-els-fulls-nous.jpg",
+        "alt": "La classe fa dotze esborranys cada setmana. A la primera fa servir vuit fulls nous i a la segona, cinc. Cada full nou es representa amb una marca de paper.",
+        "caption": "Calcula la diferència de fulls nous i explica què convé observar la setmana següent.",
+        "credit": "Món a mà · Gràfic original amb dades imaginades. Referència de recollida de paper: Agència de Residus de Catalunya."
+      }
     ],
     apartats: [
       apartat('inventari', 'Què tenim i en quin estat està?',

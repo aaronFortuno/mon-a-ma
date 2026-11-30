@@ -1,5 +1,10 @@
 # Historial de versions
 
+## 0.1.129 · 30 de novembre de 2026
+
+- Incorpora 10 figures i 15 làmines de l’M150 a l’M154, amb variants Pla i Atles.
+- Marca les il·lustracions d’aquestes cinc fitxes com a pendents de validar al mapa de cicle mitjà.
+
 ## 0.1.128 · 30 de novembre de 2026
 
 - Incorpora les il·lustracions de M093–M097, amb versions Pla i Atles i figures compartides.
