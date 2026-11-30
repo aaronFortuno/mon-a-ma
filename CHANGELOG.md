@@ -1,5 +1,10 @@
 # Historial de versions
 
+## 0.1.130 · 30 de novembre de 2026
+
+- Publica M170–M172 en esborrany, sobre forces i prototips, el registre de la pluja i el recorregut dels senyals dels sentits.
+- Vincula les fitxes al mapa de cicle mitjà i les ofereix en Suport, Base i Ampliació.
+
 ## 0.1.129 · 30 de novembre de 2026
 
 - Incorpora 10 figures i 15 làmines de l’M150 a l’M154, amb variants Pla i Atles.

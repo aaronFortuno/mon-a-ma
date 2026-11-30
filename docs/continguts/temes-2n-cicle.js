@@ -2452,4 +2452,84 @@ window.variantsMaterials ??= {};
     ],
     ampliacio: repte('Compara dos camps de visió', 'Un dibuix mostra cinc cavitats en un punt de la làmina de suro. Un segon dibuix en mostra set en un altre punt de la mateixa làmina, amb el mateix augment. Digues què es repeteix i què canvia. Què observaries per comprovar si les cavitats també es veuen en un altre tros de suro?'),
   });
+
+  fitxa({
+    code: 'M170', id: 'empenyer-estirar-i-provar-un-carro', title: 'Què canvia quan empenyem o estirem?', theme: 'Forces i prototips',
+    description: 'Observa què fa una força i prova dues maneres de guiar un carretó que porta una càrrega.',
+    intro: 'En Roc i la Salma volen portar un tap de suro amb un carretó de joguina. Han marcat un recorregut amb cinta i volen veure què passa si el mouen d’una manera o d’una altra.',
+    curriculum: [
+      ['disseny', 'provar-carro', 'Prova dues maneres de guiar un prototip, registra si compleix els criteris acordats i proposa un canvi que es pugui tornar a provar.'],
+      ['materia', 'forces-contacte', 'Compara forces de contacte i a distància i relaciona la seva acció amb canvis de moviment o de forma.'],
+    ],
+    sources: [['NASA JPL Education · Forces i col·lisions', 'https://www.jpl.nasa.gov/edu/resources/lesson-plan/collisions-in-space/']],
+    apartats: [
+      apartat('forces-contacte', 'Què fa una empenta o una estirada?',
+        'Una **força** pot canviar com es mou un objecte o quina forma té. Quan empenyem amb la mà o estirem amb un cordill tens, fem una força per **contacte**.',
+        [p('Si el carretó està aturat, el podem posar en moviment empenyent-lo per darrere. Si ja es mou, una empenta de costat pot canviar la seva direcció. Quan premem una esponja, en canvi, veiem com es deforma.')],
+        [passos('Assenyala quin objecte es mou quan l’empenys.', 'Assenyala quin objecte canvia de forma quan el prems.')]),
+      apartat('forca-distancia', 'Es pot fer una força sense tocar?',
+        'Un **imant** pot atreure alguns objectes de metall abans de tocar-los. És un exemple de força **a distància**.',
+        [p('La mestra acosta un imant a un clip d’acer que hi ha damunt la taula. Quan l’imant és prou a prop, el clip es desplaça cap a l’imant. Fixem-nos si ja es movia quan encara es veia un espai entre tots dos.')],
+        [passos('Digues cap a on es mou el clip.', 'Assenyala l’espai que encara queda entre el clip i l’imant quan comença a moure’s.')]),
+      apartat('provar-carro', 'Quina manera de guiar el carretó funciona en aquest recorregut?',
+        'Per comparar dues solucions fem servir **el mateix carretó, la mateixa càrrega i el mateix camí**. Anotem si arriba sense sortir de la pista i sense que caigui el tap.',
+        [p('En una prova imaginada, la Salma guia el mateix carretó de dues maneres. En totes dues proves el tap es manté damunt del carretó.'),
+          taula(['Com el guia?', 'Què passa?'], [['L’empeny per darrere', 'Surt de la pista al revolt.'], ['Estira el cordill', 'Arriba sense sortir de la pista.']], 49),
+          repte('Tria com guiar el carretó', 'Quina manera ha complert les dues condicions en l’exemple? Marca on faries un canvi per guiar-lo millor i explica què conservaries igual per tornar-ho a provar.')],
+        [passos('Comprova si el tap cau en alguna prova.', 'Tria la manera que permet arribar sense sortir de la pista.', 'Digues què faries igual en una altra prova.')]),
+    ],
+    ampliacio: repte('El revolt es fa més estret', 'Dibuixa una pista amb el mateix inici i final i un revolt més estret. Proposa com repetir amb el nou camí les proves d’empènyer i estirar. Què anotaries per saber si amb aquest revolt els resultats canvien?'),
+  });
+
+  fitxa({
+    code: 'M171', id: 'una-setmana-de-pluja-i-pati', title: 'Quin temps ha fet aquesta setmana?', theme: 'Meteorologia i observació del pati',
+    description: 'Llegeix cinc mesures de pluja, passa-les a un gràfic i observa per on va l’aigua al pati.',
+    intro: 'La classe consulta cada matí les dades d’un pluviòmetre proper. Al final de la setmana compara les mesures i mira què ha passat en dues zones del pati.',
+    curriculum: [
+      ['terra', 'aigua-al-pati', 'Observa què passa amb l’aigua de pluja en dues superfícies i relaciona les diferències amb els tolls i la infiltració.'],
+      ['reptes', 'registre-setmana', 'Interpreta mesures de precipitació d’una setmana, compara dies i construeix un gràfic de barres amb una escala comuna.'],
+    ],
+    sources: [['Servei Meteorològic de Catalunya · Mesura de la precipitació', 'https://www.meteo.cat/wpweb/divulgacio/equipaments-meteorologics/estacions-meteorologiques-automatiques/funcionament-ema/mesura-de-la-precipitacio/']],
+    apartats: [
+      apartat('mesurar-pluja', 'Amb què mesurem la pluja?',
+        'El **pluviòmetre** recull pluja i permet saber quanta n’ha caigut. Indiquem la quantitat de precipitació en **mil·límetres** (mm).',
+        [p('La classe consulta el registre a les nou del matí. Cada dada indica la pluja de les 24 hores anteriors. Amb la mateixa durada, poden comparar les cinc lectures.')],
+        [passos('Digues com es diu l’instrument.', 'Busca la unitat «mm» a les dades.')]),
+      apartat('registre-setmana', 'Quin dia s’ha registrat més pluja?',
+        'En un **gràfic de barres**, cada barra representa un registre. Les barres comencen a zero i totes fan servir la mateixa escala.',
+        [taula(['Dia de lectura', 'Pluja en 24 hores'], [['Dilluns', '0 mm'], ['Dimarts', '2 mm'], ['Dimecres', '0 mm'], ['Dijous', '6 mm'], ['Divendres', '1 mm']], 49),
+          repte('Dibuixa el gràfic de la setmana', 'Fes un gràfic amb els cinc dies a sota i una escala de 0 a 6 mm al costat. Posa una barra quan la lectura sigui més gran que zero. Digues en quina lectura hi ha més pluja i quina quantitat indica.')],
+        [passos('Busca la lectura més alta entre 0, 2, 0, 6 i 1.', 'Digues a quin dia correspon.', 'Marca l’alçada de la barra en mil·límetres.')]),
+      apartat('aigua-al-pati', 'Què li passa a l’aigua quan arriba al pati?',
+        'Part de l’aigua pot entrar en un sòl que la deixa passar. Aquest procés s’anomena **infiltració**. També hi ha aigua que corre superfície avall o queda en un toll.',
+        [p('Dijous, en una zona baixa del paviment del pati s’hi forma un toll. A l’hort, l’equip veu que la terra queda humida quan l’aigua hi entra. El registre diu quanta pluja ha caigut i l’observació permet investigar què passa quan arriba a cada superfície.')],
+        [passos('Assenyala on es forma el toll.', 'Digues on entra una part de l’aigua.')]),
+    ],
+    ampliacio: repte('Una altra setmana amb el mateix total', 'Suma les cinc lectures. Imagina una altra setmana en què tota aquesta pluja cau entre dues lectures seguides. Dibuixa com es veuria el nou gràfic i explica què ens permet veure cada gràfic sobre el repartiment de la pluja.'),
+  });
+
+  fitxa({
+    code: 'M172', id: 'dels-sentits-a-la-resposta', title: 'Com sap el cos què passa al seu voltant?', theme: 'Sentits i sistema nerviós',
+    description: 'Segueix el senyal des dels ulls o les orelles fins al cervell i els músculs en un joc de classe.',
+    intro: 'Al gimnàs, la consigna del joc és aixecar una mà quan la mestra ensenya una targeta de ratlles. A la segona ronda el grup canvia la targeta per un toc de triangle.',
+    curriculum: [['vida', 'del-senyal-a-laccio', 'Relaciona estímuls, òrgans dels sentits, nervis, cervell i músculs en el recorregut d’una resposta voluntària.']],
+    sources: [['National Institute of Neurological Disorders and Stroke · Brain Basics', 'https://www.ninds.nih.gov/health-information/public-education/brain-basics']],
+    apartats: [
+      apartat('captar-estimul', 'Com ens arriba un senyal?',
+        'Un **estímul** és un canvi que podem captar amb els sentits. Els **ulls** capten la llum que arriba de la targeta i les **orelles** capten el so del triangle.',
+        [taula(['Senyal del joc', 'Què fem servir?'], [['Targeta de ratlles', 'Els ulls, per veure-la.'], ['Toc de triangle', 'Les orelles, per sentir-lo.']], 50),
+          p('En totes dues rondes, un senyal diferent ens indica que hem d’aixecar una mà.')],
+        [passos('Relaciona targeta i ulls.', 'Relaciona triangle i orelles.')]),
+      apartat('del-senyal-a-laccio', 'Quin recorregut fa el senyal dins del cos?',
+        'Els **nervis** transmeten senyals. La informació captada pels sentits arriba al **cervell**, que la interpreta.',
+        [p('Quan veu la targeta, la Jana recorda la regla del joc. El cervell envia senyals que passen per la medul·la espinal i pels nervis fins als músculs del braç. Alguns músculs es contrauen i la Jana aixeca la mà.')],
+        [passos('Comença als ulls.', 'Segueix el senyal fins al cervell.', 'Acaba als músculs del braç.')]),
+      apartat('canviar-consigna', 'Què passa si canviem la regla del joc?',
+        'Podem donar una **resposta voluntària** diferent al mateix estímul. Al joc, la resposta depèn de la consigna que hem acordat.',
+        [p('En una altra ronda, la classe acorda que quan vegi la mateixa targeta abaixarà la mà. Els ulls capten el mateix senyal, però ara el cervell el relaciona amb la nova consigna.'),
+          repte('Segueix el senyal i explica la resposta', 'Tria la ronda de la targeta o la del triangle. Dibuixa fletxes entre l’òrgan del sentit, el cervell i els músculs del braç. Escriu quin era el senyal i què fa el braç.')],
+        [passos('Tria un dels dos senyals.', 'Digues quin òrgan el capta.', 'Digues com es mou el braç.')]),
+    ],
+    ampliacio: repte('Una consigna que podem percebre de dues maneres', 'Proposa un senyal visual i un de sonor que la mestra pugui donar alhora per indicar el mateix moviment. Dibuixa per on comença cadascun dels dos recorreguts i en quin punt coincideixen abans que la mà es mogui.'),
+  });
 }
