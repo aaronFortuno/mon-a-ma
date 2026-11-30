@@ -2114,4 +2114,62 @@ window.variantsMaterials ??= {};
     ],
     ampliacio: repte('Un altre punt de la Garrotxa', 'Imagina que ara la classe escriu des de les Preses. Quin nom canviaries a la seqüència? Quins noms continuen servint per situar la nova escola? Explica en quin mapa es veuria millor la diferència.'),
   });
+
+  fitxa({
+    code: 'M168', id: 'celebracions-gestos-i-maneres-de-participar', title: 'Què celebrem i què compartim?', theme: 'Festes i diversitat cultural',
+    description: 'Compara dues celebracions i proposa una manera de compartir-les a l’aula amb diverses formes de participació.',
+    intro: 'A l’escola preparen un racó de les celebracions. La Berta hi porta un dibuix d’un cistell de castanyes. En Ravi hi porta un dibuix de les llànties que encenen a casa en una festa de tardor.',
+    curriculum: [['civica', 'participar', 'Descriu i compara tradicions culturals a partir d’exemples concrets i proposa maneres de participar en una activitat col·lectiva que respectin opcions diferents.']],
+    sources: [
+      ['Patrimoni Cultural · La Castanyada i Tots Sants', 'https://patrimoni.gencat.cat/ca/article/viu-i-celebra-el-patrimoni-festiu-de-tots-sants'],
+      ['Smithsonian National Museum of Asian Art · Diwali', 'https://asia.si.edu/whats-on/events/celebrations/diwali/'],
+    ],
+    apartats: [
+      apartat('castanyada', 'Què ens explica el cistell de castanyes?',
+        'La **Castanyada** és una tradició de tardor a Catalunya, al voltant de Tots Sants. Hi ha qui comparteix castanyes torrades, moniatos o panellets.',
+        [p('La Berta dibuixa el cistell que recorda d’una Castanyada. Explica qui hi era i què van compartir aquell dia. Una companya de classe recorda que al seu barri fan una castanyada a la plaça.')],
+        [passos('Digues quan se celebra la Castanyada.', 'Tria un aliment que es pot compartir.', 'Assenyala un lloc on algú de la fitxa la celebra.')]),
+      apartat('diwali', 'Què ens expliquen les llànties?',
+        '**Diwali** és una festa de llums que moltes comunitats celebren a la tardor. En algunes celebracions es decoren els espais amb petites llànties de fang.',
+        [p('En Ravi explica que a casa decoren l’entrada amb llums quan arriba Diwali. A la taula recollim allò que expliquen les dues criatures.'),
+          taula(['Record', 'Què hi passa?'], [['Castanyada de la Berta', 'Comparteixen castanyes torrades.'], ['Diwali d’en Ravi', 'Decoren l’entrada amb llums.']], 52),
+          p('A les dues històries hi ha persones que es reuneixen per celebrar. Els gestos que la Berta i en Ravi expliquen són diferents.')],
+        [passos('Digues amb què decoren l’entrada a casa d’en Ravi.', 'Compara aquest gest amb el que explica la Berta.')]),
+      apartat('participar', 'Com podem compartir una celebració a l’aula?',
+        'Podem escoltar les explicacions de les persones que vulguin compartir un record. Cadascú pot triar com participar.',
+        [p('Al racó de l’aula es pot parlar, portar un dibuix, preparar un rètol o escoltar. Abans de col·locar els dibuixos, la classe pregunta a la Berta i a en Ravi què volen que expliqui cadascun.'),
+          repte('Prepara un espai que convidi a participar', 'Proposa dues maneres de participar al racó. Escriu un peu per al cistell de la Berta o per a les llànties d’en Ravi on quedi clar de quin record parla.')],
+        [passos('Tria una manera de participar.', 'Completa «Aquest dibuix explica el record de…».')]),
+    ],
+    ampliacio: repte('Escolta una altra experiència', 'En Marc explica que a casa també fan la Castanyada i hi mengen moniatos. Afegeix el seu record al racó amb un peu propi. Què tenen en comú els records d’en Marc i la Berta? Quin detall els diferencia?'),
+  });
+
+  fitxa({
+    code: 'M169', id: 'descobertes-amb-el-microscopi', title: 'Com va canviar la ciència quan vam poder veure coses molt petites?', theme: 'Microscòpia i proves científiques',
+    description: 'Llegeix dues observacions històriques i aprèn quines dades ajuden a comprovar un dibuix científic.',
+    intro: 'Un tap de suro es veu a ull nu. Si en mirem una làmina molt fina amb un microscopi, hi descobrim detalls que abans se’ns escapaven. Dibuixar-los permet que altres persones els puguin estudiar.',
+    curriculum: [['indagacio', 'fonts-microscopi', 'Relaciona el microscopi amb noves observacions, llegeix dibuixos de Robert Hooke i Beatrix Potter i proposa com documentar i comprovar un detall.']],
+    sources: [
+      ['Royal Society · Micrographia i l’observació del suro', 'https://royalsociety.org/blog/2020/07/micrographia-online/'],
+      ['Royal Society · Gravat de les cèl·lules del suro', 'https://prints.royalsociety.org/products/microscopic-view-of-cells-in-a-sliver-of-cork-rs-8428'],
+      ['The Linnean Society · Beatrix Potter i l’estudi dels fongs', 'https://www.linnean.org/the-society/history-of-science/beatrix-potter-the-tale-of-the-linnean-society'],
+    ],
+    apartats: [
+      apartat('observar-petit', 'Què fa visible un microscopi?',
+        'Un **microscopi** fa que puguem veure amb més detall coses molt petites. La **mostra** és el material que examinem.',
+        [p('Amb el microscopi podem observar una part petita de la mostra. Aquesta zona és el **camp de visió**. En un dibuix podem encerclar el detall que volem explicar.')],
+        [passos('Digues què és la mostra en l’exemple del suro.', 'Assenyala quina part de la mostra miraries amb el microscopi.')]),
+      apartat('fonts-microscopi', 'Què van mirar Hooke i Potter?',
+        'Robert Hooke va estudiar el **suro** i Beatrix Potter va estudiar **fongs**. Tots dos van dibuixar detalls que observaven amb el microscopi.',
+        [taula(['Qui observa?', 'Quina pista deixa?'], [['Robert Hooke', 'Dibuixa cavitats del suro, que anomena cèl·lules.'], ['Beatrix Potter', 'Dibuixa espores de fongs i canvis que hi observa.']], 40),
+          p('Hooke va publicar el dibuix del suro a *Micrographia*, el 1665. Més de dos segles després, Potter va observar espores d’alguns fongs i va dibuixar com en sortia un filament quan germinaven.')],
+        [passos('Relaciona Hooke amb el suro.', 'Relaciona Potter amb els fongs.', 'Digues quin detall va dibuixar cadascú.')]),
+      apartat('comprovar-observacio', 'Com deixem una pista que es pugui comprovar?',
+        'Al peu del dibuix indiquem què hem mirat, quin detall assenyalem i com l’hem observat. Si coneixem l’augment, també l’anotem.',
+        [p('Una altra persona pot mirar una mostra del mateix material i comprovar si hi troba un detall semblant en més d’un punt. Pot explicar on coincideix amb el dibuix i què hi veu de diferent.'),
+          repte('Redacta un peu de dibuix', 'Imagina un dibuix d’una làmina de suro amb unes quantes cavitats encerclades. Escriu un peu que digui de quin material és la mostra, quin detall s’hi veu i amb quin instrument s’ha mirat.')],
+        [passos('Escriu «suro» com a material.', 'Escriu el detall que hi veus.', 'Afegeix el nom de l’instrument.')]),
+    ],
+    ampliacio: repte('Compara dos camps de visió', 'Un dibuix mostra cinc cavitats en un punt de la làmina de suro. Un segon dibuix en mostra set en un altre punt de la mateixa làmina, amb el mateix augment. Digues què es repeteix i què canvia. Què observaries per comprovar si les cavitats també es veuen en un altre tros de suro?'),
+  });
 }

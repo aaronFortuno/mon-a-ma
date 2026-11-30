@@ -1,5 +1,10 @@
 # Historial de versions
 
+## 0.1.127 · 30 de novembre de 2026
+
+- Publica M168 i M169 en esborrany, sobre celebracions i observacions amb microscopi.
+- Vincula les fitxes al mapa de cicle mitjà i incorpora al repositori els cinc encàrrecs d’il·lustració de M165–M169.
+
 ## 0.1.126 · 30 de novembre de 2026
 
 - Publica M165–M167 en esborrany, sobre llum i so, eines digitals i mapes d’Europa a la Garrotxa.
