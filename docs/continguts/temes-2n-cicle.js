@@ -2037,4 +2037,81 @@ window.variantsMaterials ??= {};
     ],
     ampliacio: repte('Canvia l’activitat, conserva el criteri', 'Imagina un anunci d’un joc per fer experiments. Dibuixa dues accions que voldries mostrar i tria qui les fa. Demana a una parella que t’expliqui com ha identificat cada acció a la teva imatge.'),
   });
+
+  fitxa({
+    code: 'M165', id: 'llum-i-so-davant-un-obstacle', title: 'Què els passa a la llum i al so quan troben un obstacle?', theme: 'Llum i so',
+    description: 'Relaciona ombres i ecos amb el recorregut de la llum i el so i compara dos materials que reben el mateix so.',
+    intro: 'La Júlia mou un disc de cartró davant d’una llanterna. Després escolta el mateix so en dos muntatges que només es diferencien pel material de la paret del fons.',
+    curriculum: [['materia', 'so-obstacles', 'Observa com es forma una ombra, relaciona l’eco amb la reflexió del so i compara com dues superfícies modifiquen el so que torna.']],
+    sources: [
+      ['Exploratorium · Shadow Box', 'https://annex.exploratorium.edu/xref/exhibits/shadow_box.html'],
+      ['Acoustical Society of America · So i reverberació a les aules', 'https://acoustics.org/2551-2/'],
+    ],
+    apartats: [
+      apartat('ombra-llum', 'Per què es forma una ombra?',
+        'Quan un objecte **opac** s’interposa entre una font de llum i una pantalla, tapa el pas de la llum directa. A la pantalla es veu una **ombra**.',
+        [p('El disc de cartró tapa part de la llum de la llanterna. Si el treus del recorregut, la llum il·lumina la pantalla. Un mirall fa rebotar la llum que hi arriba i la dirigeix cap a un altre lloc. Aquest rebot és una **reflexió**.')],
+        [passos('Assenyala la llanterna, el disc i la pantalla.', 'Digues on es veu l’ombra.', 'Explica què passa quan retires el disc.')]),
+      apartat('so-obstacles', 'Què pot passar quan el so arriba a una paret?',
+        'Part del so pot **reflectir-se**, és a dir, tornar des de la paret. Si el so reflectit triga prou a arribar i el sentim separat del so inicial, sentim un **eco**.',
+        [p('Imaginem dues caixes iguals i obertes per davant. L’una té el fons de fusta a la vista i l’altra el té cobert de feltre. Fem sonar un altaveu baixet des del mateix lloc i escoltem també des del mateix lloc en les dues proves.'),
+          taula(['Fons de la caixa', 'Què podem notar?'], [['Fusta llisa', 'Pot tornar més so.'], ['Fusta amb feltre', 'El feltre pot absorbir part del so i fer que en torni menys.']], 42),
+          p('El so que reflecteix el fons d’una caixa ens arriba molt de pressa. Per sentir un eco separat cal un retard més gran, com el que es pot produir davant d’una paret llunyana.')],
+        [passos('Assenyala d’on surt el so i on arriba.', 'Digues quin material pot fer que en torni menys.')]),
+      apartat('triar-material', 'Quina superfície triaries?',
+        'El material que posem en el recorregut de la llum o del so pot canviar el que veiem o el que sentim.',
+        [repte('Tria un canvi i explica’l', 'Vols fer una ombra rodona sobre una pantalla i vols que torni menys so del fons de la caixa. Tria un material per a cada cas, situa’l al muntatge i explica què esperes que passi.')],
+        [passos('Tria el disc de cartró per fer l’ombra. On el posaries?', 'Tria el feltre per reduir el so que torna. On el posaries?')]),
+    ],
+    ampliacio: repte('Dissenya una comparació del so', 'Volem comparar el feltre amb una tovallola que cobreixi la mateixa superfície. Explica com mantindries iguals el volum, la posició de l’altaveu i el lloc des d’on escoltes. Com anotaries el resultat si et costés sentir una diferència?'),
+  });
+
+  fitxa({
+    code: 'M166', id: 'l-eina-digital-de-cada-tasca', title: 'Quina eina digital ens ajuda en cada tasca?', theme: 'Eines digitals',
+    description: 'Tria eines digitals per observar un planter, ordenar-ne les dades i explicar a classe què hi ha canviat.',
+    intro: 'Un grup observa la mateixa safata del planter de l’escola el dimarts i el divendres. Volen guardar una imatge, apuntar quants brots han vist i explicar el canvi a classe.',
+    curriculum: [['digital', 'registre-planter', 'Relaciona eines digitals amb tasques d’observació, registre i comunicació, i aplica pautes per fer servir un dispositiu compartit.']],
+    apartats: [
+      apartat('tria-eina', 'Què volem fer en cada pas?',
+        'Triem l’**eina digital** segons què necessitem fer i què volem guardar o mostrar.',
+        [taula(['Eina', 'Acció del grup'], [['Càmera', 'Fa una foto de la safata.'], ['Full de càlcul', 'Col·loca el dia i el nombre de brots en una taula.'], ['Presentació', 'Mostra la foto i les dades en una diapositiva.']], 43),
+          p('El mateix dispositiu pot tenir les tres eines. La càmera permet guardar el que es veu i la taula ajuda a ordenar nombres per poder-los comparar.')],
+        [passos('Tria la càmera per fer la foto.', 'Tria el full de càlcul per apuntar les dades.', 'Tria la presentació per mostrar-les a la classe.')]),
+      apartat('registre-planter', 'Com guardem un recompte?',
+        'Una dada de recompte ha d’indicar **què hem comptat i quan**. Si volem comparar dos dies, fem el recompte a la mateixa safata i amb el mateix criteri.',
+        [p('A la safata A es veien 4 brots dimarts i 6 divendres. Al full de càlcul, el grup escriu «Dia» i «Brots visibles de la safata A» al capdamunt de dues columnes. Després anota un dia a cada fila amb el nombre que li correspon.'),
+          p('En una diapositiva poden posar la foto del divendres, escriure quan es va fer i afegir una frase que expliqui la diferència de dos brots visibles.')],
+        [passos('Apunta «Dimarts» i 4.', 'Apunta «Divendres» i 6.', 'Digues quin dia es veien més brots a la safata A.')]),
+      apartat('dispositiu-compartit', 'Com el deixem preparat per al grup següent?',
+        'Fem servir el dispositiu amb cura i acordem on es desen els fitxers. Si hem obert una sessió personal en un aparell compartit, la tanquem en acabar.',
+        [p('El grup fotografia només les plantes que necessita observar, guarda la feina a la carpeta indicada i torna el dispositiu al seu lloc.'),
+          repte('Munta l’explicació del planter', 'Ordena les accions de fer la foto, registrar els recomptes i mostrar-los. Al costat de cadascuna, escriu una eina. Esbossa la diapositiva i escriu un pas que faràs abans de tornar el dispositiu.')],
+        [passos('Dibuixa una foto i apunta el dia en què es va fer.', 'Escriu el recompte dels dos dies.', 'Digues què faràs amb el dispositiu quan acabis.')]),
+    ],
+    ampliacio: repte('Una altra safata', 'A la safata B es veien 3 brots dimarts i 7 divendres. Afegeix aquesta safata a la mateixa taula. Quin títol posaràs a cada columna perquè qui vegi la diapositiva sàpiga a quina safata pertany cada nombre?'),
+  });
+
+  fitxa({
+    code: 'M167', id: 'olot-catalunya-espanya-europa', title: 'On som a Catalunya, a Espanya i a Europa?', theme: 'Territori i mapes',
+    description: 'Situa Olot en mapes de la Garrotxa, Catalunya, Espanya i Europa i tria el mapa adequat a cada pregunta.',
+    intro: 'Una classe d’Olot vol dir d’on és a un grup que viu en un altre país. Té quatre mapes i un punt que marca el mateix lloc en cadascun.',
+    curriculum: [['cartografia', 'escales-territori', 'Localitza un municipi en mapes d’abast successiu, identifica municipi, comarca, comunitat autònoma, estat i continent i tria una vista adequada.']],
+    sources: [['Idescat · Olot, municipi de la Garrotxa', 'https://www.idescat.cat/emex/?id=171143']],
+    apartats: [
+      apartat('lloc-i-comarca', 'On situem Olot?',
+        'Olot és un **municipi** de la **Garrotxa**. Una comarca com la Garrotxa agrupa diversos municipis.',
+        [p('En un mapa de la Garrotxa, podem marcar Olot amb un punt i veure alguns municipis propers, com les Preses. El punt indica la situació de la ciutat. El terme municipal ocupa una superfície al voltant d’aquest punt.')],
+        [passos('Cerca el punt d’Olot.', 'Digues com es diu la comarca on és Olot.')]),
+      apartat('escales-territori', 'Dins de quins territoris és el mateix lloc?',
+        'A cada mapa podem assenyalar el mateix punt i veure el territori que l’envolta. Quan ampliem la zona representada, canviem de mapa i podem perdre detalls locals.',
+        [taula(['Nom', 'Què és?'], [['Olot', 'Un municipi.'], ['La Garrotxa', 'Una comarca de Catalunya.'], ['Catalunya', 'Una comunitat autònoma d’Espanya.'], ['Espanya', 'Un estat.'], ['Europa', 'El continent on és Olot.']], 40),
+          p('En un mapa de Catalunya busquem la Garrotxa. En un mapa d’Espanya situem Catalunya al nord-est de la península Ibèrica. En un mapa d’Europa podem veure on queda la península respecte del continent.')],
+        [passos('Completa «Olot és a la Garrotxa».', 'Digues en quina comunitat autònoma és la Garrotxa.', 'Busca el país i el continent on és Olot.')]),
+      apartat('triar-abast', 'Quin mapa ens ajuda en cada cas?',
+        'Un mapa de la comarca ens deixa veure municipis propers. Un mapa d’Europa ens permet situar el nostre lloc respecte de països veïns.',
+        [repte('Situa Olot per a una altra classe', 'Ordena Olot, Europa, Espanya, la Garrotxa i Catalunya des del lloc més concret fins al territori més extens. Tria un mapa per explicar a una classe de França on és Catalunya i un altre per veure què hi ha a prop d’Olot.')],
+        [passos('Tria entre un mapa de la Garrotxa i un d’Europa per veure llocs propers.', 'Tria un mapa on es vegin França i Espanya.')]),
+    ],
+    ampliacio: repte('Un altre punt de la Garrotxa', 'Imagina que ara la classe escriu des de les Preses. Quin nom canviaries a la seqüència? Quins noms continuen servint per situar la nova escola? Explica en quin mapa es veuria millor la diferència.'),
+  });
 }

@@ -1,5 +1,10 @@
 # Historial de versions
 
+## 0.1.126 · 30 de novembre de 2026
+
+- Publica M165–M167 en esborrany, sobre llum i so, eines digitals i mapes d’Europa a la Garrotxa.
+- Vincula les tres fitxes al mapa de cicle mitjà i les ofereix en Suport, Base i Ampliació.
+
 ## 0.1.125 · 30 de novembre de 2026
 
 - Incorpora 10 figures i 15 làmines de l’M145 a l’M149, amb variants Pla i Atles.
