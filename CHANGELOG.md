@@ -1,5 +1,10 @@
 # Historial de versions
 
+## 0.1.131 · 30 de novembre de 2026
+
+- Publica M173 i M174 en esborrany, sobre la ciutat romana d’Empúries i els usos de l’energia a l’escola.
+- Vincula les fitxes al mapa de cicle mitjà i incorpora els cinc encàrrecs d’il·lustració de M170–M174.
+
 ## 0.1.130 · 30 de novembre de 2026
 
 - Publica M170–M172 en esborrany, sobre forces i prototips, el registre de la pluja i el recorregut dels senyals dels sentits.

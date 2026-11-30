@@ -2532,4 +2532,60 @@ window.variantsMaterials ??= {};
     ],
     ampliacio: repte('Una consigna que podem percebre de dues maneres', 'Proposa un senyal visual i un de sonor que la mestra pugui donar alhora per indicar el mateix moviment. Dibuixa per on comença cadascun dels dos recorreguts i en quin punt coincideixen abans que la mà es mogui.'),
   });
+
+  fitxa({
+    code: 'M173', id: 'vestigis-duna-ciutat-romana', title: 'Com es vivia en una ciutat romana?', theme: 'Vida urbana i patrimoni romà',
+    description: 'Segueix un carrer d’Empúries i relaciona les restes d’una casa, del fòrum i d’uns locals amb la vida a la ciutat.',
+    intro: 'A la ciutat romana d’Empúries es conserven restes de carrers, d’edificis públics i d’habitatges. Si mirem com es relacionaven aquests llocs, podem imaginar activitats de les persones que hi vivien.',
+    curriculum: [['passat', 'tres-espais', 'Interpreta restes urbanes d’Empúries, relaciona espais domèstics, públics i comercials amb usos diferents i formula preguntes sobre qui hi vivia i hi treballava.']],
+    sources: [
+      ['Museu d’Arqueologia de Catalunya · Jaciment d’Empúries', 'https://www.mac.cat/ca/Visita-ns-Portada/Empuries-Portada-Seu/jaciment-empuries'],
+      ['Museu d’Arqueologia de Catalunya · Domus dels Mosaics', 'https://www.mac.cat/ca/Exposicions/Criptoportic'],
+    ],
+    apartats: [
+      apartat('de-carrer-a-forum', 'On portava el carrer principal?',
+        'Els carrers comunicaven diferents espais de la ciutat. A Empúries, un **carrer principal** unia l’entrada de la ciutat amb la porta sud del **fòrum**.',
+        [p('A la porta sud encara es pot veure el llindar de pedra i els encaixos de la porta. El fòrum era una plaça pública. En alguns edificis que hi donaven es reunien persones que governaven la ciutat.')],
+        [passos('Digues cap a on portava el carrer principal des de l’entrada de la ciutat.', 'Digues com s’anomena la plaça pública.')]),
+      apartat('tres-espais', 'Què s’hi podia fer, a cada lloc?',
+        'A la ciutat hi havia llocs per viure, per fer feines i per prendre decisions. Les restes ens ajuden a distingir aquests espais.',
+        [taula(['Espai', 'Un ús possible'], [['Fòrum', 'Accedir als edificis públics de la plaça.'], ['Locals al costat del fòrum', 'Fer feina en un taller o vendre-hi productes.'], ['Domus dels Mosaics', 'Viure en una casa gran amb sales de recepció.']], 46),
+          p('Al sud del fòrum s’han trobat locals alineats que es podrien haver fet servir com a tallers o botigues. En una altra zona de la ciutat es conserven mosaics que decoraven sales de la domus, una casa d’una família benestant.')],
+        [passos('Relaciona el fòrum amb la plaça pública.', 'Busca on es podia vendre un producte.', 'Digues en quin edifici es conserven mosaics de les sales de casa.')]),
+      apartat('llegir-restes', 'Què ens deixa saber una resta?',
+        'Les restes donen **pistes**. També ens deixen preguntes sobre les persones que hi vivien o hi feien feines.',
+        [p('Les peces petites d’un mosaic es diuen **tessel·les**. Un mosaic en una sala de la domus mostra com es va decorar el paviment. Per saber qui el va fer, necessitaríem altres indicis sobre la feina i les persones de l’època.'),
+          repte('Tria quina resta et pot orientar', 'Quina pista triaries per situar la porta del fòrum? Quina triaries per parlar de la decoració d’una sala? Escriu què indica cada resta i una pregunta sobre les persones que feien servir aquells espais.')],
+        [passos('Tria el llindar per situar la porta.', 'Tria el mosaic per parlar d’una sala de la casa.')]),
+    ],
+    ampliacio: repte('Què ens falta per saber qui hi vivia?', 'Imagina que una visita només pot veure la casa gran. Què podria explicar a partir del mosaic? Què més li ensenyaries perquè es fes una idea de com es guanyaven la vida altres persones de la ciutat? Digues què buscaria a cada lloc.'),
+  });
+
+  fitxa({
+    code: 'M174', id: 'energia-a-lescola-i-llum-natural', title: 'On se’n va l’energia que fem servir a l’escola?', theme: 'Usos i estalvi d’energia',
+    description: 'Identifica usos de l’energia i compara quant de temps funciona un mateix grup de llums en dues classes.',
+    intro: 'A l’aula, la llum de les finestres arriba a algunes taules abans que a d’altres. La classe vol veure en quins moments pot aprofitar-la i deixar apagat un grup de llums.',
+    curriculum: [['ecosocial', 'comprovar-estalvi', 'Identifica usos de l’energia a l’escola, proposa un canvi per reduir-ne el consum i compara un indicador de funcionament amb una condició de confort.']],
+    sources: [
+      ['Generalitat de Catalunya · Activitat educativa Posa’t a prova', 'https://mediambient.gencat.cat/web/.content/home/ambits_dactuacio/persones-i-natura/centres-educatius/suport-educatiu/recursos/actuax25/posat-a-prova.pdf'],
+      ['IDAE · Eficiència en la il·luminació dels centres docents', 'https://www.idae.es/sites/default/files/documentos/publicaciones_idae/guia_eficiencia_energetica_centros_docentes.pdf'],
+    ],
+    apartats: [
+      apartat('usos-escola', 'Per a què fem servir energia a l’escola?',
+        'Fem servir **energia** per il·luminar, escalfar espais i fer funcionar aparells. Podem observar en quin moment necessitem cadascun d’aquests serveis.',
+        [p('Els llums i els ordinadors fan servir electricitat. A l’escola de l’exemple, la calefacció també funciona amb electricitat. Les finestres deixen entrar llum del Sol, que podem aprofitar per veure-hi mentre treballem.')],
+        [passos('Digues un aparell de l’escola que fa servir electricitat.', 'Assenyala per on entra la llum del Sol.')]),
+      apartat('llum-aula', 'En quina part de l’aula ens ajuda la finestra?',
+        'En una mateixa aula pot caldre encendre els llums del fons mentre les taules de la finestra ja reben prou **llum natural**.',
+        [p('A l’aula de l’exemple, els llums prop de la finestra i els del fons es poden encendre per separat. Abans d’apagar un grup de llums, la mestra i la classe comproven que es pugui llegir bé a totes les taules.')],
+        [passos('Distingeix les taules properes a la finestra i les del fons.', 'Digues què comprovaries abans d’apagar un grup de llums.')]),
+      apartat('comprovar-estalvi', 'Com comprovem l’efecte del canvi?',
+        'Comparem **quant de temps** ha estat encès el mateix grup de llums. Si funciona igual i està encès menys estona, fa servir menys electricitat.',
+        [p('Aquest registre imaginat correspon a dues sessions, de nou a onze del matí. En totes dues sessions es podia llegir bé a les taules. Només hem comptat els minuts del grup de llums de la finestra.'),
+          taula(['Sessió', 'Minuts encesos'], [['A · Llums de la finestra', '120 min'], ['B · Llums de la finestra', '30 min']], 61),
+          repte('Compara les dues hores de classe', 'Quants minuts menys ha estat encès el grup de llums a la sessió B? Digues una cosa que cal comprovar abans de tornar a aplicar el canvi en una altra classe.')],
+        [passos('Busca el nombre més petit entre 120 i 30.', 'Digues a quina sessió pertany.', 'Digues com sabries si es pot llegir bé.')]),
+    ],
+    ampliacio: repte('Quan no n’hi ha prou amb la finestra', 'Imagina que en un matí ennuvolat el grup de la finestra ha d’estar encès 90 minuts de les dues hores. Compara els tres registres. Explica com decidiries quan apagar els llums si la claror canvia durant la classe.'),
+  });
 }
